@@ -1,0 +1,17 @@
+# 2026.12.4, exec-policy preset deny-all, isolated cron job runs `exec`
+$ openclaw cron run dac28f9d-2987-4eef-a872-74c54c897701 --wait   # fields from the JSON reply
+{
+  "status": "ok",
+  "completionStatus": "succeeded",
+  "summary": "MOCK: tool returned -> {\"status\":\"error\",\"tool\":\"exec\",\"error\":\"exec denied: host=gateway security=deny\"}"
+}
+[exit 0]
+
+# 2026.12.11, same job, same policy
+$ openclaw cron run 09b326ed-2c30-47b8-a171-e3b61113e863 --wait   # fields from the JSON reply
+{
+  "status": "error",
+  "completionStatus": "failed",
+  "error": "cron classifier: execution_denied failure from exec (SYSTEM_RUN_DENIED): exec denied: host=gateway security=deny"
+}
+[exit 1]

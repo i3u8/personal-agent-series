@@ -1,0 +1,5 @@
+$ nanobot agent -s t3 -m "TOOL:cron {action:add, every_seconds:60, ...}"
+
+🐈 nanobot
+  ↳ cron("add")
+MOCK: tool returned -> Created job 'digest-test' (id: 9bff7d0f)

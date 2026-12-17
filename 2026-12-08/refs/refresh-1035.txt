@@ -1,0 +1,40 @@
+openclaw/openclaw	395818	2026-12-08T02:33:44Z
+   v2026.12.4 2026-12-07T00:27:40Z pre=false
+   v2026.12.3 2026-12-05T02:39:46Z pre=false
+   v2026.10.35 2026-12-06T00:11:19Z pre=false
+NousResearch/hermes-agent	269046	2026-12-08T02:34:35Z
+   canary.20261204T064749Z-v0.23.6 2026-12-04T08:03:28Z pre=true
+   v0.23.6 2026-12-02T05:35:59Z pre=false
+   canary.20261201T024413Z-v0.23.5 2026-12-01T05:31:02Z pre=true
+HKUDS/nanobot	50620	2026-12-08T02:05:42Z
+   v0.5.0 2026-12-07T15:28:24Z pre=false
+   v0.4.2 2026-11-21T13:21:17Z pre=false
+   v0.4.1 2026-11-06T15:55:22Z pre=false
+zhayujie/CowAgent	48273	2026-12-08T02:19:33Z
+   2.3.0 2026-11-26T02:18:46Z pre=false
+   2.2.2 2026-10-30T02:48:05Z pre=false
+   2.2.1 2026-10-14T02:24:35Z pre=false
+agentscope-ai/QwenPaw	38569	2026-12-07T09:47:55Z
+   v2.3.1-beta.2 2026-12-03T08:23:59Z pre=true
+   v2.3.1-beta.1 2026-11-23T05:02:57Z pre=true
+   v2.3.0.post1 2026-11-18T08:25:14Z pre=false
+zeroclaw-labs/zeroclaw	33707	2026-12-08T00:57:41Z
+   v0.9.0 2026-11-12T02:02:49Z pre=false
+   v0.8.7 2026-10-27T22:50:03Z pre=false
+   v0.8.6 2026-10-18T06:15:47Z pre=false
+nanocoai/nanoclaw	31231	2026-12-07T12:28:54Z
+   v2026.11.0 2026-11-20T18:45:10Z pre=false
+   v2026.11.0-rc.3 2026-11-19T19:48:23Z pre=true
+   v2026.11.0-rc.2 2026-11-18T18:57:27Z pre=true
+n8n-io/nod	7119	2026-12-07T22:50:35Z
+   nod-v0.10.9 2026-12-06T06:20:26Z pre=false
+   nod-v0.10.8 2026-12-03T17:51:40Z pre=false
+   nod-v0.10.7 2026-12-02T22:54:03Z pre=false
+CopilotKit/OpenBot	14870	2026-12-08T02:34:16Z
+   v1.2.12 2026-12-06T06:06:19Z pre=false
+   v1.2.11 2026-12-04T06:31:46Z pre=false
+   v1.2.10 2026-12-03T23:28:39Z pre=false
+andrewyng/openworker	21939	2026-12-07T05:23:34Z
+   skills-v0.1.0-beta.2 2026-11-07T01:58:14Z pre=true
+   v0.3.1 2026-10-05T21:12:52Z pre=false
+   v0.3.0 2026-09-30T20:13:05Z pre=false

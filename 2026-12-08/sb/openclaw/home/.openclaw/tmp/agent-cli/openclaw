@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+
+exec /usr/local/lib/nodejs/node /workspace/personal-agent-series/2026-12-08/tools/openclaw/node_modules/openclaw/openclaw.mjs "$@"

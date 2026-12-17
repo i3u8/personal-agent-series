@@ -1,0 +1,2 @@
+$ hermes -z "TOOL:memory {target:user, add 1400 chars}"
+MOCK: tool returned -> {"success": false, "error": "Memory at 79/1,375 chars; adding this entry (1400 chars) would exceed the limit by 107 chars. Retry as ONE 'operations' batch that

@@ -1,0 +1,129 @@
+=== shutdown diagnostic @ SIGTERM ===
+--- date ---
+2026-12-01T01:26:40Z
+--- ps (top 60 by cpu, comm only) ---
+    PID    PPID USER     %CPU %MEM STAT COMMAND
+1985887    4353 sand-ho+ 35.5  9.9 Rsl  node
+2383255 2383241 box      14.3  9.6 Rl   openclaw-gatewa
+      6       1 root      8.9  0.0 Sl   pod-daemon
+2301347 2301054 box       4.9  0.1 S    x11vnc
+2000898    4354 box       3.3  0.5 Ssl  node
+2375649      53 box       2.4  2.2 Ssl  hermes
+2336958 2336440 box       1.8  1.1 SNl  chrome
+2336401      53 box       1.2  1.2 SNsl chrome
+2000895    4354 box       1.1  0.5 Ssl  node
+2336699 2336439 box       0.7  0.5 SNl  chrome
+    379      53 box       0.7  0.5 Ssl  node
+    469      53 box       0.5  0.5 Ssl  node
+   4354    4334 box       0.4  0.3 Ssl  node
+1508539      53 box       0.3  1.6 Ssl  opencode.exe
+   4600      53 root      0.3  0.1 Ss   sand-memory-wat
+2360317    4354 box       0.2  0.7 Ssl  node
+2336482 2336401 box       0.2  0.4 SNl  chrome
+2335269 2335154 box       0.2  0.5 S    Xvfb
+   4494    4363 box       0.2  0.0 Sl   pulseaudio
+    518     470 box       0.2  0.8 Ssl  node
+2383417 2383255 box       0.1  0.5 Ssl  MainThread
+2383339 2383255 box       0.1  0.5 Ssl  MainThread
+2366444 2366143 box       0.1  0.1 S    x11vnc
+2360332 2360046 box       0.1  0.1 S    x11vnc
+2357536 2357244 box       0.1  0.1 S    x11vnc
+2357499    4354 box       0.1  0.6 Ssl  node
+2335431 2335154 box       0.1  0.1 S    x11vnc
+2328118 2327832 box       0.1  0.1 S    x11vnc
+   5110    5106 box       0.1  0.0 Sl   node
+   4946    4942 box       0.1  0.0 Sl   node
+   4881    4879 box       0.1  0.0 Sl   node
+   4855    4854 box       0.1  0.0 Sl   node
+   4819    4816 box       0.1  0.0 Sl   node
+   4805    4363 box       0.1  0.1 S    x11vnc
+   4548    4546 box       0.1  0.0 Sl   node
+   4540    4363 box       0.1  0.4 S    Xvfb
+   4502    4500 box       0.1  0.0 Sl   node
+   4468    4466 box       0.1  0.0 Sl   node
+   4424    4422 box       0.1  0.0 Sl   node
+   4353    4329 sand-ho+  0.1  0.6 Ssl  node
+    324      53 box       0.1  0.1 S    box-websockify.
+2421663 2421658 box       0.0  0.0 S    head
+2421662 2421658 box       0.0  0.0 S    bash
+2421661 2421658 box       0.0  0.0 R    ps
+2421658 2421657 box       0.0  0.0 S    bash
+2421657 2375649 box       0.0  0.0 Ss   timeout
+2421656 2421648 box       0.0  0.0 S    sleep
+2421648 2360317 box       0.0  0.0 Ss   bash
+2421647 2421646 box       0.0  0.0 S    sleep
+2421646     470 box       0.0  0.0 S    supervise-exec-
+2421640     475 sand-ho+  0.0  0.0 S    sleep
+2421622    4356 box       0.0  0.0 S    sleep
+2421621    4355 sand-ho+  0.0  0.0 S    sleep
+2385188      53 box       0.0  0.1 S    python3
+2385187      53 box       0.0  0.1 S    python3
+2385186      53 box       0.0  0.1 S    python3
+2383515 2383255 box       0.0  0.5 Ssl  MainThread
+2383299 2383255 box       0.0  0.5 Ssl  MainThread
+2383241 2383239 box       0.0  0.3 Sl   node-MainThread
+--- pstree of self ---
+hermes(2375649)-+-timeout(2421657)---bash(2421658)-+-head(2421666)
+                |                                  `-pstree(2421665)
+                |-{hermes}(2375738)
+                |-{hermes}(2375739)
+                |-{hermes}(2375755)
+                |-{hermes}(2375756)
+                |-{hermes}(2375757)
+                |-{hermes}(2375758)
+                |-{hermes}(2375759)
+                |-{hermes}(2375760)
+                |-{hermes}(2375763)
+                |-{hermes}(2375764)
+                |-{hermes}(2375799)
+                |-{hermes}(2375829)
+                |-{hermes}(2375830)
+                |-{hermes}(2375833)
+                |-{hermes}(2375834)
+                |-{hermes}(2375835)
+                |-{hermes}(2375836)
+                |-{hermes}(2375838)
+                |-{hermes}(2375893)
+                |-{hermes}(2375894)
+                |-{hermes}(2375895)
+                |-{hermes}(2375896)
+                |-{hermes}(2375897)
+                |-{hermes}(2375898)
+                |-{hermes}(2375899)
+                |-{hermes}(2375900)
+                |-{hermes}(2375901)
+                |-{hermes}(2375903)
+                |-{hermes}(2375904)
+                |-{hermes}(2375918)
+                |-{hermes}(2375919)
+                |-{hermes}(2375922)
+                |-{hermes}(2378491)
+                |-{hermes}(2379413)
+                |-{hermes}(2380277)
+                |-{hermes}(2381887)
+                |-{hermes}(2381960)
+                |-{hermes}(2382093)
+--- loadavg ---
+0.30 0.70 0.67 3/1749 2421667
+--- recent dmesg (oom/killed) ---
+[Tue Dec  1 09:00:27 2026] Code: 64 89 01 48 83 c8 ff c3 66 2e 0f 1f 84 00 00 00 00 00 0f 1f 44 00 00 80 3d f1 26 0d 00 00 41 89 ca 74 14 b8 e8 00 00 00 0f 05 <48> 3d 00 f0 ff ff 77 5d c3 0f 1f 40 00 48 83 ec 28 89 54 24 18 48
+[Tue Dec  1 09:00:27 2026] RIP: 0033:0x7f2853646f36
+[Tue Dec  1 09:00:27 2026] RSP: 002b:00007ffde38a2b08 EFLAGS: 00000202
+[Tue Dec  1 09:00:27 2026] Code: 10 89 7c 24 0c 89 4c 24 1c e8 06 c9 f7 ff 44 8b 54 24 1c 8b 54 24 18 41 89 c0 48 8b 74 24 10 8b 7c 24 0c b8 e8 00 00 00 0f 05 <48> 3d 00 f0 ff ff 77 32 44 89 c7 89 44 24 0c e8 56 c9 f7 ff 8b 44
+[Tue Dec  1 09:00:27 2026]  ORIG_RAX: 00000000000000e8
+[Tue Dec  1 09:00:27 2026] RSP: 002b:00007fff862433e0 EFLAGS: 00000293
+[Tue Dec  1 09:00:27 2026] RAX: 0000000000000001 RBX: 0000561ad4f46fb0 RCX: 00007f37758f3ef3
+[Tue Dec  1 09:00:27 2026]  ORIG_RAX: 00000000000000e8
+[Tue Dec  1 09:00:27 2026] RDX: 0000000000000010 RSI: 0000561ad4f6f730 RDI: 0000000000000009
+[Tue Dec  1 09:00:27 2026] RAX: 0000000000000002 RBX: 00005557fdd0f0a0 RCX: 00007f2853646f36
+[Tue Dec  1 09:00:27 2026] RBP: 0000561ad4f47140 R08: 0000000000000004 R09: 00007f3775a8d080
+[Tue Dec  1 09:00:27 2026] RDX: 0000000000000010 RSI: 00005557fdd15270 RDI: 0000000000000004
+[Tue Dec  1 09:00:27 2026] R10: 00000000ffffffff R11: 0000000000000202 R12: ffffffffffffffff
+[Tue Dec  1 09:00:27 2026] RBP: 00005557fdd0ef10 R08: 0000000000000000 R09: 00005557fdd14c3c
+[Tue Dec  1 09:00:27 2026] R10: 00000000ffffffff R11: 0000000000000293 R12: ffffffffffffffff
+[Tue Dec  1 09:00:27 2026] R13: 0000000000000009 R14: 000000000000005a R15: 0000000000000010
+[Tue Dec  1 09:00:27 2026] R13: 0000000000000010 R14: 0000000000000009 R15: 000000000000005a
+[Tue Dec  1 09:00:27 2026] FS:  00007f37756fb8c0 GS:  0000000000000000
+[Tue Dec  1 09:00:27 2026] FS:  00007f2853b36480 GS:  0000000000000000
+[Tue Dec  1 09:03:27 2026] random: crng reseeded due to virtual machine fork
+=== end ===

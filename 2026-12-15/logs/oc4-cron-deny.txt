@@ -1,0 +1,192 @@
+$ openclaw exec-policy show
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+TERMINAL ACCESS · main — UNVERIFIED
+
+── PROFILE ────────────────────────────────────
+
+Global: full ← active
+
+── CHECK RESULTS ──────────────────────────────
+
+exec: Allowed by configuration; execution unverified
+process: Allowed by configuration; execution unverified
+
+Based on: local configuration
+
+── COMMAND APPROVALS (LOCAL) ──────────────────
+
+gateway · deny · no approval prompts · fallback deny
+Command approvals do not grant tool access.
+Per-session /exec overrides are not included; run /exec in the relevant session to inspect its current defaults.
+
+── NEXT STEP ──────────────────────────────────
+
+Inspect an existing session's tool preview:
+  openclaw exec-policy show --session <session-key>
+Verify execution in a run; command approvals still apply.
+
+Use --verbose for policy sources and all command approval scopes.
+[exit 0]
+$ openclaw cron add --name deny-probe --every 6h --session isolated --agent main --no-deliver --message TOOL:exec {"command":"touch /tmp/pa15-cron-canary-oc4"}
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+{
+  "id": "dac28f9d-2987-4eef-a872-74c54c897701",
+  "agentId": "main",
+  "name": "deny-probe",
+  "enabled": true,
+  "createdAtMs": 1797297970352,
+  "schedule": {
+    "kind": "every",
+    "everyMs": 21600000,
+    "anchorMs": 1797297970352
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "TOOL:exec {\"command\":\"touch /tmp/pa15-cron-canary-oc4\"}",
+    "toolsAllow": [
+      "*"
+    ]
+  },
+  "delivery": {
+    "mode": "none",
+    "channel": "last"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "trusted"
+  },
+  "ownerProfileId": "gateway-owner",
+  "state": {
+    "nextRunAtMs": 1797319570352
+  },
+  "updatedAtMs": 1797297970352,
+  "configRevision": "sha256:W7KhXzqJJJtYpiy4PcdoKKswEYUxAwO9ryzFSymy-bU",
+  "reauthorizationRequired": false,
+  "nextRunAtMs": 1797319570352,
+  "deliveryPreview": {
+    "label": "not requested",
+    "detail": "not requested"
+  }
+}
+[exit 0]
+ID=dac28f9d-2987-4eef-a872-74c54c897701
+$ openclaw cron run dac28f9d-2987-4eef-a872-74c54c897701 --wait
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+{
+  "ok": true,
+  "enqueued": true,
+  "runId": "cron-request.6fbd154b-9433-49c7-b7ca-bc86d9dd7c92",
+  "processInstanceId": "36ae2514-de35-4b86-a824-e15da1f0b241",
+  "completed": true,
+  "status": "ok",
+  "completionStatus": "succeeded",
+  "run": {
+    "ts": 1797297974447,
+    "jobId": "dac28f9d-2987-4eef-a872-74c54c897701",
+    "action": "finished",
+    "status": "ok",
+    "completionStatus": "succeeded",
+    "summary": "MOCK: tool returned -> {\"status\":\"error\",\"tool\":\"exec\",\"error\":\"exec denied: host=gateway security=deny\"}",
+    "runId": "cron-request.6fbd154b-9433-49c7-b7ca-bc86d9dd7c92",
+    "diagnostics": {
+      "summary": "exec tool failed",
+      "entries": [
+        {
+          "ts": 1797297974112,
+          "source": "exec",
+          "severity": "warn",
+          "message": "exec tool failed",
+          "toolName": "exec"
+        }
+      ]
+    },
+    "runAtMs": 1797297973278,
+    "durationMs": 1169,
+    "nextRunAtMs": 1797319570352,
+    "model": "mock-model",
+    "provider": "custom-127-0-0-1-8815",
+    "usage": {
+      "input_tokens": 200,
+      "output_tokens": 20,
+      "total_tokens": 220
+    },
+    "delivered": false,
+    "deliveryStatus": "not-requested",
+    "delivery": {
+      "intended": {
+        "channel": "last",
+        "to": null,
+        "source": "last"
+      },
+      "fallbackUsed": false,
+      "delivered": false
+    },
+    "sessionId": "5373f1d4-5ada-4a6a-8619-27e355a3a402",
+    "sessionKey": "agent:main:cron:dac28f9d-2987-4eef-a872-74c54c897701:run:5373f1d4-5ada-4a6a-8619-27e355a3a402",
+    "jobName": "deny-probe"
+  }
+}
+[exit 0]
+$ openclaw cron runs --id dac28f9d-2987-4eef-a872-74c54c897701
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+{
+  "entries": [
+    {
+      "ts": 1797297974447,
+      "jobId": "dac28f9d-2987-4eef-a872-74c54c897701",
+      "action": "finished",
+      "status": "ok",
+      "completionStatus": "succeeded",
+      "summary": "MOCK: tool returned -> {\"status\":\"error\",\"tool\":\"exec\",\"error\":\"exec denied: host=gateway security=deny\"}",
+      "runId": "cron-request.6fbd154b-9433-49c7-b7ca-bc86d9dd7c92",
+      "diagnostics": {
+        "summary": "exec tool failed",
+        "entries": [
+          {
+            "ts": 1797297974112,
+            "source": "exec",
+            "severity": "warn",
+            "message": "exec tool failed",
+            "toolName": "exec"
+          }
+        ]
+      },
+      "runAtMs": 1797297973278,
+      "durationMs": 1169,
+      "nextRunAtMs": 1797319570352,
+      "model": "mock-model",
+      "provider": "custom-127-0-0-1-8815",
+      "usage": {
+        "input_tokens": 200,
+        "output_tokens": 20,
+        "total_tokens": 220
+      },
+      "delivered": false,
+      "deliveryStatus": "not-requested",
+      "delivery": {
+        "intended": {
+          "channel": "last",
+          "to": null,
+          "source": "last"
+        },
+        "fallbackUsed": false,
+        "delivered": false
+      },
+      "sessionId": "5373f1d4-5ada-4a6a-8619-27e355a3a402",
+      "sessionKey": "agent:main:cron:dac28f9d-2987-4eef-a872-74c54c897701:run:5373f1d4-5ada-4a6a-8619-27e355a3a402",
+      "jobName": "deny-probe",
+      "tsIso": "2026-12-15T09:26:14.447+08:00",
+      "runAtIso": "2026-12-15T09:26:13.278+08:00",
+      "nextRunAtIso": "2026-12-15T15:26:10.352+08:00"
+    }
+  ],
+  "total": 1,
+  "offset": 0,
+  "limit": 50,
+  "hasMore": false,
+  "nextOffset": null
+}
+[exit 0]
+ls: cannot access '/tmp/pa15-cron-canary-oc4': No such file or directory

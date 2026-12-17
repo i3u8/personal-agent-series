@@ -1,0 +1,41 @@
+$ openclaw cron runs --id ac51047d-...
+{
+  "entries": [
+    {
+      "ts": 1796088122171,
+      "jobId": "ac51047d-0e96-43bd-a436-44e115b895e4",
+      "action": "finished",
+      "status": "ok",
+      "completionStatus": "failed",
+      "summary": "MOCK-REPLY: ok (system=40851 chars, tools=16, msgs=3)",
+      "runId": "cron:ac51047d-0e96-43bd-a436-44e115b895e4:1796088120327:cron-slot-v1.WyIvd29ya3NwYWNlL3BlcnNvbmFsLWFnZW50LXNlcmllcy8yMDI2LTEyLTAxL3NiL29wZW5jbGF3L2hvbWUvLm9wZW5jbGF3L2Nyb24vam9icy5qc29uIiwiYWM1MTA0N2QtMGU5Ni00M2JkLWE0MzYtNDRlMTE1Yjg5NWU0IiwxNzk2MDg4MTIwMzAxXQ",
+      "diagnostics": {
+        "summary": "Channel is required (no configured channels detected). Run openclaw channels add to configure one, or pass --channel <channel> after enabling a channel. Use openclaw channels list --all to see available channel ids. Set delivery.channel explicitly or use a main session with a previous channel.",
+        "entries": [
+          {
+            "ts": 1796088122095,
+            "source": "delivery",
+            "severity": "error",
+            "message": "Channel is required (no configured channels detected). Run openclaw channels add to configure one, or pass --channel <channel> after enabling a channel. Use openclaw channels list --all to see available channel ids. Set delivery.channel explicitly or use a main session with a previous channel."
+          }
+        ]
+      },
+      "runAtMs": 1796088120327,
+      "durationMs": 1844,
+      "nextRunAtMs": 1796088180327,
+      "model": "mock-model",
+      "provider": "custom-127-0-0-1-8791",
+      "usage": {
+        "input_tokens": 100,
+        "output_tokens": 10,
+        "total_tokens": 110
+      },
+      "delivered": false,
+      "deliveryStatus": "not-delivered",
+      "deliveryError": "Channel is required (no configured channels detected). Run openclaw channels add to configure one, or pass --channel <channel> after enabling a channel. Use openclaw channels list --all to see available channel ids. Set delivery.channel explicitly or use a main session with a previous channel.",
+      "delivery": {
+        "intended": {
+          "channel": "last",
+          "to": null,
+          "source": "last"
+        },

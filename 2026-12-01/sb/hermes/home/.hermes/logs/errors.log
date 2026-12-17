@@ -1,0 +1,11 @@
+2026-12-01 09:13:20,846 WARNING gateway.run: No messaging platforms enabled.
+2026-12-01 09:13:49,170 WARNING [local-f5ae495b0cb011eb79aece1543a68c1abb6e0f52800ca52a2e0d379dab933d1e] agent.tool_executor: Tool memory returned error (0.01s): {"success": false, "error": "Memory at 79/1,375 chars; adding this entry (1400 chars) would exceed the limit by 107 chars. Retry as ONE 'operations' batch that removes or shortens (patch) stale entrie
+2026-12-01 09:18:15,825 WARNING [local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86] agent.tool_executor: Tool terminal returned error (12.43s): {"output": "", "exit_code": -1, "error": "BLOCKED: Command denied by user. The user has NOT consented to this action. Do NOT retry this command, do NOT rephrase it, and do NOT attempt the same outcome
+2026-12-01 09:18:22,168 WARNING agent.prompt_refresh: Prompt refresh epoch read failed (session=local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86); reusing the stored prompt.
+Traceback (most recent call last):
+  File "/workspace/personal-agent-series/2026-12-01/src/hermes-agent/agent/prompt_refresh.py", line 39, in requested_epoch
+    epoch = reader(session_id)
+  File "/workspace/personal-agent-series/2026-12-01/src/hermes-agent/hermes_cli/gateway_session_store.py", line 133, in refused
+    raise GatewayClientError(f"{name} is not on the gateway session yet; nothing was written")
+hermes_cli.gateway_client.GatewayClientError: prompt_refresh_epoch is not on the gateway session yet; nothing was written
+2026-12-01 09:26:40,844 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no supervisor=none parent_pid=53 parent_name=sand-exit-watch loadavg_1m=0.30

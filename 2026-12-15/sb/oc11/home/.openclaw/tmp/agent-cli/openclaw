@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+if [ "${OPENCLAW_STATE_DIR-}|${OPENCLAW_CONFIG_PATH-}" = '/workspace/personal-agent-series/2026-12-15/sb/oc11/home/.openclaw|' ]; then
+  [ -n "${OPENCLAW_GATEWAY_PORT+x}" ] || export OPENCLAW_GATEWAY_PORT=18816
+fi
+exec /usr/local/lib/nodejs/node /workspace/personal-agent-series/2026-12-15/tools/oc-2026.12.11/node_modules/openclaw/openclaw.mjs "$@"

@@ -1,0 +1,6 @@
+{
+  "payload/0.sqlite": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite",
+  "payload/1.sqlite": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/client/credentials.sqlite",
+  "payload/2.sqlite": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/control/services.sqlite",
+  "payload/3.sqlite": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite"
+}

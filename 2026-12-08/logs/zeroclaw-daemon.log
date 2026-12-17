@@ -1,0 +1,17 @@
+🦀 ZeroClaw Gateway listening on http://127.0.0.1:8813
+  🌐 Web Dashboard: http://127.0.0.1:8813/
+
+  🔐 PAIRING REQUIRED — use this one-time code:
+     ┌────────────────────────────────────┐
+     │  THCdx4TUxJgpKAEQ1J0x71krhISLtD9p  │
+     └────────────────────────────────────┘
+     Send: POST /pair with header X-Pairing-Code: THCdx4TUxJgpKAEQ1J0x71krhISLtD9p
+  POST /pair      — pair a new client (X-Pairing-Code header)
+  POST /webhook   — {"message": "your prompt"}
+  GET  /api/*     — REST API (bearer token required)
+  GET  /ws/chat   — WebSocket agent chat
+  GET  /health    — health check
+  GET  /metrics   — Prometheus metrics
+  Press Ctrl+C to stop.
+
+  🧩 Skills:   zeroclaw-docs

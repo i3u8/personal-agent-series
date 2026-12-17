@@ -1,0 +1,50 @@
+{
+  "chats": [
+    {
+      "archived": false,
+      "archived_at": null,
+      "channel": "console",
+      "created_at": "2026-12-08T01:50:10.976530Z",
+      "group_id": "default",
+      "id": "a340739a-7742-4be8-a2cb-66c82aadbce0",
+      "last_finished_at": "2026-12-08T01:50:12.203500Z",
+      "meta": {},
+      "name": "MOCK-REPLY: ok (system=237 chars, tools=0, msgs=2)",
+      "parent_session_id": null,
+      "pinned": false,
+      "root_session_id": null,
+      "session_id": "cli:to:default:1796694610464:e3818d50",
+      "source": "chat",
+      "status": "idle",
+      "updated_at": "2026-12-08T01:50:12.203500Z",
+      "user_id": "cli"
+    }
+  ],
+  "groups": [
+    {
+      "id": "default",
+      "kind": "default",
+      "name": "Uncategorized",
+      "order": 0,
+      "pinned": false,
+      "source": "chat"
+    },
+    {
+      "id": "cron",
+      "kind": "cron",
+      "name": "Scheduled tasks",
+      "order": 1,
+      "pinned": false,
+      "source": "cron"
+    },
+    {
+      "id": "subagents",
+      "kind": "subagents",
+      "name": "Subagents",
+      "order": 2,
+      "pinned": false,
+      "source": "subagent"
+    }
+  ],
+  "version": 1
+}

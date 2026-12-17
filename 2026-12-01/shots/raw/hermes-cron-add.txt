@@ -1,0 +1,25 @@
+$ hermes -z "TOOL:tool_call {calls:[{name:cronjob_manage, arguments:{action:create, schedule:1m, ...}}]}"
+MOCK: tool returned -> {   "success": true,   "job_id": "427ab0b2d9bc",   "name": "digest-test",   "skill": null,   "skills": [],   "schedule": "every 1m",   "repeat": "forever",   "d
+$ hermes cron list
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         Scheduled Jobs (profile: default)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  427ab0b2d9bc [active]
+    Name:      digest-test
+    Schedule:  every 1m
+    Repeat:    ∞
+    Next run:  2026-12-01T09:15:08.919858+08:00
+    Deliver:   origin
+
+$ hermes cron status
+
+  Scheduler host: the host gateway (PID 2375649) serving profiles default
+✓ Gateway is running — cron jobs will fire automatically
+  PID: 2375649
+  Ticker heartbeat: 47s ago
+
+  1 active job(s)
+  Next run: 2026-12-01T09:15:08.919858+08:00
+

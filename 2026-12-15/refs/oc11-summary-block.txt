@@ -1,0 +1,40 @@
+<summary>
+## Goal
+Plan the 2027-03 Tokyo trip for the team offsite.
+
+## Pending asks
+- Book hotel near Shinagawa [m:13]
+  > [m:13 User] Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO.
+
+## In progress
+- Comparing two hotels [m:19]
+  > [m:19 User] Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure.
+
+## Next
+- Confirm budget with finance
+
+## Done
+- Flight shortlist collected [m:10]
+  > [m:10 User] Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md
+
+## Decisions
+- Fly ANA, not JAL [m:16]
+  > [m:16 User] Decision: we fly ANA, not JAL.
+
+## Constraints
+- Window seat only [m:5]
+  > [m:5 User] I always want a window seat, and the budget cap is 1800 per person. Plan the March 2027 Tokyo offsite.
+- Budget cap 1800 per person [m:5]
+
+## Exact identifiers
+- booking ref QX7-4421-TYO
+- /home/me/trips/tokyo-2027.md
+
+## Unverified
+- Hotel B may have a cancellation fee
+
+## Recent messages (verbatim)
+(none)
+
+Older messages and tool output are archived in this session. To recover an exact detail, use the `sessions_search` tool (`sessionKey: "current"`), then the `sessions_history` tool with `includeTools: true` around the hit; if they are not listed directly, find them in the tool catalog. Do not guess.
+</summary>

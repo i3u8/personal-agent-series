@@ -1,0 +1,34 @@
+│  [2mSession: 3ecfa1f5[0m                            [2mresearch:[0m arxiv, competitor-news-monitor, grounded-citations           │
+│                                               [2msocial-media:[0m xurl                                                     │
+│                                               [2msoftware-development:[0m codebase-inspection, dogfood, +6 more            │
+│                                               [2mweb:[0m blocked-page-recovery                                             │
+│                                                                                                                      │
+│                                               [2m19 tools · 40 skills · /help for commands[0m                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Welcome to Hermes Agent! Type your message or /help for commands.
+[2m✦ Tip: Save money: hermes tools disables unused tools, hermes skills config trims skills down.[0m
+
+
+
+[38;5;214m────────────────────────────────────────[39m
+[1m❯[0m [1mTOOL:terminal {"command":"chmod -R 777 /tmp/pa-canary"}[0m
+[38;5;214m────────────────────────────────────────[39m
+[38;5;173m╭────────────────────────────────────────────────╮[39m
+[38;5;173m│ [1m[38;5;214m⚠️  Dangerous Command                          [0m[38;5;173m │[39m
+[38;5;173m│                                                │[39m
+[38;5;173m│ [3m[38;5;136mchmod -R 777 /tmp/pa-canary                   [0m[38;5;173m │[39m
+[38;5;173m│                                                │[39m
+[38;5;173m│ [1m[38;5;220m❯ 1. Allow once                               [0m[38;5;173m │[39m
+[38;5;173m│ [38;5;136m  2. Allow for this session                   [38;5;173m │[39m
+[38;5;173m│ [38;5;136m  3. Add to permanent allowlist               [38;5;173m │[39m
+[38;5;173m│ [38;5;136m  4. Deny                                     [38;5;173m │[39m
+[38;5;173m│                                                │[39m
+[38;5;173m│ [1m[38;5;230mworld/other-writable permissions              [0m[38;5;173m │[39m
+[38;5;173m╰────────────────────────────────────────────────╯[39m
+
+[3m[38;5;136m  ↑/↓ to select, Enter to confirm[0m[38;5;173m  (292s)[39m
+[38;5;102m── [1m[38;5;214m⠦ [0m💻 chmod -R 777 /tmp/pa-canary[38;5;101m · 8s · ↓ 10 tok[38;5;102m ────────────────────────── [38;5;178mTOOL:terminal {"command":"chmod -R 777…[38;5;102m ─
+[3m[38;5;136m⚠ ❯ [0m
+[38;5;102m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[38;5;250m ☤ [1m[38;5;220mmock-model[0m[38;5;101m · 100/200K pinned · [1m[38;5;108m[░░░░░░░░░░][0m[38;5;101m [1m[38;5;108m0%[0m[38;5;101m · ◷ 0.0s · ↑ 641 t/s · 21s · ⏱ 7s · …rsonal-agent-series/2026-12-01[39m

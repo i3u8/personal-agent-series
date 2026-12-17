@@ -1,0 +1,15 @@
+# another copy of the same 2026.12.4 state, this time migrated with Doctor (2026.12.11)
+$ openclaw doctor --fix --non-interactive
+Saved pre-migration SQLite backup: ~/.openclaw/agents/main/agent/openclaw-agent.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.scoped.bak
+Saved pre-migration SQLite backup: ~/.openclaw/state/openclaw.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.bak
+Upgraded agent database schema in ~/.openclaw/agents/main/agent/openclaw-agent.sqlite: v43 -> v47.
+Migrated legacy config keys in the active openclaw.json:
+agents.defaults.contextLimits.postCompactionMaxChars,
+agents.defaults.compaction.mode,
+agents.defaults.compaction.qualityGuard; compaction now writes one
+└  Doctor complete.
+real	0m26.097s
+[exit 0]
+$ openclaw config validate
+Config valid: ~/.openclaw/openclaw.json
+[exit 0]

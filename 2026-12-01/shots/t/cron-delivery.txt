@@ -1,0 +1,17 @@
+$ nanobot gateway --foreground   # job was created from the terminal
+09:10:49 INFO    | - | - | Cron: executing job 'digest-test' (9bff7d0f)
+09:10:49 WARNING | - | - | Unknown channel: cli
+09:10:49 INFO    | - | - | Channel delivery: channel=cli status=failed error=channel_disabled
+09:10:49 INFO    | - | - | Cron: job 'digest-test' completed
+
+$ openclaw cron add --name digest-test --every 1m --agent main --message "CRON-FIRE: ..."
+  "deliveryPreview": {
+    "label": "announce -> last",
+    "detail": "last -> no route, will be blocked: Channel is required (no configured channels detected). ..."
+$ openclaw cron list
+Name                     Schedule                         Next       Last       Status              Target
+digest-test              every 1m                         in <1m     <1m ago    ok (not delivered)  isolated
+
+$ hermes cron runs 427ab0b2d9bc
+d406260b38d74fcd9cd965dd667922cc  completed  job=427ab0b2d9bc  source=builtin  2026-12-01T09:16:46.849975+08:00
+be848cefe3b84bc7a77d13d6235a20c2  completed  job=427ab0b2d9bc  source=builtin  2026-12-01T09:15:22.557098+08:00

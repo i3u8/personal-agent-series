@@ -1,0 +1,61 @@
+$ openclaw agent --session-key agent:main:trip -m "I always want a window seat, and the budget cap is 1800 per person. Plan the March 2027 Tokyo offsite."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=53
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+[sqlite/transaction] slow SQLite transaction hold async=false callbackKind=application-transaction isMainThread=false mode=immediate pid=1645513 threadId=2 database=/workspace/personal-agent-series/2026-12-15/sb/oc11/home/.openclaw/agents/main/agent/openclaw-agent.sqlite operation=session-entry.patch elapsedMs=8737 phases={"prepareMs":1081,"beginMs":97,"sqlMs":7850,"hostAdmissionWaitMs":764,"databaseAdmissionWaitMs":0,"commitMs":123} thresholdMs=1000
+[agent/embedded] [trace:embedded-run] prep stages: runId=b73c55f6-d322-4ac1-9905-7bd10894685f sessionId=b29a38ca-2fcd-44a6-922d-b4fc80b43033 phase=model-dispatch pid=1645513 threadId=0 isMainThread=true totalMs=61846 stages=workspace-sandbox:5ms@5ms,skills:3ms@8ms,core-plugin-tools:279ms@287ms,bootstrap-context:195ms@482ms,bundle-tools:11ms@494ms,tool-catalog:16ms@510ms,tool-preparation:28ms@510ms,system-prompt:1239ms@1749ms,session-resource-loader:9ms@1758ms,agent-session:467ms@2225ms,stream-setup:297ms@2522ms,history-sanitize:45ms@2567ms,history-validation:1ms@2568ms,history-window:1ms@2569ms,context-engine:14ms@2583ms,prompt-build:68ms@2651ms,prompt-context:63ms@2714ms,compaction-preflight:30ms@2744ms,model-dispatch:59102ms@61846ms
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=5)
+[agents/agent-command] [agent] run b73c55f6-d322-4ac1-9905-7bd10894685f ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database clean-close receipt: verification-missing; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=55
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=7)
+[agents/agent-command] [agent] run 4faaf34a-eb2d-48bb-8587-3e8a18876200 ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database close settled: agent=main; db=92061afb83699243; thread=0; close={"totalMs":784,"resourceJoinMs":1,"workerJoinMs":783,"nativeOwnerMs":0}
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=38
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=9)
+[agents/agent-command] [agent] run 564800e4-823c-457a-b02c-d1683817e40a ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database close settled: agent=main; db=92061afb83699243; thread=0; close={"totalMs":785,"resourceJoinMs":1,"workerJoinMs":785,"nativeOwnerMs":0}
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Decision: we fly ANA, not JAL."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=37
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=11)
+[agents/agent-command] [agent] run 20123d12-14de-4c84-8625-e76545ab90c3 ended with stopReason=stop
+[trajectory] retention for agent main: revoked; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database clean-close receipt: verification-missing; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=37
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=13)
+[agents/agent-command] [agent] run 6cf745fb-0b63-4eb5-9e9a-a67e8dd572e1 ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database clean-close receipt: verification-missing; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "/compact"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Slash commands cannot be executed via --message from the CLI. Use: openclaw sessions compact <key>
+[exit 1]
+$ openclaw agent --session-key agent:main:trip -m "What is our booking ref and which airline did we pick?"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[state/agent-db] agent database integrity gate for main: reason=no-proof, mode=deferred, outcome=pending, elapsedMs=39
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=16771 chars, tools=14, msgs=15)
+[agents/agent-command] [agent] run 8025bb86-8191-4d9a-8597-1a679045ba15 ended with stopReason=stop
+[trajectory] retention for agent main: complete; deleted 0 runs (0 logical bytes)
+[state/agent-db] agent database clean-close receipt: verification-missing; agent=main
+[exit 0]

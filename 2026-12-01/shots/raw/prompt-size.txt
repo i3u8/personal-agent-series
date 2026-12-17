@@ -1,0 +1,7 @@
+agent / turn             system chars  tools  tool schema chars
+openclaw (first run)           58,034     16             27,131
+openclaw (chat)                47,318     16             27,131
+openclaw (cron run)            40,851     16             27,131
+hermes-agent (chat)             8,458     18             30,006
+hermes-agent (cron)            10,363     18             31,225
+nanobot (chat)                  3,431     21             21,422

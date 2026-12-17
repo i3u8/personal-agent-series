@@ -1,0 +1,4 @@
+oc4 system_chars 48456 tools 17 tool_schema_bytes 27621 total_req_bytes 78641
+   ['agents_wait', 'apply_patch', 'dispatch_action', 'edit', 'exec', 'github_publish', 'ls', 'message', 'openclaw', 'process', 'read', 'session_project', 'sessions_yield', 'subagents', 'tool_describe', 'tool_search', 'write']
+oc11 system_chars 16811 tools 14 tool_schema_bytes 18607 total_req_bytes 37497
+   ['apply_patch', 'dispatch_action', 'edit', 'exec', 'ls', 'openclaw', 'process', 'progress_card', 'read', 'session_project', 'sessions_yield', 'tool_describe', 'tool_search', 'write']

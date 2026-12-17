@@ -1,0 +1,16 @@
+{
+  "role": "gateway",
+  "home": "/workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes",
+  "pid": 2375649,
+  "createTime": 1796087595.15,
+  "startTime": 11970515,
+  "bootEpoch": "19bd7c37-cb31-4abf-bec9-56feddcb2aa3:150",
+  "host": "",
+  "port": null,
+  "protocolVersion": 1,
+  "tokenFingerprint": "",
+  "profiles": [
+    "default"
+  ],
+  "updatedAt": "2026-12-01T01:13:19.940537+00:00"
+}

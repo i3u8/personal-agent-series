@@ -1,0 +1,75 @@
+== personal agent created:>2026-11-10
+Chisiki1/muse-agent-operations-kit	294	2026-11-11	2026-12-05	Adoption kit for personal AI agent operations (Muse), plus two generalized skill documents — defect 
+deemo0666/pallas-agent	205	2026-11-14	2026-12-02	A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone
+replit/amuse	194	2026-11-19	2026-11-24	Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals be
+Papeliz/Papeliz-App	189	2026-11-25	2026-12-06	Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in AI 
+abenalisrandolph/riverse-ai-agent	161	2026-11-26	2026-12-08	Riverse AI Agent: On-Device Personal AI with Persistent Memory and Offline Cognition
+trillionmonster/hapla	122	2026-11-18	2026-12-07	happy agentic personal language assistant  
+Horace-Maxwell/factpack	92	2026-11-30	2026-12-07	📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked
+miulab-ai/miu-life-bench-lite	79	2026-11-24	2026-12-04	MiuLifeBench Lite：首个针对中国场景的 Personal Agent Benchmark。
+jdjwi/personal-agent	67	2026-12-03	2026-12-05	Self-hosted personal/team AI agent for chat apps (KakaoTalk first), built on Claude
+zjshen14/agy-hq	63	2026-11-11	2026-12-07	Lightweight, proactive Personal Agent OS for Google Antigravity
+== personal assistant agent created:>2026-11-10
+Papeliz/Papeliz-App	189	2026-11-25	2026-12-06	Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in AI 
+trillionmonster/hapla	122	2026-11-18	2026-12-07	happy agentic personal language assistant  
+ThinkFlowLab/OpenVoice	12	2026-12-02	2026-12-07	Agent-native voice personal assistant, powered by vLLM-Omni （开源 Agent 原生语音个人助手）
+VilovietaSEO/iphone-ai-agent	9	2026-12-02	2026-12-08	Self-hosted AI agent and personal AI assistant for iPhone: text it over iMessage for inbox and calen
+mireshghallah/life-admin-template	8	2026-11-30	2026-11-30	Template for a personal executive assistant: coding agents working over a folder of markdown, with a
+haykguy/butler	7	2026-11-11	2026-11-12	Hermes Agent: The Butler Release — a proactive personal assistant plugin that messages you first, ac
+wangcao-hub/moqi	5	2026-11-20	2026-11-28	A personal agent you don't have to ask: learns you from everyday life, speaks up first, earns trust 
+luochen211/personal-ai-workbench	5	2026-11-21	2026-11-21	A local GitHub workbench for a personal AI assistant: one inbox, hand work to agents, confirm every 
+Nikhil-creat/neuroloft	4	2026-11-29	2026-12-02	NEUROLOFT is an AI ambient workspace with procedural lofi audio, a live in-browser neural network, a
+Omar-khecharem/OmarLabs	3	2026-11-29	2026-12-02	An agentic RAG personal assistant that lets you upload PDF documents and interact with them using Ge
+== claw created:>2026-11-10
+rohit3a/t3-clawd	181	2026-11-14	2026-11-23	A Claude-inspired theme for T3 Code. One file, no fork.
+eamonhou/eamon-claw	100	2026-11-20	2026-11-20	eamon agent framework
+mmeelix/claws-mail-reply-from-alias-plugin	67	2026-11-12	2026-11-12	This plugin makes replying to an email to an alias email address easy. A mailbox might carry emails 
+weiwoking/lingxi-rehab-agent	42	2026-11-17	2026-11-18	基于 ESP-Claw 与 ESP32-P4/S3 的硬件 Agent 驱动任务型脑卒中上肢康复系统，融合多模态感知、环境理解、康复评估、任务决策与自主执行。获 2026 全国大学生物联网设计竞赛国家
+sidebandstudio/clawtrate	40	2026-11-16	2026-12-08	Your OpenClaw agents, orchestrated.
+sdkitagawa/clawstly_oc_theme	22	2026-11-12	2026-11-26	Clawstly theme variants for OpenCode TUI. Ready-to-use color themes for Windows, macOS and Linux.
+sdkitagawa/clawstly_oc_buddy	22	2026-11-18	2026-11-26	Clawstly is an ASCII mascot for the OpenCode TUI. Sits above the wordmark on the home screen and in 
+sdkitagawa/clawstly_oc_rpc	22	2026-11-18	2026-11-26	Clawstly Buddy Discord RPC for OpenCode, local V2 plugin, daemon, and browser dashboard.
+robertpold/clawdcord	20	2026-11-26	2026-11-28	Show what Claude is doing in your Discord status
+ccnetcore/yi-space	16	2026-11-14	2026-12-07	YiSpace · 意空间。一个 AI 空间，装下所有可能。集 Chat / Code / Work / Claw / Bot 于一体的Ai工作台AED，随时开聊，随时开工。
+== openclaw alternative created:>2026-10-20
+spytensor/muster	170	2026-11-26	2026-11-29	Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace 
+prosyo-ai/ploomi-open-source-grokbot-alternative	1	2026-12-06	2026-12-07	Open-source, self-hosted AI agents that work like teammates. Each bot gets its own memory, routines,
+Astrbot-NextDevs/AstrBot-Next	1	2026-11-27	2026-12-05	AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and A
+edliuustc/pocket-ai-raycast	1	2026-11-10	2026-11-10	Open-source Raycast AI alternative for macOS and Windows. Bring your own models or connect Hermes/Op
+MICHAELscrypt/rustclaw	1	2026-11-16	2026-11-17	Rustclaw is a minimal and opinionated *claw (a alternative OpenClaw) that uses OpenRouter tool calls
+cyberianzed/alexa-voice-announcer	1	2026-11-15	2026-11-15	Free, unlimited, self-hosted Alexa announcements: make your Echo or the Alexa app speak any text fro
+Zkaaazi/AstrBot	0	2026-11-12	2026-11-12	AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and A
+SSaans/AstrBot-edi	0	2026-11-12	2026-11-11	AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and A
+gon7187/dshbot-agent	0	2026-10-27	2026-11-04	A personal autonomous agent in Telegram on DeepSeek Harness: tasks to a verified result, memory, sch
+== agent telegram wechat created:>2026-11-01
+nexu-io/opengame	6044	2026-11-25	2026-12-08	The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Cla
+earayu/Mingle	223	2026-11-11	2026-12-06	Bring your agent companion into the chat apps you already use. Runs on your machine, no server.
+VITASID57/tg-wechat-agent-steward	29	2026-11-09	2026-11-28	Lumenkeep — self-hosted Telegram/WeChat AI Bot control plane with reusable model, persona, memory, v
+SpeedupMaster/wechat-telegram-bridge	6	2026-11-12	2026-12-07	WeChat <-> Telegram bridge: one Telegram group per WeChat chat (agent-wechat + Telethon)
+pennxiang/coding-bot	2	2026-12-05	2026-12-07	Personal 24/7 zero-dependency Git coding agent daemon for Gitea/GitHub with isolated worktrees, mult
+ClarePhang/paseo-im	1	2026-11-09	2026-12-04	Bridge 12 IM channels — Feishu, WeChat, WeCom, DingTalk, QQ, Slack, Telegram, Discord, WhatsApp, iMe
+Algovate/dsh-channels	0	2026-11-17	2026-11-20	WeChat and Telegram channels for DeepSeek Harness agents
+Lyco-team/lilyco-bot	0	2026-11-27	2026-11-27	Multi-platform IM Bot adapter for Lilyco (Telegram via teloxide, QQ via OneBot v11, WeChat via weixi
+NB-Corp/chat-human	0	2026-11-16	2026-11-17	Agent Skill & Claude Code plugin: stop Personal Agents from turning Telegram, WhatsApp, WeChat & QQ 
+chengyixu/anywhere	0	2026-11-27	2026-11-27	Shared conversation and recall across native agents, web, iOS, Telegram and WeChat, with one cloud c
+== self-hosted ai assistant created:>2026-11-01
+lynote-ai/ai-tutor	207	2026-11-16	2026-11-30	Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study no
+orkbot-run/ork	145	2026-11-04	2026-12-06	Source-available AI assistant with persistent bots that share conversations and work on isolated com
+h4lo-void/bageo-call	85	2026-11-12	2026-12-07	AI phone assistant for your real phone number: Gemini Live answers and makes calls through a spare r
+oryx-labs/SuperAgent	30	2026-11-02	2026-12-07	AI work system for companies, not personal assistants. Everyone in the company works in one system, 
+moeckjeremy/ledger-home-finance	30	2026-11-24	2026-12-06	A household finance app you host yourself: budgets, bills, debt, a tax estimate and an AI helper. Ru
+Yggtesttron/resp-line-ai-notebook	29	2026-11-23	2026-11-23	A self-hosted LINE assistant for notes, reminders, file storage, and hybrid search.
+Ebony-Vinyl/EACbot	20	2026-11-07	2026-12-04	Self-hosted private AI assistant platform with per-bot cloud computers and a bot-controlled floating
+OpenChatRun/OpenChat	19	2026-11-03	2026-12-06	Open-source live chat and customer support in your own Cloudflare account: website widget, team inbo
+lian84/memora	11	2026-11-19	2026-12-08	Self-hosted, file-first personal AI assistant built on Pi. Local memory, projects, automations, MCP 
+== personal agent pushed:>2026-12-01 stars:>3000
+HKUDS/nanobot	50621	2026-02-01	2026-12-07	Your lightweight open-source personal agent.
+zhayujie/CowAgent	48274	2022-08-07	2026-12-07	Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves 
+HKUDS/Vibe-Trading	39792	2026-04-01	2026-12-07	"Vibe-Trading: Your Personal Trading Agent"
+agentscope-ai/QwenPaw	38569	2026-02-24	2026-12-07	Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports mu
+zeroclaw-labs/zeroclaw	33706	2026-02-13	2026-12-08	Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deplo
+monicahq/monica	25957	2017-02-17	2026-12-07	Personal CRM and backend for your agents. Remember everything about your friends, family and busines
+NevaMind-AI/memU	14668	2025-07-29	2026-12-08	Personal memory across agents
+n8n-io/nod	7107	2026-09-25	2026-12-07	Open source personal agent with its own computer. It chases invoices, preps your calls and cancels t
+liliMozi/openhanako	6907	2026-03-15	2026-12-07	A personal AI agent with memory, personality, and autonomy.
+Marker-Inc-Korea/AutoRAG	6807	2024-01-10	2026-12-07	Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important inf

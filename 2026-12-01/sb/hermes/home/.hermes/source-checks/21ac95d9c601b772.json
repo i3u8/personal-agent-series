@@ -1,0 +1,28 @@
+{
+  "identity": {
+    "root": "/workspace/personal-agent-series/2026-12-01/src/hermes-agent",
+    "home": "/workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes",
+    "head": "a428f5344f777ccafe389c79d5b09384abef1437",
+    "origin": "https://github.com/NousResearch/hermes-agent.git",
+    "branch": "main",
+    "channel": "stable",
+    "embedded": null,
+    "branchOverride": false,
+    "channelProtocol": 3,
+    "forwardOnly": true
+  },
+  "ts": 1796087306.9079654,
+  "status": {
+    "supported": true,
+    "hermesRoot": "/workspace/personal-agent-series/2026-12-01/src/hermes-agent",
+    "behind": null,
+    "commits": [],
+    "currentSha": "a428f5344f777ccafe389c79d5b09384abef1437",
+    "currentBranch": "HEAD",
+    "dirty": false,
+    "channel": "stable",
+    "fetchedAt": 1796087306907,
+    "error": "release-unavailable",
+    "message": "Could not resolve the stable source channel: GitHub API rate limit reached (HTTP 403): anonymous requests are limited to 60 per hour per network address, shared with everyone behind the same connection. It resets in about 7 minutes; setting GITHUB_TOKEN in the environment lifts the limit."
+  }
+}

@@ -1,0 +1,12 @@
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Updated gateway.resources.profile. Restart the gateway to apply.
+      39 MB  796263 node-MainThread
+    1321 MB  796279 MainThread
+      66 MB  796678 MainThread
+     110 MB  796810 MainThread
+TOTAL 1538 MB
+      39 MB  796263 node-MainThread
+    1195 MB  796279 MainThread
+      66 MB  796678 MainThread
+      81 MB  796810 MainThread
+TOTAL 1383 MB

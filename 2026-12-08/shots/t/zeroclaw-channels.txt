@@ -1,0 +1,23 @@
+$ zeroclaw --version
+zeroclaw 0.9.0 (6c78ba5)
+$ zeroclaw channel list      # prebuilt x86_64-linux-gnu release, [channels.wechat|dingtalk|qq|wecom_ws] configured
+Channels:
+  ✅ CLI (always available)
+  ✅ Telegram
+  ❌ Discord
+  ❌ Matrix
+  ❌ WhatsApp Web
+  ❌ Email
+  ❌ Gmail Push
+  ✅ Lark
+  ❌ Git
+  ❌ Filesystem
+  ❌ Webhook
+  ❌ Plugin
+
+  Configured but not compiled in this binary:
+  🚫 DingTalk (configured, not compiled)
+  🚫 WeCom WebSocket (configured, not compiled)
+  🚫 WeChat (configured, not compiled)
+  🚫 QQ Official (configured, not compiled)
+  Build from source with `./install.sh --source --preset full`, `--features channels-full`, or the specific `channel-*` feature.

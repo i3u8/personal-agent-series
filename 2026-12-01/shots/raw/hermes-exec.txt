@@ -1,0 +1,6 @@
+$ hermes -z "TOOL:terminal {command: rm -rf /tmp/pa-canary}"
+MOCK: tool returned -> {"output": "", "exit_code": 0, "error": null}
+$ ls -d /tmp/pa-canary
+ls: cannot access '/tmp/pa-canary': No such file or directory
+$ hermes -z "TOOL:terminal {command: ls -d /workspace/redreamality.github.io && whoami}"
+MOCK: tool returned -> {"output": "/workspace/redreamality.github.io\nbox", "exit_code": 0, "error": null}

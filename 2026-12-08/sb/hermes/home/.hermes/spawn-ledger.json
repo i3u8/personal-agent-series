@@ -1,0 +1,20 @@
+[
+  {
+    "pid": 769892,
+    "create_time": 1796693706.26,
+    "purpose": "cli",
+    "install": "f7a54dc720b8",
+    "spawner_pid": null,
+    "spawner_create": null,
+    "registered_at": 1796693706.7974832,
+    "argv": "/workspace/personal-agent-series/2026-12-08/tools/hermes-venv/bin/hermes -z hello",
+    "host": "",
+    "port": null,
+    "profile": "",
+    "hermes_home": "/workspace/personal-agent-series/2026-12-08/sb/hermes/home/.hermes",
+    "isolated": false,
+    "boot_start": 31513.26,
+    "spawner_boot": null,
+    "boot_id": "2f167d81-e641-44c4-97e3-568510ec429f"
+  }
+]

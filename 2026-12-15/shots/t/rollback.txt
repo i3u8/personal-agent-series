@@ -1,0 +1,11 @@
+$ openclaw --version   # roll back to 2026.12.4, same ~/.openclaw
+OpenClaw 2026.12.4 (ba32dcf)
+$ openclaw agent --local --agent main -m "hello after rollback"
+Your OpenClaw config was written by version 2026.12.11, but this command is running 2026.12.4.
+[openclaw] The CLI command failed.
+[openclaw] Reason: This OpenClaw build cannot open your existing data.
+OpenClaw state database ~/.openclaw/state/openclaw.sqlite uses newer schema version 42; this build supports 41.
+It was written by OpenClaw 2026.12.4; run openclaw doctor --fix to inspect this database.
+Refused by OpenClaw 2026.12.4 (ba32dcf) installed at …/oc-2026.12.4/node_modules/openclaw.
+Use a build that supports schema 42 or newer with this state directory. To use an older build, restore your pre-update backup created with openclaw backup create.
+[exit 1]

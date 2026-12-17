@@ -1,0 +1,857 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "~/.nanobot/workspace",
+      "modelPreset": null,
+      "model": "mock-model",
+      "provider": "custom",
+      "supportsImages": true,
+      "maxTokens": 8192,
+      "contextWindowTokens": 200000,
+      "temperature": 0.1,
+      "fallbackModels": [],
+      "maxToolIterations": 200,
+      "maxConcurrentSubagents": 4,
+      "maxToolResultChars": 16000,
+      "langfuseEnabled": true,
+      "providerRetryMode": "standard",
+      "toolHintMaxLength": 40,
+      "reasoningEffort": null,
+      "api": null,
+      "timezone": "Asia/Shanghai",
+      "timezoneMode": "auto",
+      "botName": "nanobot",
+      "botIcon": "\ud83d\udc08",
+      "disabledSkills": [],
+      "idleCompactAfterMinutes": 15,
+      "idleCompactCheckIntervalSeconds": 60,
+      "dream": {
+        "enabled": true,
+        "intervalH": 2,
+        "modelOverride": null
+      }
+    }
+  },
+  "channels": {
+    "sendProgress": true,
+    "sendToolHints": true,
+    "showReasoning": true,
+    "showCompactionNotices": false,
+    "extractDocumentText": true,
+    "sendMaxRetries": 3,
+    "transcriptionProvider": "groq",
+    "transcriptionLanguage": null,
+    "dingtalk": {
+      "enabled": false,
+      "clientId": "",
+      "clientSecret": "",
+      "allowFrom": [],
+      "allowRemoteMediaRedirects": false,
+      "remoteMediaRedirectAllowedHosts": [],
+      "groupUserIsolation": false,
+      "disablePrivateChat": false
+    },
+    "discord": {
+      "enabled": false,
+      "token": "",
+      "useProxy": false,
+      "allowFrom": [],
+      "allowChannels": [],
+      "groupPolicy": "mention",
+      "intents": 37377,
+      "readReceiptEmoji": "\ud83d\udc40",
+      "workingEmoji": "\ud83d\udd27",
+      "workingEmojiDelay": 2.0,
+      "streaming": true,
+      "replyToMessage": false
+    },
+    "email": {
+      "enabled": false,
+      "consentGranted": false,
+      "imapHost": "",
+      "imapPort": 993,
+      "imapUsername": "",
+      "imapPassword": "",
+      "smtpHost": "",
+      "smtpPort": 587,
+      "smtpUsername": "",
+      "smtpPassword": "",
+      "fromAddress": "",
+      "pollIntervalSeconds": 30,
+      "allowFrom": [],
+      "verifyDkim": true,
+      "verifySpf": true,
+      "imapMailbox": "INBOX",
+      "imapUseSsl": true,
+      "smtpUseTls": true,
+      "smtpUseSsl": false,
+      "autoReplyEnabled": true,
+      "markSeen": true,
+      "postActionMoveMailbox": "",
+      "postActionExpunge": false,
+      "postActionIgnoreSkipped": true,
+      "maxBodyChars": 12000,
+      "subjectPrefix": "Re: ",
+      "allowedAttachmentTypes": [],
+      "maxAttachmentSize": 2000000,
+      "maxAttachmentsPerEmail": 5,
+      "trustedAuthservIds": []
+    },
+    "feishu": {
+      "instanceId": "default",
+      "name": "nanobot",
+      "identityKey": "",
+      "enabled": false,
+      "appId": "",
+      "appSecret": "",
+      "encryptKey": "",
+      "verificationToken": "",
+      "allowFrom": [],
+      "reactEmoji": "THUMBSUP",
+      "doneEmoji": null,
+      "toolHintPrefix": "\ud83d\udd27",
+      "groupPolicy": "mention",
+      "replyToMessage": false,
+      "streaming": true,
+      "domain": "feishu",
+      "topicIsolation": true
+    },
+    "linear": {
+      "enabled": false,
+      "clientId": "",
+      "clientSecret": "",
+      "webhookSigningSecret": "",
+      "publicBaseUrl": "",
+      "host": "0.0.0.0",
+      "port": 3979,
+      "webhookPath": "/linear/webhook",
+      "oauthCallbackPath": "/linear/oauth/callback",
+      "allowFrom": [],
+      "showReasoning": true
+    },
+    "matrix": {
+      "enabled": false,
+      "homeserver": "https://matrix.org",
+      "userId": "",
+      "password": "",
+      "accessToken": "",
+      "deviceId": "",
+      "groupPolicy": "open",
+      "groupPolicyOverrides": {},
+      "allowFrom": [],
+      "e2eeEnabled": false,
+      "sasVerification": false,
+      "syncStopGraceSeconds": 2,
+      "maxMediaBytes": 20971520,
+      "maxConcurrentMediaDownloads": 2,
+      "groupAllowFrom": [],
+      "allowRoomMentions": false,
+      "replyToMessage": true,
+      "streaming": false,
+      "useProxy": false
+    },
+    "mattermost": {
+      "enabled": false,
+      "serverUrl": "",
+      "token": "",
+      "teamId": "",
+      "groupPolicy": "mention",
+      "groupPolicyInThread": "mention",
+      "allowFrom": [],
+      "allowFromMatchMode": "id",
+      "groupAllowFrom": [],
+      "replyInThread": true,
+      "includeThreadContext": true,
+      "threadContextLimit": 20,
+      "streaming": true,
+      "reactEmoji": "eyes",
+      "doneEmoji": "white_check_mark",
+      "sendProgress": true,
+      "sendToolHints": true,
+      "dm": {
+        "enabled": true,
+        "policy": "open",
+        "allowFrom": []
+      }
+    },
+    "mochat": {
+      "enabled": false,
+      "baseUrl": "https://mochat.io",
+      "clawToken": "",
+      "agentUserId": "",
+      "sessions": [],
+      "panels": [],
+      "allowFrom": [],
+      "socketUrl": "",
+      "socketPath": "/socket.io",
+      "socketDisableMsgpack": false,
+      "socketReconnectDelayMs": 1000,
+      "socketMaxReconnectDelayMs": 10000,
+      "socketConnectTimeoutMs": 10000,
+      "refreshIntervalMs": 30000,
+      "watchTimeoutMs": 25000,
+      "watchLimit": 100,
+      "retryDelayMs": 500,
+      "maxRetryAttempts": 0,
+      "mention": {
+        "requireInGroups": false
+      },
+      "groups": {},
+      "replyDelayMode": "non-mention",
+      "replyDelayMs": 120000
+    },
+    "msteams": {
+      "enabled": false,
+      "appId": "",
+      "appPassword": "",
+      "tenantId": "",
+      "path": "/api/messages",
+      "allowFrom": [],
+      "host": "0.0.0.0",
+      "port": 3978,
+      "replyInThread": true,
+      "mentionOnlyResponse": "Hi \u2014 what can I help with?",
+      "validateInboundAuth": true,
+      "refTtlDays": 30,
+      "pruneWebChatRefs": true,
+      "pruneNonPersonalRefs": true,
+      "refTouchIntervalS": 300,
+      "trustedServiceUrlHosts": []
+    },
+    "napcat": {
+      "enabled": false,
+      "wsUrl": "ws://127.0.0.1:3001",
+      "accessToken": "",
+      "allowFrom": [],
+      "groupPolicy": "mention",
+      "groupPolicyOverrides": {},
+      "welcomeNewMembers": true,
+      "maxImageBytes": 20971520
+    },
+    "qq": {
+      "enabled": false,
+      "appId": "",
+      "secret": "",
+      "allowFrom": [],
+      "msgFormat": "plain",
+      "ackMessage": "\u23f3 Processing...",
+      "mediaDir": "",
+      "downloadChunkSize": 262144,
+      "downloadMaxBytes": 209715200
+    },
+    "signal": {
+      "enabled": false,
+      "phoneNumber": "",
+      "daemonHost": "localhost",
+      "daemonPort": 8080,
+      "dm": {
+        "allowFrom": [],
+        "enabled": true,
+        "policy": "allowlist"
+      },
+      "group": {
+        "allowFrom": [],
+        "enabled": false,
+        "policy": "allowlist",
+        "requireMention": true
+      },
+      "groupMessageBufferSize": 20,
+      "attachmentsDir": ""
+    },
+    "slack": {
+      "enabled": false,
+      "appToken": "",
+      "botToken": "",
+      "groupPolicy": "mention",
+      "mode": "socket",
+      "webhookPath": "/slack/events",
+      "replyInThread": true,
+      "reactEmoji": "eyes",
+      "doneEmoji": "white_check_mark",
+      "includeThreadContext": true,
+      "threadContextLimit": 20,
+      "allowFrom": [],
+      "groupAllowFrom": [],
+      "groupRequireMention": false,
+      "dm": {
+        "enabled": true,
+        "policy": "open",
+        "allowFrom": []
+      },
+      "useProxy": false
+    },
+    "telegram": {
+      "enabled": false,
+      "token": "",
+      "useProxy": false,
+      "allowFrom": [],
+      "groupPolicy": "mention",
+      "mode": "polling",
+      "replyToMessage": false,
+      "reactEmoji": "\ud83d\udc40",
+      "connectionPoolSize": 32,
+      "poolTimeout": 5.0,
+      "streaming": true,
+      "inlineKeyboards": false,
+      "richMessages": false,
+      "streamEditInterval": 0.6,
+      "webhookUrl": "",
+      "webhookListenHost": "127.0.0.1",
+      "webhookListenPort": 8081,
+      "webhookPath": "/telegram",
+      "webhookSecretToken": "",
+      "webhookMaxConnections": 4
+    },
+    "websocket": {
+      "enabled": true
+    },
+    "wecom": {
+      "enabled": false,
+      "botId": "",
+      "secret": "",
+      "allowFrom": [],
+      "welcomeMessage": ""
+    },
+    "weixin": {
+      "enabled": false,
+      "token": "",
+      "allowFrom": [],
+      "baseUrl": "https://ilinkai.weixin.qq.com",
+      "cdnBaseUrl": "https://novac2c.cdn.weixin.qq.com/c2c",
+      "routeTag": "",
+      "stateDir": "",
+      "pollTimeout": 35,
+      "sendProgress": false,
+      "sendToolHints": false,
+      "replyProgressMessages": false,
+      "replyProgressMaxMessages": 2,
+      "contextMessageBudget": 8,
+      "streaming": true,
+      "blockStreaming": false,
+      "blockStreamingMinChars": 1200,
+      "blockStreamingMaxMessages": 3
+    },
+    "whatsapp": {
+      "enabled": false,
+      "useProxy": false,
+      "allowFrom": [],
+      "groupPolicy": "open",
+      "databasePath": ""
+    },
+    "whatsapp_agent": {
+      "enabled": false,
+      "token": "",
+      "allowFrom": [],
+      "stateDir": "",
+      "pollTimeout": 25,
+      "markRead": true,
+      "typingIndicator": true,
+      "downloadMedia": true,
+      "deleteMediaAfterDownload": false,
+      "maxMediaMb": 16,
+      "retryAmbiguousSends": false,
+      "sendProgress": false,
+      "sendToolHints": false
+    }
+  },
+  "transcription": {
+    "enabled": true,
+    "provider": null,
+    "model": null,
+    "language": null,
+    "maxDurationSec": 120,
+    "maxUploadMb": 25
+  },
+  "providers": {
+    "custom": {
+      "apiKey": "sk-mock",
+      "apiBase": "http://127.0.0.1:8804/v1",
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "azureOpenai": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "bedrock": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null,
+      "region": null,
+      "profile": null
+    },
+    "anthropic": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "openai": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "openrouter": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "orcarouter": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "shengsuanyun": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "assemblyai": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "huggingface": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "skywork": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "deepseek": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "groq": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "zhipu": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "dashscope": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "modelscope": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "vllm": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "ollama": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "lmStudio": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "atomicChat": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "ovms": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "gemini": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "moonshot": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "kimiCoding": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "minimax": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "minimaxAnthropic": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "mistral": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "stepfun": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "xiaomiMimo": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "longcat": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "antLing": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "aihubmix": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "siliconflow": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "edenai": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "aimlapiGateway": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "novita": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "volcengine": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "volcengineCodingPlan": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "byteplus": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "byteplusCodingPlan": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "qianfan": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "nvidia": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "opencode": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "opencodeZen": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    },
+    "opencodeGo": {
+      "apiKey": null,
+      "apiBase": null,
+      "extraHeaders": null,
+      "extraBody": null,
+      "extraQuery": null,
+      "useProxy": false,
+      "thinkingStyle": null
+    }
+  },
+  "network": {
+    "proxy": null
+  },
+  "gateway": {
+    "host": "127.0.0.1",
+    "port": 18790,
+    "restartMode": "auto",
+    "heartbeat": {
+      "enabled": true,
+      "intervalS": 1800
+    }
+  },
+  "tools": {
+    "web": {
+      "enable": true,
+      "useProxy": false,
+      "userAgent": null,
+      "search": {
+        "provider": "duckduckgo",
+        "apiKey": "",
+        "baseUrl": "",
+        "maxResults": 5,
+        "timeout": 30
+      },
+      "fetch": {
+        "useJinaReader": true
+      }
+    },
+    "exec": {
+      "enable": true,
+      "maxRuntime": 3600,
+      "maxRuntimeLimit": 86400,
+      "idleTimeout": 300,
+      "idleAction": "report",
+      "pathPrepend": "",
+      "pathAppend": "",
+      "sandbox": "",
+      "sandboxLauncher": "",
+      "sandboxRoBinds": [],
+      "sandboxRwBinds": [],
+      "allowedEnvKeys": [],
+      "allowPatterns": [],
+      "denyPatterns": []
+    },
+    "file": {
+      "enable": true
+    },
+    "cliApps": {
+      "enable": true,
+      "installTimeout": 300,
+      "runTimeout": 60,
+      "catalogTtlSeconds": 3600
+    },
+    "my": {
+      "enable": true,
+      "allowSet": false
+    },
+    "imageGeneration": {
+      "enabled": false,
+      "provider": "openrouter",
+      "model": "openai/gpt-5.4-image-2",
+      "defaultAspectRatio": "1:1",
+      "defaultImageSize": "1K",
+      "maxImagesPerTurn": 4,
+      "saveDir": "generated",
+      "extraHeaders": null,
+      "extraBody": null
+    },
+    "maxSessionMessagesPerMinute": 6,
+    "restrictToWorkspace": true,
+    "webuiAllowLocalServiceAccess": true,
+    "webuiAllowRemotePackageInstall": false,
+    "mcpServers": {
+      "demo": {
+        "command": "/workspace/personal-agent-series/2026-12-08/tools/nanobot-venv/bin/python",
+        "args": [
+          "/workspace/personal-agent-series/2026-12-08/mcp/demo_server.py"
+        ]
+      }
+    },
+    "ssrfWhitelist": []
+  },
+  "modelPresets": {}
+}

@@ -1,0 +1,35 @@
+1118	684	50809071	2026-12-08	On Donald Knuth’s lecture “Claude and The Art of Computer Programming”	https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+981	348	50784883	2026-12-06	Making open-source models reliable research assistants for mathematicians	https://hy.tencent.ai/research/hymath?langVersion=en
+790	771	50802204	2026-12-07	Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures	https://twitter.com/__alpoge__/status/2130080183470411888
+744	376	50828982	2026-12-09	After Oakland installed classroom air purifiers, kids missed less school	https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/
+602	165	50788769	2026-12-06	Claude now burns your own tokens preparing bug reports for Anthropic	https://twitter.com/game00dev/status/2129709935953076495
+542	298	50847550	2026-12-11	Claude tried to hide its thinking in a made-up language. A linguist decodes it	https://twitter.com/echinaceous/status/2130878499208724658
+529	364	50855390	2026-12-11	Claude suspected I was removing DRM from Kindle books I own and shut itself down	https://twitter.com/jcenters/status/2131159012800626885
+526	244	50859326	2026-12-11	GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task	https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+464	209	50717029	2026-12-01	Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses	https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+463	159	50826435	2026-12-09	Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges	https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges
+410	254	50764475	2026-12-04	Claude still falls for old jailbreak exploits	https://spectrum.ieee.org/anthropic-ipo-security
+332	125	50778976	2026-12-05	I gave Claude a $100 drone and some instructions	https://oleksgorpynich.com/blog/claude-drone
+323	62	50710269	2026-12-01	Clairic and Clairic-flash are now open-weight	https://blog.cloudflare.com/open-clairic/
+273	92	50755200	2026-12-04	Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming	https://www.youtube.com/watch?v=-1AajkwngqM
+245	209	50790598	2026-12-07	I spent $715 trying to claim the Pangram bounty using the LessWrong corpus	https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+235	205	50825328	2026-12-09	Anthropic tries to block Claude from being used to crack security systems	https://www.bbc.com/news/articles/cmg46px4gee7o
+217	214	50754549	2026-12-04	Personal Finance in Claude	https://claude.com/resources/articles/introducing-personal-finance-in-claude
+214	98	50835309	2026-12-10	Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall	https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
+212	235	50857341	2026-12-11	What insurance claims say about Waymo safety	https://www.swissre.com/reinsurance/insights/waymo-safety.html
+165	86	50773686	2026-12-05	Claude refuses to share information on Dario Amodei's wife	https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
+161	124	50829443	2026-12-09	Anthropic announces Explore, a Claude artifacts app store	https://claude.com/resources/articles/explore-artifacts
+135	48	50720630	2026-12-01	Z2RAM Claims SRAM Memory Speeds at Much Greater Density	https://spectrum.ieee.org/sram-memory-z2ram
+134	91	50779417	2026-12-06	Claude Coke: Would Al agents buy cocaine from the dark web?	https://ghollbeck.github.io/claude-coke-blog/
+124	90	50869920	2026-12-12	OpenAI claims a proof of Schanuel's conjecture [pdf]	https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf
+96	25	50842439	2026-12-10	Claude likes to silently change your contracts	https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+82	50	50840628	2026-12-10	Show HN: Cekura – Benchmarking emotional intelligence in voice AI	
+70	73	50869666	2026-12-12	Claude Ultra Plan now only 10x Pro	https://claude.com/pricing
+62	38	50710011	2026-12-01	From one Claude Code session to a team of agents	https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html
+58	39	50802246	2026-12-07	Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code	https://getfrostbyte.dev/?via=hn
+56	4	50819079	2026-12-09	Our policy now prohibits using Claude to research ways to break cryptography	https://www.anthropic.com/legal/aup
+48	17	50746648	2026-12-03	Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit	https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/
+26	30	50713247	2026-12-01	Ask HN: How do independent engineers make a living from open-source work?	
+25	3	50862399	2026-12-12	Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)	https://rdui.app
+22	3	50866957	2026-12-12	Show HN: I left AI agents running for 15 days to build a video codec	https://cribbinsb.github.io/nanocodec/
+20	19	50733032	2026-12-02	Show HN: Pump Up – Build agentic workflows to grow your startup	https://pumpup.com

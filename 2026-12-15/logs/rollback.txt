@@ -1,0 +1,16 @@
+$ openclaw --version   # 回退到 2026.12.4，沿用已升级的 ~/.openclaw
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+OpenClaw 2026.12.4 (ba32dcf)
+$ openclaw agent --local --agent main -m "hello after rollback"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Your OpenClaw config was written by version 2026.12.11, but this command is running 2026.12.4.
+Check: `openclaw --version`, `which openclaw`, and `openclaw gateway status --deep`.
+If unexpected, update PATH so `openclaw` points to the version you want, or reinstall the Gateway service from that same OpenClaw install.
+[openclaw] The CLI command failed.
+[openclaw] Reason: This OpenClaw build cannot open your existing data.
+OpenClaw state database /workspace/personal-agent-series/2026-12-15/sb/upg/home/.openclaw/state/openclaw.sqlite uses newer schema version 42; this build supports 41.
+It was written by OpenClaw 2026.12.4; run openclaw doctor --fix to inspect this database.
+Refused by OpenClaw 2026.12.4 (ba32dcf) installed at /workspace/personal-agent-series/2026-12-15/tools/oc-2026.12.4/node_modules/openclaw.
+Use a build that supports schema 42 or newer with this state directory. To use an older build, restore your pre-update backup created with openclaw backup create.
+See https://docs.openclaw.ai/reference/database-schemas. Minimum reader schema version is 42.
+[exit 1]

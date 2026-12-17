@@ -1,0 +1,1 @@
+User prefers replies in Chinese; timezone Asia/Shanghai; daily digest at 21:00.

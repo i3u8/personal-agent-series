@@ -1,0 +1,2 @@
+{"ts": "2026-12-01T01:15:22.767Z", "job_id": "427ab0b2d9bc", "fire_id": "1f6f75a5a2d14d1e92cbbec161f80343", "prompt_tokens": 100, "completion_tokens": 10, "total_tokens": 110, "response_silent": false, "deliver_target": "origin", "model": "mock-model", "duration_ms": 53, "error": null}
+{"ts": "2026-12-01T01:16:47.022Z", "job_id": "427ab0b2d9bc", "fire_id": "1174793cdd504165b890c801f7753e8e", "prompt_tokens": 100, "completion_tokens": 10, "total_tokens": 110, "response_silent": false, "deliver_target": "origin", "model": "mock-model", "duration_ms": 50, "error": null}

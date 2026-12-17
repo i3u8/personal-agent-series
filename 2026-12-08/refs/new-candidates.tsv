@@ -1,0 +1,9 @@
+n8n-io/nod	7107	2026-09-25	2026-12-07	Apache-2.0	TypeScript	Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websit	nod-v0.10.9	2026-12-06
+liliMozi/openhanako	6907	2026-03-15	2026-12-07	Apache-2.0	TypeScript	A personal AI agent with memory, personality, and autonomy.	v1.6.31	2026-12-07
+replit/amuse	194	2026-11-19	2026-11-24	Apache-2.0	TypeScript	Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs o	{"message":"Not Found","documentation_url":"https://docs.github.com/rest/releases/releases#get-the-latest-release","status":"404"}none
+deemo0666/pallas-agent	205	2026-11-14	2026-12-02	Apache-2.0	Swift	A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac.	v0.5.4	2026-12-02
+earayu/Mingle	223	2026-11-11	2026-12-06	MIT	TypeScript	Bring your agent companion into the chat apps you already use. Runs on your machine, no server.	v0.4.20	2026-12-06
+orkbot-run/ork	145	2026-11-04	2026-12-06	Apache-2.0	TypeScript	Source-available AI assistant with persistent bots that share conversations and work on isolated computers. Self-hosted,	v1.7.0	2026-11-18
+andrewyng/openworker	21925	2026-07-20	2026-12-07	MIT	Python		v0.3.1	2026-10-05
+CopilotKit/OpenBot	14866	2026-08-17	2026-12-08	MIT	TypeScript	The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack:	v1.2.12	2026-12-06
+Mouseww/Bambao	132	2026-07-24	2026-12-07	AGPL-3.0	TypeScript	你的个人 AI Agent：交代一句，它去做完。电脑、手机、飞书和 Telegram 里都能接着管，多 bot 分工、会话可共享给同事，可随时切换 Claude Code、Codex、OpenCode。开源可自托管。|  Your pers	v0.43.1	2026-12-07

@@ -1,0 +1,9 @@
+info: syncing channel updates for 1.96.0-x86_64-unknown-linux-gnu
+info: latest update on 2026-05-28 for version 1.96.0 (ac68faa20 2026-05-25)
+info: downloading 3 components
+
+  1.96.0-x86_64-unknown-linux-gnu installed - rustc 1.96.0 (ac68faa20 2026-05-25)
+
+info: default toolchain set to 1.96.0-x86_64-unknown-linux-gnu
+info: checking for self-update (current version: 1.29.1)
+info: downloading self-update (new version: 1.29.3)

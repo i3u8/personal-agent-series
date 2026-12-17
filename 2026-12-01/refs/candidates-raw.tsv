@@ -1,0 +1,35 @@
+openclaw/openclaw	395489	83037	2026-12-01T01:05:22Z	MIT	TypeScript	The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+   rel: v2026.11.12 2026-11-29T05:53:09Z
+NousResearch/hermes-agent	267289	60794	2026-12-01T01:04:31Z	MIT	Python	The agent that grows with you
+   rel: v0.23.5 2026-11-28T03:20:13Z
+HKUDS/nanobot	50464	8783	2026-11-30T16:07:56Z	MIT	Python	Your lightweight open-source personal agent.
+   rel: v0.4.2 2026-11-21T13:21:17Z
+zhayujie/CowAgent	48152	10454	2026-11-30T10:13:01Z	MIT	Python	Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves 
+   rel: 2.3.0 2026-11-26T02:18:46Z
+agentscope-ai/QwenPaw	38346	3326	2026-11-30T08:50:42Z	Apache-2.0	Python	Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports mu
+   rel: v2.3.0.post1 2026-11-18T08:25:14Z
+zeroclaw-labs/zeroclaw	33656	5061	2026-12-01T00:12:10Z	Apache-2.0	Rust	Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deplo
+   rel: v0.9.0 2026-11-12T02:02:49Z
+khoj-ai/khoj	38300	2571	2026-08-02T01:55:40Z	AGPL-3.0	Python	Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, sch
+   rel: 2.0.0-beta.28 2026-03-26T03:36:04Z
+letta-ai/letta	25599	2698	2026-10-18T22:28:04Z	Apache-2.0		Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+   rel: 0.16.8 2026-05-14T17:14:24Z
+leon-ai/leon	17740	1492	2026-11-30T17:15:30Z	MIT	TypeScript	🧠 Leon is your open-source personal assistant.
+{"message":"Not Found","documentation_url":"https://docs.github.com/rest/releases/releases#get-the-latest-release","status":"404"}agent0ai/agent-zero	20030	3907	2026-11-30T18:04:30Z	NOASSERTION	Python	Agent Zero AI framework
+   rel: v2.16 2026-11-17T18:33:53Z
+elizaOS/eliza	19936	5906	2026-12-01T01:05:59Z	MIT	Java	Open source agentic operating system
+   rel: v2.0.5 2026-11-11T22:16:26Z
+sipeed/picoclaw	30181	4396	2026-11-26T17:15:31Z	MIT	Go	Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity
+   rel: v0.3.1 2026-07-03T07:37:06Z
+nanocoai/nanoclaw	31193	12604	2026-11-30T23:39:32Z	MIT	TypeScript	Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own c
+   rel: v2026.11.0 2026-11-20T18:45:10Z
+nullclaw/nullclaw	8245	967	2026-10-08T10:01:11Z	MIT	Zig	Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig
+   rel: v2026.5.29 2026-05-29T13:41:10Z
+RightNow-AI/openfang	18296	2283	2026-07-02T08:13:12Z	Apache-2.0	Rust	Open-source Agent Operating System
+   rel: v0.6.9 2026-05-12T18:42:42Z
+nearai/ironclaw	12718	1488	2026-11-09T17:36:48Z	Apache-2.0	Rust	IronClaw is an Agent OS focused on privacy, security and extensibility
+   rel: ironclaw-v1.4.1 2026-09-29T20:40:32Z
+memovai/mimiclaw	5846	896	2026-10-04T06:40:28Z	MIT	C	MimiClaw: Personal Agent on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VP
+   rel: v0.1.1 2026-03-17T04:25:41Z
+spinabot/brigade	11395	82	2026-11-13T04:10:20Z	MIT	TypeScript	Brigade — Your personal intelligence, built enterprise-grade
+   rel: brigade-v1.39.2 2026-11-04T07:20:01Z

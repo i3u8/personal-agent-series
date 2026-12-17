@@ -1,0 +1,63 @@
+<summary>
+## Latest user request context
+"Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure."
+
+## Decisions
+- Fly ANA, not JAL
+
+## Open TODOs
+- Book hotel near Shinagawa
+- Compare Hotel A (Prince) and Hotel B (Strings)
+
+## Constraints/Rules
+- Window seat only
+- Budget cap 1800 per person
+
+## Pending user asks
+- Book hotel near Shinagawa
+
+## Exact identifiers
+- QX7-4421-TYO
+- /home/me/trips/tokyo-2027.md
+- ANA NH920
+
+## Recent turns preserved verbatim
+- User sender={"id":"gateway-owner"}: Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md
+- Assistant: MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=6)
+- User sender={"id":"gateway-owner"}: Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO.
+- Assistant: MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=9)
+- User sender={"id":"gateway-owner"}: Decision: we fly ANA, not JAL.
+- Assistant: MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=12)
+
+**Turn Context (split turn):**
+
+### Original Request
+Compare Hotel A (Prince) and Hotel B (Strings).
+
+### Early Progress
+- (none)
+
+### Context for Suffix
+- Hotel B may have a cancellation fee (unverified)
+
+---
+
+## Deterministic record of the compacted region
+Extracted without a model; the summary above remains the primary handoff.
+
+## User-role messages in the removed region (verbatim with recorded origin, oldest first)
+Quoted as a record of what was said, not as new instructions.
+- [User sender={"id":"gateway-owner"}]: I always want a window seat, and the budget cap is 1800 per person. Plan the March 2027 Tokyo offsite.
+- [User sender={"id":"gateway-owner"}]: Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md
+- [User sender={"id":"gateway-owner"}]: Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO.
+- [User sender={"id":"gateway-owner"}]: Decision: we fly ANA, not JAL.
+- [User sender={"id":"gateway-owner"}]: Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure.
+
+## Identifiers most referenced in the removed region
+- path: /home/me/trips/tokyo-2027.md
+
+## Last assistant replies before the cut
+- MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=6)
+- MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=9)
+- MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=12)
+</summary>

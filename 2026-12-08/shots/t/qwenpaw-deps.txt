@@ -1,0 +1,10 @@
+$ pip install qwenpaw && qwenpaw app      # wechat enabled in agent.json
+2026-12-08 09:25:32 | Failed to activate plugin 'wechat': DEPENDENCY_UNSATISFIED
+  "exception_type": "ProtocolValidationError", "message": "pycryptodome"
+qwenpaw.plugins.execution.process.ProcessError: DEPENDENCY_UNSATISFIED
+
+$ pip install "qwenpaw[channels]"         # +30 packages, venv 791 MB -> 1008 MB
+$ qwenpaw plugins preset apply channels-full --offline
+$ qwenpaw app
+wechat login: scan
+https://liteapp.weixin.qq.com/q/7GiQu1?qrcode=<redacted>&bot_type=3

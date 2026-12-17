@@ -1,0 +1,2 @@
+2026-12-08 09:34:58,287 WARNING hermes_cli.post_update: config migration skipped: This config predates version 12 (~2 years old) and can no longer be auto-migrated. Back up ~/.hermes/config.yaml and run `hermes setup` to regenerate, or manually set _config_version: 12 after reviewing the changelog.
+2026-12-08 09:35:14,039 WARNING gateway.run: No messaging platforms enabled.

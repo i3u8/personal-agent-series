@@ -1,0 +1,22 @@
+🐈 Starting nanobot gateway version 0.4.2 on port 18791...
+2026-12-01T09:25:49.558+0800 | INFO    | - | - | Registered 19 tools: ['apply_patch', 'run_cli_app', 'cron', 'edit_file', 'exec_session', 'exec', 'list_dir', 'list_exec_sessions', 'message', 'my', 'read_file', 'read_session', 'rg', 'search_sessions', 'send_session_message', 'subagent', 'web_fetch', 'web_search', 'write_file']
+2026-12-01T09:25:49.631+0800 | INFO    | - | - | WebSocket channel enabled as websocket
+✓ Channels enabled: websocket
+✓ Heartbeat: every 1800s
+2026-12-01T09:25:49.636+0800 | INFO    | - | - | Cron: registered system job 'dream' (dream)
+✓ Dream: every 2h
+2026-12-01T09:25:49.639+0800 | INFO    | - | - | Cron: registered system job 'heartbeat' (heartbeat)
+✓ Cron: 3 scheduled jobs
+2026-12-01T09:25:49.646+0800 | INFO    | - | - | Cron service started with 3 jobs
+2026-12-01T09:25:49.654+0800 | INFO    | - | - | Agent loop started
+2026-12-01T09:25:49.654+0800 | INFO    | - | - | Starting websocket channel...
+2026-12-01T09:25:49.654+0800 | INFO    | - | - | Local trigger queue started
+2026-12-01T09:25:49.655+0800 | INFO    | - | - | Outbound dispatcher started
+✓ Health endpoint: http://127.0.0.1:18791/health
+2026-12-01T09:25:49.657+0800 | INFO    | websocket | - | WebSocket server listening on ws://127.0.0.1:8765/
+2026-12-01T09:26:13.526+0800 | INFO    | - | - | Gateway shutdown requested by SIGTERM
+
+Shutting down... Press Ctrl+C again to force.
+2026-12-01T09:26:13.527+0800 | INFO    | - | - | Agent loop stopping
+2026-12-01T09:26:13.527+0800 | INFO    | - | - | Stopping all channels...
+2026-12-01T09:26:13.528+0800 | INFO    | - | - | Stopped websocket channel

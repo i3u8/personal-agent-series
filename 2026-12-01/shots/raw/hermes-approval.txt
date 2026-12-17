@@ -1,0 +1,4 @@
+$ hermes -z "TOOL:terminal {command: chmod -R 777 /tmp/pa-canary}"
+MOCK: tool returned -> {"output": "", "exit_code": 0, "error": null}
+$ stat -c %a /tmp/pa-canary
+777

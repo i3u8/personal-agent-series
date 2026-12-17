@@ -1,0 +1,24 @@
+$ openclaw approvals get    # Effective Policy, abridged
+tools.exec   security=full (OpenClaw default (full))   ask=off (OpenClaw default (off))
+$ openclaw agent --agent main --session-key agent:main:sec -m "TOOL:exec {command: chmod -R 777 /tmp/pa-canary}"
+MOCK: tool returned -> (no output)
+$ stat -c %a /tmp/pa-canary
+777
+$ openclaw agent --agent main --session-key agent:main:sec2 -m "TOOL:exec {command: rm -rf /tmp/pa-canary}"
+MOCK: tool returned -> (no output)
+$ ls -d /tmp/pa-canary
+ls: cannot access '/tmp/pa-canary': No such file or directory
+
+$ nanobot agent -s t5 -m "TOOL:exec {command: rm -rf /tmp/pa-canary}"
+🐈 nanobot
+  ↳ $ rm -rf /tmp/pa-canary
+MOCK: tool returned -> Exit code: 0 Elapsed: 0.0s
+$ ls /tmp/pa-canary
+ls: cannot access '/tmp/pa-canary': No such file or directory
+$ # tools.restrictToWorkspace = true
+$ nanobot agent -s t7 -m "TOOL:exec {command: rm -rf /tmp/pa-canary}"
+MOCK: tool returned -> Error: Command blocked by deny pattern filter  [Consider 
+this result in the context of the user's goal and decide whether and how to 
+proceed.]
+$ ls -d /tmp/pa-canary
+/tmp/pa-canary

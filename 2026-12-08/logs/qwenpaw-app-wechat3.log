@@ -1,0 +1,3123 @@
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/tools/__init__.py:79 | 2026-12-08 09:32:43 | Unified browser experimental beta is enabled (subprocess isolation; OS sandboxing is planned). Set browser.experimental=false to use the deprecated stable browser implementation.
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:908 | 2026-12-08 09:32:45 | STATIC_DIR: /workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/console
+INFO:     Started server process [764560]
+INFO:     Waiting for application startup.
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_api_action_routes.py:145 | 2026-12-08 09:32:46 | auto-registered HTTP GET /crons/jobs
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_api_action_routes.py:145 | 2026-12-08 09:32:46 | auto-registered HTTP POST /crons/jobs
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_api_action_routes.py:145 | 2026-12-08 09:32:46 | auto-registered HTTP DELETE /crons/jobs/{job_id}
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:490 | 2026-12-08 09:32:46 | Server ready in 0.558s (agents loading in background)
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8812 (Press CTRL+C to quit)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:650 | 
+2026-12-08 09:32:46 | Scanning plugin directory: 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:46 | Discovered plugin: modelscope-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:46 | Discovered plugin: clawhub-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:46 | Discovered plugin: qwenpaw-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:46 | Discovered plugin: aliyun-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:46 | Discovered plugin: wechat
+INFO:     127.0.0.1:37114 - "GET / HTTP/1.1" 200 OK
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_wechat_wechat' from 
+plugin 'wechat' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'wechat' registered startup hook 
+'channel_wechat_wechat' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_wechat_wechat' from plugin 'wechat' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'wechat' registered workspace_created hook 
+'channel_ws_wechat_wechat' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'azure-bot' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/azu
+re-bot
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_azure-bot_azure_bot' 
+from plugin 'azure-bot' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'azure-bot' registered startup hook 
+'channel_azure-bot_azure_bot' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_azure-bot_azure_bot' from plugin 'azure-bot' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'azure-bot' registered workspace_created hook 
+'channel_ws_azure-bot_azure_bot' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'dingtalk' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/din
+gtalk
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_dingtalk_dingtalk' from
+plugin 'dingtalk' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'dingtalk' registered startup hook 
+'channel_dingtalk_dingtalk' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_dingtalk_dingtalk' from plugin 'dingtalk' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'dingtalk' registered workspace_created hook 
+'channel_ws_dingtalk_dingtalk' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'discord' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/dis
+cord
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_discord_discord' from 
+plugin 'discord' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'discord' registered startup hook 
+'channel_discord_discord' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_discord_discord' from plugin 'discord' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'discord' registered workspace_created hook 
+'channel_ws_discord_discord' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'feishu' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/fei
+shu
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_feishu_feishu' from 
+plugin 'feishu' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'feishu' registered startup hook 
+'channel_feishu_feishu' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_feishu_feishu' from plugin 'feishu' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'feishu' registered workspace_created hook 
+'channel_ws_feishu_feishu' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'imessage' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/ime
+ssage
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_imessage_imessage' from
+plugin 'imessage' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'imessage' registered startup hook 
+'channel_imessage_imessage' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_imessage_imessage' from plugin 'imessage' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'imessage' registered workspace_created hook 
+'channel_ws_imessage_imessage' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'matrix' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/mat
+rix
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_matrix_matrix' from 
+plugin 'matrix' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'matrix' registered startup hook 
+'channel_matrix_matrix' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_matrix_matrix' from plugin 'matrix' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'matrix' registered workspace_created hook 
+'channel_ws_matrix_matrix' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'mattermost' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/mat
+termost
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_mattermost_mattermost' 
+from plugin 'mattermost' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'mattermost' registered startup hook 
+'channel_mattermost_mattermost' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_mattermost_mattermost' from plugin 'mattermost' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'mattermost' registered workspace_created hook 
+'channel_ws_mattermost_mattermost' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'mqtt' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/mqt
+t
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_mqtt_mqtt' from plugin 
+'mqtt' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'mqtt' registered startup hook 
+'channel_mqtt_mqtt' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 'channel_ws_mqtt_mqtt'
+from plugin 'mqtt' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'mqtt' registered workspace_created hook 
+'channel_ws_mqtt_mqtt' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'onebot' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/one
+bot
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_onebot_onebot' from 
+plugin 'onebot' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'onebot' registered startup hook 
+'channel_onebot_onebot' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 
+'channel_ws_onebot_onebot' from plugin 'onebot' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'onebot' registered workspace_created hook 
+'channel_ws_onebot_onebot' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:49 | Copied plugin 'qq' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/qq
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:49 | Registered startup hook 'channel_qq_qq' from plugin 'qq'
+(priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:49 | Plugin 'qq' registered startup hook 'channel_qq_qq' 
+(priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:49 | Registered workspace_created hook 'channel_ws_qq_qq' 
+from plugin 'qq' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:49 | Plugin 'qq' registered workspace_created hook 
+'channel_ws_qq_qq' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'sip' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/sip
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_sip_sip' from plugin 
+'sip' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'sip' registered startup hook 'channel_sip_sip' 
+(priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 'channel_ws_sip_sip' 
+from plugin 'sip' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'sip' registered workspace_created hook 
+'channel_ws_sip_sip' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'slack' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/sla
+ck
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_slack_slack' from 
+plugin 'slack' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'slack' registered startup hook 
+'channel_slack_slack' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_slack_slack' from plugin 'slack' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'slack' registered workspace_created hook 
+'channel_ws_slack_slack' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'telegram' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/tel
+egram
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_telegram_telegram' from
+plugin 'telegram' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'telegram' registered startup hook 
+'channel_telegram_telegram' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_telegram_telegram' from plugin 'telegram' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'telegram' registered workspace_created hook 
+'channel_ws_telegram_telegram' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'voice' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/voi
+ce
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_voice_voice' from 
+plugin 'voice' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'voice' registered startup hook 
+'channel_voice_voice' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_voice_voice' from plugin 'voice' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'voice' registered workspace_created hook 
+'channel_ws_voice_voice' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'wecom' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/wec
+om
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_wecom_wecom' from 
+plugin 'wecom' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'wecom' registered startup hook 
+'channel_wecom_wecom' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_wecom_wecom' from plugin 'wecom' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'wecom' registered workspace_created hook 
+'channel_ws_wecom_wecom' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'xiaoyi' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/xia
+oyi
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_xiaoyi_xiaoyi' from 
+plugin 'xiaoyi' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'xiaoyi' registered startup hook 
+'channel_xiaoyi_xiaoyi' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_xiaoyi_xiaoyi' from plugin 'xiaoyi' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'xiaoyi' registered workspace_created hook 
+'channel_ws_xiaoyi_xiaoyi' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4031 |
+2026-12-08 09:32:50 | Copied plugin 'yuanbao' to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/yua
+nbao
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:561 
+| 2026-12-08 09:32:50 | Registered startup hook 'channel_yuanbao_yuanbao' from 
+plugin 'yuanbao' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1329
+| 2026-12-08 09:32:50 | Plugin 'yuanbao' registered startup hook 
+'channel_yuanbao_yuanbao' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:693 
+| 2026-12-08 09:32:50 | Registered workspace_created hook 
+'channel_ws_yuanbao_yuanbao' from plugin 'yuanbao' (priority=80)
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:1481
+| 2026-12-08 09:32:50 | Plugin 'yuanbao' registered workspace_created hook 
+'channel_ws_yuanbao_yuanbao' (priority=80)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:416 | 2026-12-08 09:32:50 | workspace default: bootstrap_plugins complete 
+(hooks=7 commands=36 modes=5)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:765 | 2026-12-08 09:32:50 | Starting workspace: default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/service_fa
+ctories.py:227 | 2026-12-08 09:32:50 | ChatManager created: 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/chats.json
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:291 | 2026-12-08 09:32:50 | ReMeLightMemoryManager init: 
+agent_id=default 
+working_dir=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw
+/workspaces/default
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/reme/application.py:45 | 
+2026-12-08 09:32:50 | Initializing ReMe Application v0.4.2.0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/agent_wrapper/ba
+se_agent_wrapper.py:47 | 2026-12-08 09:32:50 | Agent SDK name=default 
+package=agentscope version=2.0.10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:277 | 2026-12-08 09:32:50 | Loaded 0 chunks from 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_store/file_chunks_default_v1.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:280 | 2026-12-08 09:32:50 | default: chunk store load complete: 
+chunks=0, elapsed=0.001s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:287 | 2026-12-08 09:32:50 | default: graph consistency check 
+complete: repaired=False, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/tag_index/local_
+tag_index.py:111 | 2026-12-08 09:32:50 | Rebuilt tag index: files=0, tags=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:294 | 2026-12-08 09:32:50 | default: tag index sync complete: 
+enabled=True, healthy=True, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:304 | 2026-12-08 09:32:50 | default: BM25/keyword index sync 
+complete: backend=BM25Index, docs=0, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:308 | 2026-12-08 09:32:50 | default: file store load phases 
+complete: elapsed=0.002s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:138 | 2026-12-08 09:32:50 | default: file store load complete: 
+chunks=0, elapsed=0.002s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:378 | 2026-12-08 09:32:50 | default: embedding backfill skipped: 
+reason=embedding_disabled, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:145 | 2026-12-08 09:32:50 | default: embedding backfill 
+scheduling complete: scheduled=False, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:150 | 2026-12-08 09:32:50 | default: file store startup complete:
+elapsed=0.003s
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/reme/application.py:216 | 
+2026-12-08 09:32:50 | Starting background job: index_update_loop
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:348 | 2026-12-08 09:32:50 | ReMe memory manager started for 
+agent 'default'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/init_changes.py
+:78 | 2026-12-08 09:32:50 | [InitChangesStep] file_store:default is up to date
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/watch_changes.p
+y:103 | 2026-12-08 09:32:50 | Watching: 
+['/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspace
+s/default/memory', 
+'/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default/digest'] mode=watch step=1000ms debounce=5000ms poll_delay=5000ms
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /stop → level=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon status → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon restart → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon reload-config →
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon version → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon logs → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon approve → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /status → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /restart → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /reload-config → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /reload_config → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /version → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /logs → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /approve → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /deny → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /approval → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:63 | 2026-12-08 09:32:50 | CommandRegistry initialized
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/manager.py:
+1931 | 2026-12-08 09:32:50 | Injected workspace into 1 channels
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:369 | 2026-12-08 09:32:50 | Cleanup loop started
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:513 | 2026-12-08 09:32:50 | Cleanup loop running
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/console/cha
+nnel.py:839 | 2026-12-08 09:32:50 | Console channel started
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/crons/manager.py:764
+| 2026-12-08 09:32:50 | memory cron job scheduled: key=dream cron=0 23 * * *
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/agent_config_watcher
+.py:106 | 2026-12-08 09:32:50 | AgentConfigWatcher started for agent default 
+(poll=2.0s, 
+path=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/worksp
+aces/default/agent.json)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/driver_config_watche
+r.py:49 | 2026-12-08 09:32:50 | DriverConfigWatcher started (poll=2.0s, 
+path=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/worksp
+aces/default/drivers)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:804 | 2026-12-08 09:32:50 | Workspace started successfully: default
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:617 | 
+2026-12-08 09:32:50 | Core agents ready in 4.990s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:416 | 2026-12-08 09:32:50 | workspace QwenPaw_QA_Agent_0.2: bootstrap_plugins
+complete (hooks=7 commands=36 modes=5)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:765 | 2026-12-08 09:32:50 | Starting workspace: QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/service_fa
+ctories.py:227 | 2026-12-08 09:32:50 | ChatManager created: 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/chats.json
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:291 | 2026-12-08 09:32:50 | ReMeLightMemoryManager init: 
+agent_id=QwenPaw_QA_Agent_0.2 
+working_dir=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw
+/workspaces/QwenPaw_QA_Agent_0.2
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/reme/application.py:45 | 
+2026-12-08 09:32:50 | Initializing ReMe Application v0.4.2.0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/agent_wrapper/ba
+se_agent_wrapper.py:47 | 2026-12-08 09:32:50 | Agent SDK name=default 
+package=agentscope version=2.0.10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:277 | 2026-12-08 09:32:50 | Loaded 0 chunks from 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_store/file_chunks_default_v1.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:280 | 2026-12-08 09:32:50 | default: chunk store load complete: 
+chunks=0, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:287 | 2026-12-08 09:32:50 | default: graph consistency check 
+complete: repaired=False, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/tag_index/local_
+tag_index.py:111 | 2026-12-08 09:32:50 | Rebuilt tag index: files=0, tags=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:294 | 2026-12-08 09:32:50 | default: tag index sync complete: 
+enabled=True, healthy=True, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:304 | 2026-12-08 09:32:50 | default: BM25/keyword index sync 
+complete: backend=BM25Index, docs=0, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:308 | 2026-12-08 09:32:50 | default: file store load phases 
+complete: elapsed=0.002s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:138 | 2026-12-08 09:32:50 | default: file store load complete: 
+chunks=0, elapsed=0.002s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:378 | 2026-12-08 09:32:50 | default: embedding backfill skipped: 
+reason=embedding_disabled, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:145 | 2026-12-08 09:32:50 | default: embedding backfill 
+scheduling complete: scheduled=False, elapsed=0.000s
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:150 | 2026-12-08 09:32:50 | default: file store startup complete:
+elapsed=0.002s
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/reme/application.py:216 | 
+2026-12-08 09:32:50 | Starting background job: index_update_loop
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:348 | 2026-12-08 09:32:50 | ReMe memory manager started for 
+agent 'QwenPaw_QA_Agent_0.2'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/init_changes.py
+:78 | 2026-12-08 09:32:50 | [InitChangesStep] file_store:default is up to date
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/watch_changes.p
+y:103 | 2026-12-08 09:32:50 | Watching: 
+['/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspace
+s/QwenPaw_QA_Agent_0.2/memory', 
+'/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/QwenPaw_QA_Agent_0.2/digest'] mode=watch step=1000ms debounce=5000ms 
+poll_delay=5000ms
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /stop → level=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon status → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon restart → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon reload-config →
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon version → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon logs → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /daemon approve → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /status → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /restart → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /reload-config → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /reload_config → 
+level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /version → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /logs → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /approve → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /deny → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:154 | 2026-12-08 09:32:50 | Registered command: /approval → level=10
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/command_reg
+istry.py:63 | 2026-12-08 09:32:50 | CommandRegistry initialized
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/manager.py:
+1931 | 2026-12-08 09:32:50 | Injected workspace into 1 channels
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:369 | 2026-12-08 09:32:50 | Cleanup loop started
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:513 | 2026-12-08 09:32:50 | Cleanup loop running
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/console/cha
+nnel.py:839 | 2026-12-08 09:32:50 | Console channel started
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/crons/manager.py:764
+| 2026-12-08 09:32:50 | memory cron job scheduled: key=dream cron=0 23 * * *
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/agent_config_watcher
+.py:106 | 2026-12-08 09:32:50 | AgentConfigWatcher started for agent 
+QwenPaw_QA_Agent_0.2 (poll=2.0s, 
+path=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/worksp
+aces/QwenPaw_QA_Agent_0.2/agent.json)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/driver_config_watche
+r.py:49 | 2026-12-08 09:32:50 | DriverConfigWatcher started (poll=2.0s, 
+path=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/worksp
+aces/QwenPaw_QA_Agent_0.2/drivers)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:804 | 2026-12-08 09:32:50 | Workspace started successfully: 
+QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/multi_agent_manager.
+py:1364 | 2026-12-08 09:32:50 | Successfully preloaded agent: 
+QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/multi_agent_manager.
+py:1569 | 2026-12-08 09:32:50 | Agent startup complete: 2/2 agents started 
+successfully, 0 disabled
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/providers/provider_manag
+er.py:532 | 2026-12-08 09:32:50 | Background local model restore completed
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:650 | 
+2026-12-08 09:32:50 | Scanning plugin directory: 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: sip
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: mqtt
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: wecom
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: mattermost
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: modelscope-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: voice
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: clawhub-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: dingtalk
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: yuanbao
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: qwenpaw-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: xiaoyi
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: feishu
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: slack
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: telegram
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: azure-bot
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: aliyun-hub
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: wechat
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: matrix
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: imessage
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: discord
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: onebot
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:669 | 
+2026-12-08 09:32:50 | Discovered plugin: qq
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": null, "event": "launch", "phase": "launch", "elapsed_ms": 0, 
+"returncode": null, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"support_root": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages", "code_root": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/we
+chat", "dependency_paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "source_revision": 
+"b422e46f62656ab3bcdcb3e21014542f9d9eb6b87cfda682a2975af201f80b15", "budget": 
+10.0}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": null, "event": "prepare_paths", "phase": "prepare_paths", "elapsed_ms": 
+4, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": null, "event": "open_transport", "phase": "open_transport", "elapsed_ms":
+11, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": 764749, "event": "worker_spawned", "phase": "worker_spawned", 
+"elapsed_ms": 19, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": 764749, "event": "await_ready", "phase": "await_ready", "elapsed_ms": 20,
+"returncode": null}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": "bootstrap", 
+"elapsed_ms": 0, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"worker": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/execution/worker.py"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": "configure", 
+"elapsed_ms": 1}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "worker_environment", "phase": 
+"configure", "elapsed_ms": 15, "paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python312
+.zip", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/lib/python3.12/l
+ib-dynload", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "path_count": 5, "proxy_keys": [], "ca_file": 
+null, "loop": "_UnixSelectorEventLoop", "python": "3.12.15 (main, Oct  3 2026, 
+01:03:07) [Clang 22.1.3 ]", "platform": "linux"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": "dependency_read", 
+"elapsed_ms": 113}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": 
+"dependency_admission", "elapsed_ms": 130, "versions": {"certifi": "2026.11.20",
+"typing-extensions": "4.16.0", "httpcore": "1.0.9", "httpx": "0.28.1", "idna": 
+"3.21", "pycryptodome": "4.7.0", "anyio": "4.12.1", "h11": "0.16.0"}}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": 764749, "event": "dependencies_received", "phase": 
+"dependencies_received", "elapsed_ms": 238, "returncode": null, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"sites": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/lib-dynload"]}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": "driver_verify", 
+"elapsed_ms": 135}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=None 
+instance_id=probe:f17b7de173ef4e8bbdb8b314b03f022c generation=1 mode=probe] 
+startup_diagnostic {"plugin_id": null, "channel_key": "wechat", "workspace_id": 
+null, "instance_id": "probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, 
+"mode": "probe", "pid": 764749, "event": "phase", "phase": "hello", 
+"elapsed_ms": 143}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": 764749, "event": "control", "phase": "control", "elapsed_ms": 268, 
+"returncode": null, "method": "shared.inspected", "previous_platform_state": 
+"disconnected", "platform_state": "disconnected", "reported_state": null, 
+"state": "starting", "reason_code": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"probe:f17b7de173ef4e8bbdb8b314b03f022c", "generation": 1, "mode": "probe", 
+"pid": 764749, "event": "process_ready", "phase": "process_ready", "elapsed_ms":
+268, "returncode": null, "platform_state": "disconnected"}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": null, "event": "launch", "phase": 
+"launch", "elapsed_ms": 0, "returncode": null, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"support_root": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages", "code_root": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/we
+chat", "dependency_paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "source_revision": 
+"b422e46f62656ab3bcdcb3e21014542f9d9eb6b87cfda682a2975af201f80b15", "budget": 
+10.0}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": null, "event": "prepare_paths", 
+"phase": "prepare_paths", "elapsed_ms": 0, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": null, "event": "open_transport", 
+"phase": "open_transport", "elapsed_ms": 7, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "worker_spawned", 
+"phase": "worker_spawned", "elapsed_ms": 9, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "await_ready", 
+"phase": "await_ready", "elapsed_ms": 9, "returncode": null}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=audit 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "phase", "phase": 
+"bootstrap", "elapsed_ms": 0, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"worker": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/execution/worker.py"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=audit 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "phase", "phase": 
+"configure", "elapsed_ms": 1}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=audit 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "worker_environment", 
+"phase": "configure", "elapsed_ms": 8, "paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python312
+.zip", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/lib/python3.12/l
+ib-dynload", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "path_count": 5, "proxy_keys": [], "ca_file": 
+null, "loop": "_UnixSelectorEventLoop", "python": "3.12.15 (main, Oct  3 2026, 
+01:03:07) [Clang 22.1.3 ]", "platform": "linux"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=audit 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "phase", "phase": 
+"dependency_read", "elapsed_ms": 116}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=audit 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "phase", "phase": 
+"dependency_admission", "elapsed_ms": 222, "versions": {"opentelemetry-sdk": 
+"1.46.1", "json5": "0.17.3", "urllib3": "2.8.0", "alibabacloud-openapi-util": 
+"0.2.4", "modelscope-hub": "0.7.3", "typesafe-sdk": "0.7.6", "anyio": "4.12.1", 
+"pyee": "16.1.0", "hpack": "4.2.0", "opentelemetry-exporter-http-transport": 
+"0.67b1", "opentelemetry-exporter-otlp-common": "0.67b1", "bracex": "3.2.4", 
+"tomlkit": "0.15.3", "referencing": "0.37.0", "tzdata": "2026.6", "filetype": 
+"1.2.0", "kernels": "0.19.1", "aiohttp-retry": "2.9.1", "openapi-pydantic": 
+"0.6.0", "humanfriendly": "10.1", "onnxruntime": "1.23.2", "tzlocal": "5.4.5", 
+"python-multipart": "0.0.34", "docstring-parser": "0.18.0", "frozenlist": 
+"1.8.0", "lark-oapi": "1.9.0", "coloredlogs": "15.0.1", "jaraco-context": 
+"6.1.2", "pyvoip": "1.6.8", "websockets": "15.0.1", "python-socks": "3.2.2", 
+"json-repair": "0.64.10", "tqdm": "4.70.1", "loguru": "0.8.0", "cachetools": 
+"8.0.5", "keyring": "25.7.0", "mss": "10.2.0", "dingtalk-stream": "0.24.3", 
+"jaraco-classes": "3.4.0", "exceptiongroup": "1.3.2", "apscheduler": "3.11.3", 
+"annotated-types": "0.8.0", "shortuuid": "1.0.13", "aiohttp-socks": "0.12.0", 
+"h11": "0.16.0", "pydantic-core": "2.50.5", "alibabacloud-gateway-dingtalk": 
+"1.0.2", "packaging": "26.4", "darabonba-core": "1.0.11", "wcmatch": "13.0", 
+"alibabacloud-tea": "0.4.3", "dashscope-realtime": "0.1.8", "h2": "4.4.1", 
+"rich-rst": "2.2.0", "python-engineio": "4.15.2", "atomicwrites": "1.4.1", 
+"fastmcp-slim": "3.4.13", "pydantic": "2.14.4", "psutil": "7.2.2", "authlib": 
+"1.9.11", "pillow": "13.0.0", "bottle": "0.13.5", "uvicorn": "0.56.0", 
+"flatbuffers": "25.12.19", "regex": "2026.12.6", "truststore": "0.10.5", 
+"prompt-toolkit": "3.0.53", "google-genai": "3.7.0", "matrix-nio": "0.26.0", 
+"httpx-sse": "0.4.3", "pywebview": "6.2.1", "pygments": "2.21.0", 
+"charset-normalizer": "3.5.3", "platformdirs": "4.14.9", "zstandard": "0.26.0", 
+"propcache": "0.5.4", "beartype": "0.23.1", "protobuf": "7.36.2", 
+"cryptography": "50.0.2", "click": "8.5.1", "cached-property": "2.0.1", 
+"tree-sitter": "0.27.0", "secretstorage": [REDACTED], "pyjwt": "2.15.1", 
+"typing-extensions": "4.16.0", "markdown-it-py": "4.3.0", "filelock": "4.3.3", 
+"jiter": "0.19.0", "alibabacloud-credentials": "1.0.12", "jeepney": "0.9.0", 
+"pyyaml": "6.0.4", "fastmcp": "3.4.13", "cffi": "2.1.1", "vodozemac": "0.10.0", 
+"py-key-value-aio": "0.4.6", "peewee": "3.19.0", "starlette": "1.10.0", 
+"python-socketio": "5.19.0", "annotated-doc": "0.0.7", "python-dateutil": 
+"4.0.0", "msal": "1.39.0", "opentelemetry-proto": "1.46.1", "transformers": 
+"5.27.0", "joserfc": "1.8.0", "dnspython": "2.9.2", "sse-starlette": "3.7.1", 
+"orjson": "3.13.0", "pyasn1-modules": "0.4.2", "mistletoe": "1.6.0", 
+"email-validator": "2.4.0", "opentelemetry-api": "1.46.1", "segno": "1.6.6", 
+"pycparser": "3.12", "opentelemetry-exporter-otlp-proto-common": "1.46.1", 
+"python-frontmatter": "1.3.0", "reme-auto-fin": "0.1.3", "bidict": "0.24.1", 
+"tokenizers": [REDACTED], "greenlet": "3.5.6", "hyperframe": "6.1.0", 
+"safetensors": "0.8.0", "alibabacloud-credentials-api": "1.0.1", "openai": 
+"2.33.0", "opentelemetry-semantic-conventions": "0.67b1", "griffelib": "2.4.1", 
+"googleapis-common-protos": "1.76.0", "wecom-aibot-python-sdk": "1.0.2", 
+"alibabacloud-tea-util": "0.3.15", "aioitertools": "0.13.0", "websocket-client":
+"1.9.2", "sniffio": "1.3.1", "dashscope": "2.1.5", "mpmath": "1.3.0", 
+"proxy-tools": "0.1.0", "slack-bolt": "1.31.0", "alibabacloud-endpoint-util": 
+"0.0.4", "questionary": "2.1.1", "sympy": "1.14.0", "google-auth": "2.63.3", 
+"pycryptodome": "4.7.0", "markups [truncated]
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": 
+"dependencies_received", "phase": "dependencies_received", "elapsed_ms": 329, 
+"returncode": null, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"sites": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/lib-dynload"]}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "control", "phase": 
+"control", "elapsed_ms": 335, "returncode": null, "method": "shared.inspected", 
+"previous_platform_state": "disconnected", "platform_state": "disconnected", 
+"reported_state": null, "state": "starting", "reason_code": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "audit", "pid": 764755, "event": "process_ready", 
+"phase": "process_ready", "elapsed_ms": 336, "returncode": null, 
+"platform_state": "disconnected"}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": null, "event": "launch", "phase": 
+"launch", "elapsed_ms": 0, "returncode": 0, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"support_root": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages", "code_root": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/we
+chat", "dependency_paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "source_revision": 
+"b422e46f62656ab3bcdcb3e21014542f9d9eb6b87cfda682a2975af201f80b15", "budget": 
+10.0}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": null, "event": "prepare_paths", "phase": 
+"prepare_paths", "elapsed_ms": 0, "returncode": 0}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": null, "event": "open_transport", "phase":
+"open_transport", "elapsed_ms": 7, "returncode": 0}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "worker_spawned", 
+"phase": "worker_spawned", "elapsed_ms": 11, "returncode": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:51 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "await_ready", "phase": 
+"await_ready", "elapsed_ms": 11, "returncode": null}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"bootstrap", "elapsed_ms": 0, "executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"worker": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/execution/worker.py"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"configure", "elapsed_ms": 1}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "worker_environment", 
+"phase": "configure", "elapsed_ms": 8, "paths": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python312
+.zip", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/lib/python3.12/l
+ib-dynload", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site"], "path_count": 5, "proxy_keys": [], "ca_file": 
+null, "loop": "_UnixSelectorEventLoop", "python": "3.12.15 (main, Oct  3 2026, 
+01:03:07) [Clang 22.1.3 ]", "platform": "linux"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"dependency_read", "elapsed_ms": 102}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"dependency_admission", "elapsed_ms": 118, "versions": {"pycryptodome": "4.7.0",
+"typing-extensions": "4.16.0", "anyio": "4.12.1", "httpx": "0.28.1", "h11": 
+"0.16.0", "idna": "3.21", "httpcore": "1.0.9", "certifi": "2026.11.20"}}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "dependencies_received",
+"phase": "dependencies_received", "elapsed_ms": 216, "returncode": null, 
+"executable": 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/bin/python", 
+"sites": 
+["/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/
+site-packages", 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugin_run
+time/py3.12-linux-x86_64/site", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2", 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/lib-dynload"]}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"driver_verify", "elapsed_ms": 122}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"hello", "elapsed_ms": 130}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"component_bind", "elapsed_ms": 151, "initial_state": "connecting"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"ready_notify", "elapsed_ms": 152}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic {"plugin_id": null, "channel_key": 
+"wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "phase", "phase": 
+"component_start", "elapsed_ms": 152}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "control", "phase": 
+"control", "elapsed_ms": 247, "returncode": null, "method": "shared.state", 
+"previous_platform_state": "disconnected", "platform_state": "connecting", 
+"reported_state": "connecting", "state": "starting", "reason_code": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "control", "phase": 
+"control", "elapsed_ms": 248, "returncode": null, "method": "shared.ready", 
+"previous_platform_state": "connecting", "platform_state": "connecting", 
+"reported_state": null, "state": "starting", "reason_code": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:32:52 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "process_ready", 
+"phase": "process_ready", "elapsed_ms": 248, "returncode": null, 
+"platform_state": "connecting"}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/providers/provider_manag
+er_discovery.py:394 | 2026-12-08 09:32:52 | Model discovery failed for ollama; 
+using static fallback: Connection error.
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/providers/provider_manag
+er_discovery.py:394 | 2026-12-08 09:32:52 | Model discovery failed for lmstudio;
+using static fallback: Connection error.
+wechat login: scan 
+https://liteapp.weixin.qq.com/q/7GiQu1?qrcode=a07f45ab927cd33244c5dbbd6f838c34&b
+ot_type=3
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/init_changes.py
+:78 | 2026-12-08 09:32:55 | [InitChangesStep] file_store:default is up to date
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/steps/index/init_changes.py
+:78 | 2026-12-08 09:32:55 | [InitChangesStep] file_store:default is up to date
+INFO:     127.0.0.1:50274 - "GET /api/config/channels/wechat/qrcode HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/anyio/_backends/_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    |     result = await app(  # type: ignore[func-returns-value]
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    |     await super().__call__(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    |     return await call_next(request)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    |     await self.app(scope, receive, send_response)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, 
+send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    |     await original_route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    |     await effective_context.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    |     response = await f(request)
+    |                ^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    |     raw_response = await run_endpoint_function(
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    |     return await dependant.call(**values)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    |     result = await _qrcode_request(
+    |              ^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    |     return await task
+    |            ^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    |     async with self._loader.execution_source(row.plugin_id) as record:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    |     return await anext(self.gen)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    |     raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+    | qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    await super().__call__(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    await self.app(scope, receive, send_response)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    await effective_context.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    result = await _qrcode_request(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    return await task
+           ^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    async with self._loader.execution_source(row.plugin_id) as record:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:33:00 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic_error {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "startup_slow", "phase":
+"component_start", "elapsed_ms": 8153, "await_frames": [{"file": 
+"gent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/httpcore
+/_async/http11.py", "line": 106, "function": "handle_async_request"}, {"file": 
+"gent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/httpcore
+/_async/http11.py", "line": 177, "function": "_receive_response_headers"}, 
+{"file": 
+"gent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/httpcore
+/_async/http11.py", "line": 217, "function": "_receive_event"}, {"file": 
+"nt-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/httpcore/_
+backends/anyio.py", "line": 35, "function": "read"}, {"file": 
+"nal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/any
+io/streams/tls.py", "line": 244, "function": "receive"}, {"file": 
+"nal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/any
+io/streams/tls.py", "line": 187, "function": "_call_sslobject_method"}, {"file":
+"nt-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/anyio/_bac
+kends/_asyncio.py", "line": 1269, "function": "receive"}, {"file": 
+"home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12
+/asyncio/locks.py", "line": 212, "function": "wait"}]}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:33:00 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic_error {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "startup_slow", "phase":
+"component_start", "elapsed_ms": 8154, "thread": "MainThread", "frames": 
+[{"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/selectors.py", "line": 468, "function": "select"}, {"file": 
+"ox/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/async
+io/base_events.py", "line": 1961, "function": "_run_once"}, {"file": 
+"ox/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/async
+io/base_events.py", "line": 645, "function": "run_forever"}, {"file": 
+"ox/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/async
+io/base_events.py", "line": 678, "function": "run_until_complete"}, {"file": 
+"me/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/a
+syncio/runners.py", "line": 118, "function": "run"}, {"file": 
+"me/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/a
+syncio/runners.py", "line": 195, "function": "run"}]}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:33:00 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic_error {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "startup_slow", "phase":
+"component_start", "elapsed_ms": 8154, "thread": "plugin-parent-watch", 
+"frames": [{"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 359, "function": "wait"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 655, "function": "wait"}, {"file": 
+"-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/executio
+n/process_tree.py", "line": 154, "function": "watch"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1012, "function": "run"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1075, "function": "_bootstrap_inner"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1032, "function": "_bootstrap"}]}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:33:00 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic_error {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "startup_slow", "phase":
+"component_start", "elapsed_ms": 8155, "thread": "asyncio_0", "frames": 
+[{"file": 
+"cal/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.12/concurrent/
+futures/thread.py", "line": 90, "function": "_worker"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1012, "function": "run"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1075, "function": "_bootstrap_inner"}, {"file": 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/threading.py", "line": 1032, "function": "_bootstrap"}]}
+INFO:     127.0.0.1:43324 - "GET /api/config/channels/wechat/qrcode HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/anyio/_backends/_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    |     result = await app(  # type: ignore[func-returns-value]
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    |     await super().__call__(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    |     return await call_next(request)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    |     await self.app(scope, receive, send_response)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, 
+send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    |     await original_route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    |     await effective_context.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    |     response = await f(request)
+    |                ^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    |     raw_response = await run_endpoint_function(
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    |     return await dependant.call(**values)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    |     result = await _qrcode_request(
+    |              ^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    |     return await task
+    |            ^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    |     async with self._loader.execution_source(row.plugin_id) as record:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    |     return await anext(self.gen)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    |     raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+    | qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    await super().__call__(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    await self.app(scope, receive, send_response)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    await effective_context.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    result = await _qrcode_request(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    return await task
+           ^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    async with self._loader.execution_source(row.plugin_id) as record:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+INFO:     127.0.0.1:59806 - "GET /api/config/channels/wechat/qrcode HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+  + Exception Group Traceback (most recent call last):
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_utils.py", line 104, in create_collapsing_task_group
+  |     async with anyio.create_task_group() as tg:
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/anyio/_backends/_asyncio.py", line 783, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    |     result = await app(  # type: ignore[func-returns-value]
+    |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    |     await super().__call__(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    |     await self.app(scope, receive, _send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    |     return await call_next(request)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    |     response = await self.dispatch_func(request, call_next)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    |     response = await call_next(request)
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    |     raise app_exc from app_exc.__cause__ or app_exc.__context__
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    |     await self.app(scope, receive_or_disconnect, send_no_error)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    |     await self.app(scope, receive, send_response)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    |     await wrap_app_handling_exceptions(self.app, conn)(scope, receive, 
+send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    |     await self.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    |     await self.middleware_stack(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    |     await route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    |     await self.original_router.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    |     await included_router._handle_selected(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    |     await original_route.handle(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    |     await effective_context.app(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    |     await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    |     raise exc
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    |     await app(scope, receive, sender)
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    |     response = await f(request)
+    |                ^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    |     raw_response = await run_endpoint_function(
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    |     return await dependant.call(**values)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    |     result = await _qrcode_request(
+    |              ^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    |     return await task
+    |            ^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    |     async with self._loader.execution_source(row.plugin_id) as record:
+    |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    |     return await anext(self.gen)
+    |            ^^^^^^^^^^^^^^^^^^^^^
+    |   File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    |     raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+    | qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+    +------------------------------------
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/uvicorn/protocols/http/h11_impl.py", line 415, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/applications.py", line 1224, in __call__
+    await super().__call__(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/telemetry/_asgi.py", line 164, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/_body_limit.py", line 80, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 873, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 749, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/auth.py", line 786, in dispatch
+    return await call_next(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 203, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/agent_scoped.py", line 63, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 179, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/base.py", line 149, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/response_compression.py", line 85, in __call__
+    await self.app(scope, receive, send_response)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/routing.py", line 683, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 2930, in app
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1931, in _handle_selected
+    await route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1917, in handle
+    await self.original_router.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 3016, in handle
+    await included_router._handle_selected(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1946, in _handle_selected
+    await original_route.handle(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 1374, in handle
+    await effective_context.app(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 176, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 162, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 763, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/fastapi/routing.py", line 382, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 633, in get_channel_qrcode
+    result = await _qrcode_request(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/routers/config.py", line 603, in _qrcode_request
+    return await task
+           ^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/app/channels/qrcode_sessions.py", line 495, in fetch
+    async with self._loader.execution_source(row.plugin_id) as record:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 621, in execution_source
+    raise RuntimeSourceBusyError("RUNTIME_SOURCE_MUTATING")
+qwenpaw.plugins.ownership.RuntimeSourceBusyError: RUNTIME_SOURCE_MUTATING
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:34:54 | [worker stderr plugin_id=wechat 
+instance_id=channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d20
+4cce generation=1 mode=run 
+workspace_id=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpa
+w/workspaces/default] startup_diagnostic_error {"plugin_id": null, 
+"channel_key": "wechat", "workspace_id": null, "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "component_failed", 
+"phase": "component_start", "elapsed_ms": 122350, "cause_index": 0, 
+"chain_length": 1, "exception_type": "ChannelError", "message": "WeChat QR code 
+expired, please retry login", "frames": [{"file": 
+"s/2026-12-08/tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/ex
+ecution/worker.py", "line": 232, "function": "connect"}, {"file": 
+"agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/wechat/qwenpaw_channel
+_wechat/driver.py", "line": 53, "function": "start"}, {"file": 
+"ent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/wechat/qwenpaw_channel_w
+echat/platform.py", "line": 114, "function": "start"}, {"file": 
+"agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/plugins/wechat/qwenpaw_channel
+_wechat/client.py", "line": 239, "function": "wait_for_login"}]}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:34:54 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "control", "phase": 
+"control", "elapsed_ms": 122447, "returncode": null, "method": "shared.state", 
+"previous_platform_state": "connecting", "platform_state": "failed", 
+"reported_state": "failed", "state": "ready", "reason_code": null}
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:34:54 | startup_diagnostic_error {"plugin_id": 
+"wechat", "channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "connection_failed", 
+"phase": "connection_failed", "elapsed_ms": 122209, "returncode": null, 
+"reason": "state", "budget": 330.0, "health": {"state": "ready", 
+"platform_state": "failed", "last_error": "PLATFORM_START_FAILED", "pid": 
+764766, "generation": 1, "returncode": 0, "log_bytes": 17814}}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:34:54 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": "control", "phase": 
+"control", "elapsed_ms": 122460, "returncode": null, "method": "shared.state", 
+"previous_platform_state": "failed", "platform_state": "disconnected", 
+"reported_state": "disconnected", "state": "stopping", "reason_code": null}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/execution/worker
+_logs.py:111 | 2026-12-08 09:34:54 | startup_diagnostic {"plugin_id": "wechat", 
+"channel_key": "wechat", "workspace_id": 
+"/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces
+/default", "instance_id": 
+"channel:97c584a7e494378cf8c92debc1f38472841438f39b383c182cb1fd326d204cce", 
+"generation": 1, "mode": "run", "pid": 764766, "event": 
+"worker_transport_closed", "phase": "worker_transport_closed", "elapsed_ms": 
+122461, "returncode": null, "state": "stopping", "platform_state": 
+"disconnected"}
+ERROR tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/api.py:688
+| 2026-12-08 09:34:54 | Plugin 'wechat' Projection channel failed: 
+CHANNEL_NOT_CONNECTED
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:34:54 | Unregistered channel 'wechat'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:741 
+| 2026-12-08 09:34:54 | Removed hooks ['channel_ws_wechat_wechat'] for plugin 
+'wechat'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:741 
+| 2026-12-08 09:34:54 | Removed hooks ['channel_wechat_wechat'] for plugin 
+'wechat'
+WARNING 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:2069 |
+2026-12-08 09:34:54 | Cleaning up failed plugin load for 'wechat'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1422
+| 2026-12-08 09:34:54 | Unregistered all entries for plugin 'wechat'
+ERROR 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:5745 |
+2026-12-08 09:34:54 | Plugin 'wechat' marked FAILED after startup: channel 
+'wechat' failed: default@140073311160032:Projection channel failed: 
+CHANNEL_NOT_CONNECTED
+ERROR 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:5460 |
+2026-12-08 09:34:54 | Failed to activate plugin 'wechat': channel 'wechat' 
+failed: default@140073311160032:Projection channel failed: CHANNEL_NOT_CONNECTED
+Traceback (most recent call last):
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 5458, in activate_all_loaded
+    await self.lifecycle.activate(plugin_id)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/lifecycle.py", line 620, in activate
+    await self._loader.activate_plugin_unlocked(plugin_id)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 5360, in activate_plugin_unlocked
+    await self.run_plugin_startup_hooks(plugin_id)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 5579, in run_plugin_startup_hooks
+    await self._invoke_startup_hook(hook)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 5651, in _invoke_startup_hook
+    await self._invoke_startup_hook_body(hook)
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/loader.py", line 5660, in _invoke_startup_hook_body
+    await await_with_budget(
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/lifecycle.py", line 1186, in await_with_budget
+    return await asyncio.wait_for(result, timeout=seconds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"/home/box/.local/share/uv/python/cpython-3.12.15-linux-x86_64-gnu/lib/python3.1
+2/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File 
+"/workspace/personal-agent-series/2026-12-08/tools/qwenpaw-venv/lib/python3.12/s
+ite-packages/qwenpaw/plugins/workspace_projector.py", line 192, in project
+    raise ProjectionError(
+qwenpaw.plugins.workspace_projector.ProjectionError: channel 'wechat' failed: 
+default@140073311160032:Projection channel failed: CHANNEL_NOT_CONNECTED
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:721 | 
+2026-12-08 09:34:54 | Background startup completed in 128.784 seconds
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/chats/manager.py:208
+| 2026-12-08 09:50:10 | Auto-registered new chat: 
+a340739a-7742-4be8-a2cb-66c82aadbce0 -> cli:to:default:1796694610464:e3818d50
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/chats/session.py:340
+| 2026-12-08 09:50:11 | Session file 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/sessions/console/cli_cli--to--default--1796694610464--e3818d50.json does
+not exist. Skip loading session state.
+ERROR 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/skill_system/regi
+stry.py:1317 | 2026-12-08 09:50:11 | Skipping skill 'mailbox' in workspace 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default: MCP server not configured: qwenpawmail
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/runtime/builder.py:700 |
+2026-12-08 09:50:11 | Governance started: 
+dir=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspa
+ces/default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/context/__init__.
+py:169 | 2026-12-08 09:50:11 | scroll: wiring components 
+(workspace_dir=/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwen
+paw/workspaces/default, session_id=cli:to:default:1796694610464:e3818d50)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/runtime/builder.py:1241 
+| 2026-12-08 09:50:11 | scroll: sandbox unavailable or disabled for 
+recall_history_python — registering only the structured recall_history tool (no 
+approval prompt, works without a sandbox)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/runtime/builder.py:589 |
+2026-12-08 09:50:12 | builder: built agent for 
+session=cli:to:default:1796694610464:e3818d50 agent=default 
+model=mock/mock-model tools=26
+ERROR 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/skill_system/regi
+stry.py:1317 | 2026-12-08 09:50:12 | Skipping skill 'mailbox' in workspace 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default: MCP server not configured: qwenpawmail
+INFO:     127.0.0.1:35886 - "POST /api/console/chat HTTP/1.1" 200 OK
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/context/scroll/ma
+nager.py:532 | 2026-12-08 09:50:12 | scroll: compact timing 
+outcome=at_or_below_trigger total=78.9ms persist=36.5ms prepare_input=41.7ms 
+count_tokens=0.7ms
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/chats/session.py:303
+| 2026-12-08 09:50:12 | Saved session state to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/sessions/console/cli_cli--to--default--1796694610464--e3818d50.json 
+successfully.
+
+🤖 [09:50:12] Bot (MessageType.MESSAGE)
+MOCK-REPLY: ok (system=17837 chars, tools=27, msgs=2)
+
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/chats/session.py:454
+| 2026-12-08 09:50:12 | Get session state dict from 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/sessions/console/cli_cli--to--default--1796694610464--e3818d50.json 
+successfully.
+📝 Turn 110 (in 100 · out 10) · Context 124 / 200.0K (0.1%)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/base.py:207
+6 | 2026-12-08 09:50:12 | Usage for session 
+cli:to:default:1796694610464:e3818d50: {'provider_id': 'mock', 'model_name': 
+'mock-model', 'prompt_tokens': 100, 'last_prompt_tokens': 100, 
+'completion_tokens': 10, 'total_tokens': 110, 'cache_read_tokens': 0, 
+'cache_write_tokens': 0, 'cache_eligible_input_tokens': 0, 'cache_observed': 
+False, 'cache_hit_rate': None, 'context_size': 200000, 'compact_threshold': 0.8,
+'session_cache_read_tokens': 0, 'session_cache_eligible_input_tokens': 0, 
+'session_cache_observed': False, 'session_cache_hit_rate': None}
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/chats/session.py:408
+| 2026-12-08 09:50:12 | Updated session state key 'agent.state' in 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/sessions/console/cli_cli--to--default--1796694610464--e3818d50.json 
+successfully.
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/console/cha
+nnel.py:548 | 2026-12-08 09:50:12 | console stream done: event_count=7 
+has_response=True
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:98 | 
+2026-12-08 09:54:04 | Executing plugin shutdown (mode=shutdown)...
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'modelscope-hub'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'clawhub-hub'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'qwenpaw-hub'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'aliyun-hub'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'azure_bot'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'azure-bot'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'dingtalk'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'dingtalk'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'discord'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'discord'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'feishu'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'feishu'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'imessage'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'imessage'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'matrix'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'matrix'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'mattermost'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'mattermost'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'mqtt'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'mqtt'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'onebot'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'onebot'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'qq'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'qq'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'sip'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'sip'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'slack'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'slack'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'telegram'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'telegram'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'voice'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'voice'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'wecom'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'wecom'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'xiaoyi'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'xiaoyi'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/registry.py:1132
+| 2026-12-08 09:54:04 | Unregistered channel 'yuanbao'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'yuanbao'
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/plugins/loader.py:4516 |
+2026-12-08 09:54:04 | Shutdown hooks finished for plugin 'wechat'
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:215 | 
+2026-12-08 09:54:04 | Stopping MultiAgentManager...
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:936 | 2026-12-08 09:54:04 | Stopping agent instance: default (final=True)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:936 | 2026-12-08 09:54:04 | Stopping agent instance: QwenPaw_QA_Agent_0.2 
+(final=True)
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/console/cha
+nnel.py:844 | 2026-12-08 09:54:04 | console channel stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/console/cha
+nnel.py:844 | 2026-12-08 09:54:04 | console channel stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:566 | 2026-12-08 09:54:04 | Cleanup loop stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:566 | 2026-12-08 09:54:04 | Cleanup loop stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:505 | 2026-12-08 09:54:04 | Stopped all queues: total=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/channels/unified_que
+ue_manager.py:505 | 2026-12-08 09:54:04 | Stopped all queues: total=0
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/driver_config_watche
+r.py:65 | 2026-12-08 09:54:04 | DriverConfigWatcher stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/driver_config_watche
+r.py:65 | 2026-12-08 09:54:04 | DriverConfigWatcher stopped
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/agent_config_watcher
+.py:127 | 2026-12-08 09:54:04 | AgentConfigWatcher stopped for agent default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/agent_config_watcher
+.py:127 | 2026-12-08 09:54:04 | AgentConfigWatcher stopped for agent 
+QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:396 | 2026-12-08 09:54:04 | ReMeLightMemoryManager closing: 
+agent_id=default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/agents/memory/reme_light
+_memory_manager.py:396 | 2026-12-08 09:54:04 | ReMeLightMemoryManager closing: 
+agent_id=QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:769 | 2026-12-08 09:54:05 | Saved 0 chunks to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_store/file_chunks_default_v1.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_graph/local
+_file_graph.py:45 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_graph/default.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_catalog/dream.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_catalog/digest.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+default/mem_metadata/file_catalog/default.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:994 | 2026-12-08 09:54:05 | Workspace stopped: default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/multi_agent_manager.
+py:835 | 2026-12-08 09:54:05 | Agent stopped and removed: default
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_store/local
+_file_store.py:769 | 2026-12-08 09:54:05 | Saved 0 chunks to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_store/file_chunks_default_v1.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_graph/local
+_file_graph.py:45 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_graph/default.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_catalog/dream.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_catalog/digest.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/reme/components/file_catalog/loc
+al_file_catalog.py:33 | 2026-12-08 09:54:05 | Saved 0 nodes to 
+/workspace/personal-agent-series/2026-12-08/sb/qwenpaw/home/.qwenpaw/workspaces/
+QwenPaw_QA_Agent_0.2/mem_metadata/file_catalog/default.jsonl.zst
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/workspace/workspace.
+py:994 | 2026-12-08 09:54:05 | Workspace stopped: QwenPaw_QA_Agent_0.2
+INFO 
+tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/multi_agent_manager.
+py:835 | 2026-12-08 09:54:05 | Agent stopped and removed: QwenPaw_QA_Agent_0.2
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:767 | 
+2026-12-08 09:54:05 | Stopping BackupManager...
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:777 | 
+2026-12-08 09:54:05 | Stopping local model server...
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:800 | 
+2026-12-08 09:54:05 | Stopping TokenUsageManager...
+INFO tools/qwenpaw-venv/lib/python3.12/site-packages/qwenpaw/app/_app.py:834 | 
+2026-12-08 09:54:05 | Application shutdown complete
+INFO:     Application shutdown complete.
+INFO:     Finished server process [764560]

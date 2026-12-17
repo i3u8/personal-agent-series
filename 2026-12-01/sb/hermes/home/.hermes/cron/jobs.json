@@ -1,0 +1,65 @@
+{
+  "jobs": [
+    {
+      "id": "427ab0b2d9bc",
+      "name": "digest-test",
+      "prompt": "CRON-FIRE: write the evening digest",
+      "skills": [],
+      "skill": null,
+      "model": null,
+      "provider": null,
+      "base_url": null,
+      "script": null,
+      "no_agent": false,
+      "monitor_script": null,
+      "monitor_url": null,
+      "monitor_state": null,
+      "context_from": null,
+      "schedule": {
+        "kind": "interval",
+        "minutes": 1,
+        "display": "every 1m"
+      },
+      "schedule_display": "every 1m",
+      "repeat": {
+        "times": null,
+        "completed": 2
+      },
+      "enabled": false,
+      "state": "paused",
+      "paused_at": "2026-12-01T09:16:52.591475+08:00",
+      "paused_reason": null,
+      "created_at": "2026-12-01T09:14:08.898525+08:00",
+      "next_run_at": "2026-12-01T09:17:47.213780+08:00",
+      "last_run_at": "2026-12-01T09:16:47.213780+08:00",
+      "last_status": "ok",
+      "last_error": null,
+      "last_delivery_error": null,
+      "last_delivery_unverified": null,
+      "last_failure": null,
+      "failure_streak": 0,
+      "deliver": "origin",
+      "origin": {
+        "platform": "local",
+        "chat_id": "local-ca5678f0993dce0dfe5df48777d7919b0b61dbb7aa53dc931324220ef0433295",
+        "chat_name": null,
+        "thread_id": null,
+        "user_id": "uid:1000",
+        "scope_id": null
+      },
+      "enabled_toolsets": null,
+      "workdir": null,
+      "last_dispatch": {
+        "scheduled_at": "2026-12-01T09:16:22.934067+08:00",
+        "dispatched_at": "2026-12-01T09:16:46.838665+08:00",
+        "lateness_seconds": 23.9,
+        "kind": "on_time"
+      },
+      "fire_claim": null,
+      "canonical_completions": [
+        "d406260b38d74fcd9cd965dd667922cc"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-01T09:16:52.592511+08:00"
+}

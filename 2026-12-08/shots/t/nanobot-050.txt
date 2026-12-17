@@ -1,0 +1,17 @@
+$ nanobot --version
+🐈 nanobot v0.5.0
+$ grep restrictToWorkspace ~/.nanobot/config.json      # fresh `nanobot onboard`
+    "restrictToWorkspace": true,
+$ nanobot agent -m 'TOOL:exec {"command":"cat /etc/hostname"}'
+🐈 nanobot
+  ↳ $ cat /etc/hostname
+MOCK: tool returned -> Error: Command blocked by safety guard (path outside
+working dir)  Note: this is a hard policy boundary, not a transient failure. Do
+NOT retry with shell tricks
+
+$ nanobot agent -m 'TOOL:tool_search {"query":"shelf"};;TOOL:call_tool {"name":"mcp_demo_shelf_lookup","arguments":{"title":"Dune"}}'
+🐈 nanobot
+  ↳ tool_search("shelf")
+  ↳ demo::shelf_lookup("Dune")
+                    INFO     Processing request of type CallToolRequest
+MOCK: tool returned -> shelf code for Dune: M-2647

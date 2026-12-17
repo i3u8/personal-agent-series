@@ -1,0 +1,64 @@
+$ openclaw cron run 09b326ed-2c30-47b8-a171-e3b61113e863 --wait
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+{
+  "ok": true,
+  "enqueued": true,
+  "runId": "cron-request.2ef3890c-3da2-4cd3-8d15-017e1b82847b",
+  "processInstanceId": "41518949-ff68-45ef-915c-8f86a0424dca",
+  "completed": true,
+  "status": "error",
+  "completionStatus": "failed",
+  "run": {
+    "ts": 1797297837972,
+    "jobId": "09b326ed-2c30-47b8-a171-e3b61113e863",
+    "action": "finished",
+    "status": "error",
+    "completionStatus": "failed",
+    "error": "cron classifier: execution_denied failure from exec (SYSTEM_RUN_DENIED): exec denied: host=gateway security=deny",
+    "summary": "exec denied: host=gateway security=deny",
+    "runId": "cron-request.2ef3890c-3da2-4cd3-8d15-017e1b82847b",
+    "diagnostics": {
+      "summary": "cron classifier: execution_denied failure from exec (SYSTEM_RUN_DENIED): exec denied: host=gateway security=deny",
+      "entries": [
+        {
+          "ts": 1797297837880,
+          "source": "tool",
+          "severity": "error",
+          "message": "exec denied: host=gateway security=deny"
+        },
+        {
+          "ts": 1797297837881,
+          "source": "agent-run",
+          "severity": "error",
+          "message": "cron classifier: execution_denied failure from exec (SYSTEM_RUN_DENIED): exec denied: host=gateway security=deny"
+        }
+      ]
+    },
+    "runAtMs": 1797297835218,
+    "durationMs": 2754,
+    "nextRunAtMs": 1797319347668,
+    "model": "mock-model",
+    "provider": "custom-127-0-0-1-8816",
+    "usage": {
+      "input_tokens": 200,
+      "output_tokens": 20,
+      "total_tokens": 220
+    },
+    "delivered": false,
+    "deliveryStatus": "not-requested",
+    "delivery": {
+      "intended": {
+        "channel": "last",
+        "to": null,
+        "source": "last"
+      },
+      "fallbackUsed": false,
+      "delivered": false
+    },
+    "sessionId": "b0a40505-89ab-49a1-b41a-7718783cda1c",
+    "sessionKey": "agent:main:cron:09b326ed-2c30-47b8-a171-e3b61113e863:run:b0a40505-89ab-49a1-b41a-7718783cda1c",
+    "jobName": "deny-probe"
+  }
+}
+[exit 1]
+ls: cannot access '/tmp/pa15-cron-canary-oc11': No such file or directory

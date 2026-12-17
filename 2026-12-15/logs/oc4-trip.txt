@@ -1,0 +1,52 @@
+$ openclaw agent --session-key agent:main:trip -m "I always want a window seat, and the budget cap is 1800 per person. Plan the March 2027 Tokyo offsite."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=3)
+[agents/agent-command] [agent] run 8770d8a6-a2e7-4510-a807-69929c7fadf2 ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=6)
+[agents/agent-command] [agent] run c464836d-34fe-4ce2-b6cf-063d5c6a9fec ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=9)
+[agents/agent-command] [agent] run 4a47b62a-cb90-480e-b65d-96af211fb043 ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Decision: we fly ANA, not JAL."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=12)
+[agents/agent-command] [agent] run c6313027-d555-4083-8249-21571402ff0c ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=15)
+[agents/agent-command] [agent] run 6b851868-6447-4229-9f00-c026b9d92917 ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]
+$ openclaw agent --session-key agent:main:trip -m "/compact"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Slash commands cannot be executed via --message from the CLI. Use: openclaw sessions compact <key>
+[exit 1]
+$ openclaw agent --session-key agent:main:trip -m "What is our booking ref and which airline did we pick?"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+[agents/project-memory-bootstrap] project memory recall skipped: 1000ms budget exceeded; continuing without project candidates
+MOCK-REPLY: ok (system=48290 chars, tools=16, msgs=18)
+[agents/agent-command] [agent] run f1a65517-2c47-4f34-a2e9-78c35f0ba29e ended with stopReason=stop
+[memory] memory_index_chunks_vec not updated — semantic vector embeddings unavailable — no vector dimensions resolved. Vector recall degraded. Further duplicate warnings suppressed.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+[exit 0]

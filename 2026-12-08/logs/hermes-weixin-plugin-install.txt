@@ -1,0 +1,30 @@
+the encrypted CDN, and cron home-channel delivery (deliver=weixin). Installed by
+default on Hermes 0.24.0 and newer; it stays idle until you log in. Formerly 
+built into Hermes core; existing users are migrated automatically. Disclosure — 
+messages and media travel between Tencent's iLink servers 
+(ilinkai.weixin.qq.com, novac2c.cdn.weixin.qq.com) and your Hermes gateway using
+the bot token from your own QR login, which is saved in your profile's .env and 
+weixin/accounts/. The plugin also downloads image URLs that appear in replies so
+it can send them as native media. This plugin requires env var(s): 
+WEIXIN_ACCOUNT_ID, WEIXIN_TOKEN. Requires Hermes >=0.22.3.
+Cloning https://github.com/NousResearch/hermes-official-plugins (subdir: 
+weixin)...
+
+weixin requires the following environment variables:
+
+  WEIXIN_ACCOUNT_ID — iLink Bot account ID obtained through QR login in hermes 
+gateway setup
+  WEIXIN_ACCOUNT_ID: 
+  Skipped (you can set these later in ~/.hermes/.env)
+
+╭──────────────────────────────── ✓ Installed ─────────────────────────────────╮
+│ Plugin installed:                                                            │
+│ https://github.com/NousResearch/hermes-official-plugins#weixin               │
+│ Location:                                                                    │
+│ /workspace/personal-agent-series/2026-12-08/sb/hermes/home/.hermes/plugins/w │
+│ eixin                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Plugin installed but not enabled. Run `hermes plugins enable weixin` to 
+activate.
+

@@ -1,0 +1,19 @@
+$ openclaw cron add --name digest-test --every 1m --agent main --message "CRON-FIRE: write the evening digest"
+  "ownerProfileId": "gateway-owner",
+  "state": {
+    "nextRunAtMs": 1796088120301
+  },
+  "updatedAtMs": 1796088060301,
+  "configRevision": "sha256:pgOQuphf2B58-FDaD_LlmqyNQZrnDSTVLc1B9Mfr5lk",
+  "nextRunAtMs": 1796088120301,
+  "deliveryPreview": {
+    "label": "announce -> last",
+    "detail": "last -> no route, will be blocked: Channel is required (no configured channels detected). Run openclaw channels add to configure one, or pass --channel <channel> after enabling a channel. Use openclaw channels list --all to see available channel ids. Set delivery.channel explicitly or use a main session with a previous channel. Configure a channel and delivery target, or use delivery:{mode:\"none\"} for no automatic delivery."
+  }
+}
+$ openclaw cron list
+ID                                   Declaration              Name                     Schedule                         Next       Last       Status              Target    Delivery                                                         Agent ID   Owner                    Model               
+ac51047d-0e96-43bd-a436-44e115b895e4 -                        digest-test              every 1m                         in <1m     -          idle                isolated  announce -> last (last -> no route, will be blocked: Channel ... main       -                        -
+372b0a92-8a2a-4c00-9564-2645c7dd215b -                        Proactive check (main)   every 30m                        in 28m     -          idle                sessio... announce -> last (owner has no route: Owner delivery unavaila... main       -                        -
+  policies: idle only=true; delivery target=owner; skip if scratch empty=true
+9f040676-9827-4d0c-b3d9-b1fbde567d2e memory-core:memory-dr... Memory Dreaming Promo... cron 0 3 * * * (exact)           in 18h     -          idle                isolated  not requested (not requested)                                    main       -                        -

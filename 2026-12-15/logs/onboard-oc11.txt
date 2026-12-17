@@ -1,0 +1,9 @@
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Warning: Assumed text-only input for 1 custom model with unknown image support. Use --custom-model-id with --custom-image-input for an image-capable model.
+[state/agent-db] agent database clean-close receipt: written; agent=main
+Workspace OK: ~/.openclaw/workspace
+Sessions OK: ~/.openclaw/agents/main/sessions
+Updated config: ~/.openclaw/openclaw.json
+  Backup: ~/.openclaw/openclaw.json.bak
+Tool profile: full (tools.profile). This profile allows every tool, including files, commands, the web and plugins.
+Tip: run `openclaw configure --section web` to store your Brave API key for web_search. Docs: https://docs.openclaw.ai/tools/web

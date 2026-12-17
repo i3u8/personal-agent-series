@@ -1,0 +1,4 @@
+$ openclaw sessions compact "agent:main:trip"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Compaction failed for session agent:main:trip: Compaction could not produce a summary, so nothing was compacted (cold summary: missing sections: ## Goal, ## Pending asks, ## In progress, ## Next, ## Done, ## Decisions, ## Constraints, ## Exact identifiers, ## Unverified; second cold summary: missing sections: ## Goal, ## Pending asks, ## In progress, ## Next, ## Done, ## Decisions, ## Constraints, ## Exact identifiers, ## Unverified)..
+[exit 1]

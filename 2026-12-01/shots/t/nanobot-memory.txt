@@ -1,0 +1,18 @@
+$ nanobot agent -s t2 -m "TOOL:write_file {...memory/MEMORY.md...}"
+
+🐈 nanobot
+  ↳ write memory/MEMORY.md
+MOCK: tool returned -> Successfully wrote 113 characters to 
+/workspace/personal-agent-series/2026-12-01/sb/nanobot/home/.nanobot/workspace/m
+emory/MEMORY.md
+$ cat ~/.nanobot/workspace/memory/MEMORY.md
+# Long-term Memory
+
+## Preferences
+
+- Always reply in Chinese.
+- Timezone: Asia/Shanghai. Daily digest at 21:00.
+$ nanobot agent -s fresh -m "what do you know about me?"
+
+🐈 nanobot
+MOCK-REPLY: ok (system=3551 chars, tools=21, msgs=2)

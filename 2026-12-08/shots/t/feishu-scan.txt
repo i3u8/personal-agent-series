@@ -1,0 +1,16 @@
+$ python app.py            # CowAgent 2.3.0, "channel_type": "feishu", no feishu_app_id
+[INFO][2026-12-08 09:53:38][feishu_channel.py:219] - [FeiShu] 检测到尚未配置 feishu_app_id / feishu_app_secret，正在向飞书申请一键创建应用...
+[INFO][2026-12-08 09:53:40][feishu_channel.py:143] - [FeiShu] One-click 飞书应用创建二维码（请用飞书 App 扫码）：
+  [QR code omitted]
+  或点击链接创建: https://open.feishu.cn/page/launcher?user_code=<redacted>&from=sdk&tp=sdk&source=python-sdk%2Fcowagent
+  等待扫码...
+
+$ nanobot channels login feishu          # nanobot 0.5.0
+🐈 Feishu Login
+
+Authorize with the mobile app. nanobot will save the new bot credentials.
+
+Preparing Feishu/Lark login...
+
+Scan with Feishu or Lark
+  [QR code omitted]

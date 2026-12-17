@@ -1,0 +1,72 @@
+[INFO][2026-12-08 09:53:35][config.py:591] -   ____                _                    _   
+[INFO][2026-12-08 09:53:35][config.py:592] -  / ___|_____      __ / \   __ _  ___ _ __ | |_ 
+[INFO][2026-12-08 09:53:35][config.py:593] - | |   / _ \ \ /\ / // _ \ / _` |/ _ \ '_ \| __|
+[INFO][2026-12-08 09:53:35][config.py:594] - | |__| (_) \ V  V // ___ \ (_| |  __/ | | | |_ 
+[INFO][2026-12-08 09:53:35][config.py:595] -  \____\___/ \_/\_//_/   \_\__, |\___|_| |_|\__|
+[INFO][2026-12-08 09:53:35][config.py:596] -                           |___/                 
+[INFO][2026-12-08 09:53:35][config.py:597] - 
+[INFO][2026-12-08 09:53:35][config.py:727] - [INIT] load config: {'cow_lang': 'en', 'channel_type': 'feishu', 'bot_type': 'custom:mock0001', 'custom_providers': [{'id': 'mock0001', 'name': 'mock', 'api_key': '********', 'api_base': 'http://127.0.0.1:8801/v1', 'model': 'mock-model'}], 'model': 'mock-model', 'agent': True, 'agent_permission_mode': 'full-access', 'subagent': {'enabled': True, 'max_concurrent': 3}, 'knowledge': True, 'self_evolution_enabled': True, 'mcp_tool_retrieval_enabled': False}
+[INFO][2026-12-08 09:53:35][config.py:730] - [INIT] ========================================
+[INFO][2026-12-08 09:53:35][config.py:731] - [INIT] System Initialization
+[INFO][2026-12-08 09:53:35][config.py:732] - [INIT] ========================================
+[INFO][2026-12-08 09:53:35][config.py:733] - [INIT] Language: en
+[INFO][2026-12-08 09:53:35][config.py:734] - [INIT] Channel: feishu
+[INFO][2026-12-08 09:53:35][config.py:735] - [INIT] Model: mock-model
+[INFO][2026-12-08 09:53:35][config.py:741] - [INIT] Mode: Agent (workspace: /workspace/personal-agent-series/2026-12-08/sb/cow/home/cow)
+[INFO][2026-12-08 09:53:35][config.py:752] - [INIT] Debug: False
+[INFO][2026-12-08 09:53:35][config.py:753] - [INIT] ========================================
+[INFO][2026-12-08 09:53:35][app.py:749] - [App] Synced 3 builtin skill(s) to workspace of agent 'default'
+[INFO][2026-12-08 09:53:35][scheduler_service.py:118] - [Scheduler] Scheduler loop started
+[INFO][2026-12-08 09:53:35][integration.py:311] - [Scheduler] Global service initialized, store=/workspace/personal-agent-series/2026-12-08/sb/cow/home/cow/scheduler/tasks.json
+[INFO][2026-12-08 09:53:35][trigger.py:106] - [Evolution] Idle trigger started
+[INFO][2026-12-08 09:53:35][app.py:865] - [App] Starting channels: ['feishu', 'web']
+[INFO][2026-12-08 09:53:38][godcmd.py:221] - [Godcmd] 因未设置口令，本次的临时口令为NTK4J6。
+[INFO][2026-12-08 09:53:38][channel.py:1560] - [WebChannel] Available channels (edit `channel_type` in config.json to switch, separate multiple with commas):
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   1. web              - Web
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   2. terminal         - Terminal
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   3. telegram         - Telegram
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   4. slack            - Slack
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   5. discord          - Discord
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   6. weixin           - WeChat
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   7. feishu           - Feishu
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   8. dingtalk         - DingTalk
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]   9. wecom_bot        - WeCom Bot
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]  10. wechatcom_app    - WeCom App
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]  11. wechat_kf        - WeChat Customer Service
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]  12. wechatmp         - WeChat Official Account
+[INFO][2026-12-08 09:53:38][channel.py:1595] - [WebChannel]  13. wechatmp_service - WeChat Official Account (Service)
+[INFO][2026-12-08 09:53:38][channel.py:1596] - [WebChannel] ✅ Web console is running
+[INFO][2026-12-08 09:53:38][channel.py:1597] - [WebChannel] 🌐 Local access: http://localhost:9899
+[INFO][2026-12-08 09:53:38][channel.py:1603] - [WebChannel] 🔒 Listening on 127.0.0.1 only (local access). For public access, set web_host to 0.0.0.0 and configure web_password
+[INFO][2026-12-08 09:53:38][feishu_channel.py:219] - [FeiShu] 检测到尚未配置 feishu_app_id / feishu_app_secret，正在向飞书申请一键创建应用...
+[INFO][2026-12-08 09:53:40][feishu_channel.py:143] - [FeiShu] One-click 飞书应用创建二维码（请用飞书 App 扫码）：
+
+============================================================
+  飞书一键创建应用：请使用 飞书 App 扫描下方二维码
+  （二维码 10 分钟内有效，仅供一次扫描）
+============================================================
+█▀▀▀▀▀▀▀██▀███▀███▀█▀██▀▀▀███▀█▀▀▀▀▀▀▀█
+█ █▀▀▀█ █▄ ▀ ▄█ ▄▀████ ▀▀▄▄▀▄▀█ █▀▀▀█ █
+█ █   █ █▄▄▀▄▀▄ █▀▄█▀ ███▄ ▄█▀█ █   █ █
+█ ▀▀▀▀▀ █ █ █▀▄▀▄ ▄ █▀▄ █ █▀▄ █ ▀▀▀▀▀ █
+█▀▀▀▀▀█▀▀▀▀▀█ ▀ █▄▀██   ▄▄▀▀  ▀█▀█▀█▀██
+█▄▄▀▄▀█▀▀█▀█▀▀█▀▀▄█▄▄▄▄ ▄ █▀▀  ▀▄█  ▄▀█
+█ ▄█ █▀▀▀▄▄█ ▀▀▀▄█▀▄▄▄ ▀█▄▀  █▄ █  ▀▄▀█
+██▄█▀▄ ▀▄██ █  █▀▄  ▄▀ ▀██▀▄▀▄▀█ ▀█  ▀█
+█  █ ▀▄▀  █▀██▀▄  ▀▀ █ ▀▀█▀█▄▄▀▀▀▀ ▀█ █
+█▄██▄▄▄▀▀█▄▀▄▀█▀▀ ▀▄▄▄▄▀▄▄  ▀ █▀ ██  ▀█
+█▄█▀ ▀▀▀▄▀▀▄ ▀▀▄▄▀▀▄█▄  █▀▀ █▄ ▀█ ▀▀▀ █
+█▄▀█▄  ▀▄▄▄▄▄█▀▄▀▄▀▀▄  ▄▄▀█ ▀▀▀█ ██  ▀█
+███▄█▀ ▀  ▄▀█▀█▀ ▀▀█▄▀▄▄█▀▀  ▄█▀▄▀█▀▀ █
+█ ▄ ▄ █▀ ▄█ ▄█▀▀▀  ▄▄ ▄▀▄█▀▄▀ ▀█▄▀ █ ▀█
+█ █  █ ▀ ▄▄▀▄▀▀▀▄ ▀█▀ ▄▀ ▀▀ ▀  ▀ ▀▀▀█▄█
+█▀▀▀▀▀▀▀█  █▄█▀█▀▀██▄▀▄▀▄██▀▄ █▀█ ██▀▀█
+█ █▀▀▀█ █▀█ █ ▀  ▄▀█▀▄▄▀▄ ▀ ▀ ▀▀▀ ▀▀  █
+█ █   █ █ █▄▄█ ▀▀ ▀▀▄ ▄▄▄█▀▄▀█ ▄▀▄▀ ▀▀█
+█ ▀▀▀▀▀ █  █▄█▀ ▀█▀▄ ▄▄▀ ██▀▄▄█ ▀  ▀▀ █
+▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀
+  或点击链接创建: https://open.feishu.cn/page/launcher?user_code=P2F9-VDGQ&from=sdk&tp=sdk&source=python-sdk%2Fcowagent
+  等待扫码...
+
+[INFO][2026-12-08 09:53:55][app.py:499] - signal 15 received, exiting...
+[INFO][2026-12-08 09:53:55][config.py:464] - [Config] User datas saved.

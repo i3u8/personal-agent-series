@@ -1,0 +1,11 @@
+oc4-bad REQ 6 tools 0 msgs 2 bytes 3270
+oc4-bad REQ 7 tools 0 msgs 2 bytes 2569
+oc4-bad REQ 8 tools 0 msgs 2 bytes 3860
+oc4-bad REQ 9 tools 0 msgs 2 bytes 3122
+oc4-bad REQ 10 tools 0 msgs 2 bytes 3860
+oc4-bad REQ 11 tools 0 msgs 2 bytes 3122
+oc4-good REQ 6 tools 0 msgs 2 bytes 3270
+oc4-good REQ 7 tools 0 msgs 2 bytes 2569
+oc11-good REQ 6 tools 14 msgs 13 bytes 47563
+oc4-good summary chars 2400
+oc11 summary chars 1319

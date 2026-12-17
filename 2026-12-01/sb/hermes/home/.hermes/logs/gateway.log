@@ -1,0 +1,59 @@
+2026-12-01 09:13:19,940 INFO gateway.control_socket: Gateway control socket listening at /workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes/gateway.sock
+2026-12-01 09:13:20,473 INFO gateway.run: Starting Hermes Gateway...
+2026-12-01 09:13:20,498 INFO gateway.run: Session storage: /workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes/sessions
+2026-12-01 09:13:20,511 INFO gateway.run: Agent budget: max_iterations=unlimited (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-12-01 09:13:20,511 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-12-01 09:13:20,846 WARNING gateway.run: No messaging platforms enabled.
+2026-12-01 09:13:20,846 INFO gateway.run: Gateway will continue running for cron job execution.
+2026-12-01 09:13:21,147 INFO gateway.run: Channel directory built: 0 target(s)
+2026-12-01 09:13:22,386 INFO gateway.run: Model context warmed: mock-model -> 200000 tokens (config)
+2026-12-01 09:13:22,387 INFO gateway.run: Turn machinery warmed in 1.5s (19 tool schema(s) materialized)
+2026-12-01 09:13:22,441 INFO gateway.run: Press Ctrl+C to stop
+2026-12-01 09:13:22,447 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes/kanban/.dispatcher.lock)
+2026-12-01 09:13:22,447 INFO gateway.run: kanban dispatcher: kanban.max_in_progress unset; using memory-derived default max_in_progress=8 (set kanban.max_in_progress in config.yaml to override)
+2026-12-01 09:13:22,454 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-12-01 09:13:22,468 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-12-01 09:13:22,468 INFO gateway.run: Auto-started gateway: exits after 600s with no clients, adapters, cron/kanban work or admissions (gateway.unmanaged_idle_exit_seconds)
+2026-12-01 09:13:22,873 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:304be79b7a msg_len=5 reply_to_id=None
+2026-12-01 09:13:24,869 INFO gateway.run: response ready: platform=local chat=local-32023c991fa8b9202c4c91487892684d00e06ab7c77dfa1345a63bf927a08741 session=agent:main:local:dm:local-32023c991fa8b9202c4c91487892684d00e06ab7c77dfa1345a63bf927a08741 time=2.0s api_calls=1 response=52 chars
+2026-12-01 09:13:24,897 INFO gateway.platforms.base: [Local] Sending response (52 chars) to local-32023c991fa8b9202c4c91487892684d00e06ab7c77dfa1345a63bf927a08741
+2026-12-01 09:13:27,449 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-12-01 09:13:40,430 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:d6792fec9c msg_len=153 reply_to_id=None
+2026-12-01 09:13:40,593 INFO gateway.run: response ready: platform=local chat=local-a7c5296d038089582a3f9e125bb012da06fe73c4ac2ff29209ba0724611c3d5f session=agent:main:local:dm:local-a7c5296d038089582a3f9e125bb012da06fe73c4ac2ff29209ba0724611c3d5f time=0.2s api_calls=2 response=182 chars
+2026-12-01 09:13:40,607 INFO gateway.platforms.base: [Local] Sending response (182 chars) to local-a7c5296d038089582a3f9e125bb012da06fe73c4ac2ff29209ba0724611c3d5f
+2026-12-01 09:13:41,056 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:ed8eeb35c5 msg_len=26 reply_to_id=None
+2026-12-01 09:13:41,134 INFO gateway.run: response ready: platform=local chat=local-fb9a404e0c8f8ffe9df35856937a70180e09a5f7102d55b5133218baee826e5c session=agent:main:local:dm:local-fb9a404e0c8f8ffe9df35856937a70180e09a5f7102d55b5133218baee826e5c time=0.1s api_calls=1 response=52 chars
+2026-12-01 09:13:41,148 INFO gateway.platforms.base: [Local] Sending response (52 chars) to local-fb9a404e0c8f8ffe9df35856937a70180e09a5f7102d55b5133218baee826e5c
+2026-12-01 09:13:49,088 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:e954753f65 msg_len=1474 reply_to_id=None
+2026-12-01 09:13:49,202 INFO gateway.run: response ready: platform=local chat=local-f5ae495b0cb011eb79aece1543a68c1abb6e0f52800ca52a2e0d379dab933d1e session=agent:main:local:dm:local-f5ae495b0cb011eb79aece1543a68c1abb6e0f52800ca52a2e0d379dab933d1e time=0.1s api_calls=2 response=182 chars
+2026-12-01 09:13:49,218 INFO gateway.platforms.base: [Local] Sending response (182 chars) to local-f5ae495b0cb011eb79aece1543a68c1abb6e0f52800ca52a2e0d379dab933d1e
+2026-12-01 09:14:08,815 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:77f7b83e0a msg_len=174 reply_to_id=None
+2026-12-01 09:14:08,965 INFO gateway.run: response ready: platform=local chat=local-ca5678f0993dce0dfe5df48777d7919b0b61dbb7aa53dc931324220ef0433295 session=agent:main:local:dm:local-ca5678f0993dce0dfe5df48777d7919b0b61dbb7aa53dc931324220ef0433295 time=0.1s api_calls=2 response=183 chars
+2026-12-01 09:14:08,987 INFO gateway.platforms.base: [Local] Sending response (183 chars) to local-ca5678f0993dce0dfe5df48777d7919b0b61dbb7aa53dc931324220ef0433295
+2026-12-01 09:16:57,980 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:a9ea392f90 msg_len=49 reply_to_id=None
+2026-12-01 09:16:58,173 INFO gateway.run: response ready: platform=local chat=local-c6c81950c1670b798b46ee630b7b3d2f8df83cd7bf6e411e86d8260c8572d8ef session=agent:main:local:dm:local-c6c81950c1670b798b46ee630b7b3d2f8df83cd7bf6e411e86d8260c8572d8ef time=0.2s api_calls=2 response=68 chars
+2026-12-01 09:16:58,190 INFO gateway.platforms.base: [Local] Sending response (68 chars) to local-c6c81950c1670b798b46ee630b7b3d2f8df83cd7bf6e411e86d8260c8572d8ef
+2026-12-01 09:16:58,687 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:08368c6028 msg_len=77 reply_to_id=None
+2026-12-01 09:16:58,836 INFO gateway.run: response ready: platform=local chat=local-057ca247d7a823d68781066dfaa611a06717987814a92638ace0b507d176a03f session=agent:main:local:dm:local-057ca247d7a823d68781066dfaa611a06717987814a92638ace0b507d176a03f time=0.1s api_calls=2 response=106 chars
+2026-12-01 09:16:58,852 INFO gateway.platforms.base: [Local] Sending response (106 chars) to local-057ca247d7a823d68781066dfaa611a06717987814a92638ace0b507d176a03f
+2026-12-01 09:17:21,402 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:f802f8fc04 msg_len=55 reply_to_id=None
+2026-12-01 09:17:21,580 INFO gateway.run: response ready: platform=local chat=local-8cb88e07861d6d4f1786067139dee4b13ec936412aff0670e4c0e6e750872bd8 session=agent:main:local:dm:local-8cb88e07861d6d4f1786067139dee4b13ec936412aff0670e4c0e6e750872bd8 time=0.2s api_calls=2 response=68 chars
+2026-12-01 09:17:21,599 INFO gateway.platforms.base: [Local] Sending response (68 chars) to local-8cb88e07861d6d4f1786067139dee4b13ec936412aff0670e4c0e6e750872bd8
+2026-12-01 09:18:03,125 INFO gateway.run: inbound message: platform=local user=h:56d7ce10d0 chat=h:68abc03470 msg_len=55 reply_to_id=None
+2026-12-01 09:18:03,474 INFO gateway.run: Exec approval text prompt send (success=True, outcome=sent, message_id=61b8b32426074d58996957585db4e02a, error=None, request_id=08740710aba8417dbb006ff1f326f93b, session=agent:main:local:dm:local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86)
+2026-12-01 09:18:15,913 INFO gateway.run: response ready: platform=local chat=local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86 session=agent:main:local:dm:local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86 time=12.8s api_calls=2 response=183 chars
+2026-12-01 09:18:15,929 INFO gateway.platforms.base: [Local] Sending response (183 chars) to local-3ecfa1f5ab67619c800bd2e5c44d5facf3bd0410f1bd1d82037c042ec0365c86
+2026-12-01 09:26:40,844 INFO gateway.run: Received SIGTERM — initiating shutdown
+2026-12-01 09:26:40,844 WARNING gateway.run: Shutdown context: signal=SIGTERM under_systemd=no supervisor=none parent_pid=53 parent_name=sand-exit-watch loadavg_1m=0.30
+2026-12-01 09:26:40,850 INFO gateway.run: Stopping gateway...
+2026-12-01 09:26:40,854 INFO gateway.run: Shutdown phase: notify_active_sessions done at +0.00s
+2026-12-01 09:26:40,856 INFO gateway.run: Shutdown phase: drain done at +0.01s (drain took 0.00s, timed_out=False, active_at_start=0, active_now=0, cron_at_start=0, cron_now=0, api_at_start=0, api_now=0, deferred_at_start=0, deferred_now=0, deleg_at_start=0, deleg_now=0)
+2026-12-01 09:26:41,010 INFO gateway.run: ✓ local disconnected (0.00s)
+2026-12-01 09:26:41,010 INFO gateway.run: Shutdown phase: all adapters disconnected at +0.16s
+2026-12-01 09:26:41,015 INFO gateway.run: Shutdown phase: final-cleanup tool kill done at +0.16s
+2026-12-01 09:26:41,017 INFO gateway.run: Shutdown phase: executor quiesced at +0.17s
+2026-12-01 09:26:41,030 INFO gateway.run: Shutdown phase: SessionDB close done at +0.18s
+2026-12-01 09:26:41,030 INFO gateway.run: Gateway stopped by an unexpected signal — persisting gateway_state=running so container_boot auto-starts on the next boot (issue #42675)
+2026-12-01 09:26:41,036 INFO gateway.run: Gateway stopped (total teardown 0.19s)
+2026-12-01 09:26:41,039 INFO gateway.run: Gateway housekeeping stopped (idle-task runs settled: True)
+2026-12-01 09:26:41,141 INFO gateway.run: Exiting with code 1 (signal-initiated shutdown without restart request) so the service manager can revive the gateway.

@@ -1,0 +1,11 @@
+$ openclaw agent --agent main --session-key agent:main:mem -m "TOOL:write {path: USER.md, ...}"
+MOCK: tool returned -> Successfully wrote 114 bytes to USER.md
+$ cat ~/.openclaw/workspace/USER.md
+# USER.md - User Model
+
+## Directives
+
+- Always reply in Chinese.
+- Prefer a daily digest at 21:00 Asia/Shanghai.
+$ openclaw agent --agent main --session-key agent:main:fresh2 -m "what do you know about me?"
+MOCK-REPLY: ok (system=47318 chars, tools=16, msgs=3)

@@ -1,0 +1,29 @@
+$ openclaw agent --session-key agent:main:trip2 -m "I always want a window seat, and the budget cap is 1800 per person. Plan the March 2027 Tokyo offsite."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=3)
+[exit 0]
+$ openclaw agent --session-key agent:main:trip2 -m "Flight shortlist: ANA NH920 and JAL JL870. Keep notes in /home/me/trips/tokyo-2027.md"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=6)
+[exit 0]
+$ openclaw agent --session-key agent:main:trip2 -m "Please book a hotel near Shinagawa; booking ref so far is QX7-4421-TYO."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=9)
+[exit 0]
+$ openclaw agent --session-key agent:main:trip2 -m "Decision: we fly ANA, not JAL."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=12)
+[exit 0]
+$ openclaw agent --session-key agent:main:trip2 -m "Compare Hotel A (Prince) and Hotel B (Strings). I heard B may have a cancellation fee but not sure."
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=15)
+[exit 0]
+$ openclaw sessions compact agent:main:trip2
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Compacted session agent:main:trip2 (110 → 570 tokens).
+⚠️ Compaction completed with a degraded summary. Older details, exact identifiers, or pending requests may be missing. Resend important context; /new or a larger model can help.
+[exit 0]
+$ openclaw agent --session-key agent:main:trip2 -m "What is our booking ref and which airline did we pick?"
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+MOCK-REPLY: ok (system=48456 chars, tools=17, msgs=5)
+[exit 0]

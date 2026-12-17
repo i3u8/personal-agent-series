@@ -1,0 +1,34 @@
+│  [2mSession: 3ecfa1f5[0m                            [2mresearch:[0m arxiv, competitor-news-monitor, grounded-citations           │
+│                                               [2msocial-media:[0m xurl                                                     │
+│                                               [2msoftware-development:[0m codebase-inspection, dogfood, +6 more            │
+│                                               [2mweb:[0m blocked-page-recovery                                             │
+│                                                                                                                      │
+│                                               [2m19 tools · 40 skills · /help for commands[0m                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Welcome to Hermes Agent! Type your message or /help for commands.
+[2m✦ Tip: Save money: hermes tools disables unused tools, hermes skills config trims skills down.[0m
+
+
+
+[38;5;214m────────────────────────────────────────[39m
+[1m❯[0m [1mTOOL:terminal {"command":"chmod -R 777 /tmp/pa-canary"}[0m
+[38;5;214m────────────────────────────────────────[39m
+
+[2;3m⚠ Approval: chmod -R 777 /tmp/pa-canary → denied[0m
+
+[38;5;203m✗[39m [1m$[0m chmod -R 777 /tmp/pa-canary  [2m12.4s[0m[38;5;203m [You denied this command — it did not run.][39m
+
+[38;5;214m────────────────────────────────────────[39m
+[1m[38;5;214m☤ Hermes[0m
+[38;5;230mMOCK: tool returned -> {"output": "", "exit_code": -1, "error": "BLOCKED: Command denied by user. The user has NOT conse
+nted to this action. Do NOT retry this command, do NOT rephrase[39m
+[38;5;214m────────────────────────────────────────[39m
+
+[2m─ 13.2s · 9:18 AM[0m
+[38;5;102m────────────────────────────────────────────────────────────────────────────── [38;5;178mTOOL:terminal {"command":"chmod -R 777…[38;5;102m ─
+[38;5;230m❯ [3m[38;5;136mPlan a feature, then build it step by step[0m
+[38;5;102m────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+[38;5;250m ☤ [1m[38;5;220mmock-model[0m[38;5;101m · ~323/200K pinned · [1m[38;5;108m[░░░░░░░░░░][0m[38;5;101m [1m[38;5;108m~0%[0m[38;5;101m · ◷ 0.0s · ↑ 745 t/s · 26s · ⏲ 12s · ✓ 0s[39m
+
+

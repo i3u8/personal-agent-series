@@ -1,0 +1,13 @@
+$ hermes --version
+Hermes Agent v0.23.6 (2026.9.24) · stable · local a6d60eda2aa6
+$ hermes plugins install weixin
+[...] Installed by default on Hermes 0.24.0 and newer; it stays idle until you log in.
+Formerly built into Hermes core; existing users are migrated automatically. [...]
+This plugin requires env var(s): WEIXIN_ACCOUNT_ID, WEIXIN_TOKEN. Requires Hermes >=0.22.3.
+Cloning https://github.com/NousResearch/hermes-official-plugins (subdir: weixin)...
+
+weixin requires the following environment variables:
+  WEIXIN_ACCOUNT_ID — iLink Bot account ID obtained through QR login in hermes gateway setup
+  Skipped (you can set these later in ~/.hermes/.env)
+✓ Plugin installed: https://github.com/NousResearch/hermes-official-plugins#weixin
+Plugin installed but not enabled. Run `hermes plugins enable weixin` to activate.

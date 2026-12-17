@@ -1,0 +1,35 @@
+$ openclaw backup create
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Backup progress: stage=plan phase=start
+Backup progress: stage=sqlite-source-acquisition phase=start sourceBytes=1617920
+Backup progress: stage=sqlite-online-copy phase=start sourceBytes=1617920
+Backup progress: stage=sqlite-source-integrity phase=start sourceBytes=1617920
+Backup progress: stage=sqlite-vacuum phase=start sourceBytes=1617920
+Backup progress: stage=sqlite-hash phase=start sourceBytes=1617920
+Backup progress: stage=sqlite-published-integrity phase=start sourceBytes=1617920
+Backup progress: stage=archive-write phase=start
+Backup skipped 1 volatile file (live sessions, cron logs, queues, managed runtime paths, sockets, pid/tmp).
+Backup archive: /workspace/personal-agent-series/2026-12-15/2026-12-15T09-28-16.782+08-00-openclaw-backup.tar.gz
+Included 1 path:
+- state: ~/.openclaw
+Skipped 5 paths:
+- workspace: ~/.openclaw/workspace (covered by ~/.openclaw)
+- agent: ~/.openclaw/agents/main/agent (covered by ~/.openclaw)
+- plugin skills: ~/.openclaw/plugin-skills (regenerable)
+- managed state: ~/.openclaw/tmp (regenerable)
+- entry: /workspace/personal-agent-series/2026-12-15/sb/oc4/home/.openclaw/logs/openclaw-2026-12-15.log (volatile)
+Created /workspace/personal-agent-series/2026-12-15/2026-12-15T09-28-16.782+08-00-openclaw-backup.tar.gz
+Skipped 1 volatile file (live sessions, cron logs, queues, managed runtime paths, sockets, pid/tmp).
+Backup progress: stage=plan phase=summary runs=1 bytes=0 outputBytes=0 elapsedMs=832 complete=true
+Backup progress: stage=sqlite-source-acquisition phase=summary runs=5 bytes=4820992 outputBytes=0 elapsedMs=58 complete=true
+Backup progress: stage=sqlite-online-copy phase=summary runs=5 bytes=4820992 outputBytes=0 elapsedMs=56 complete=true
+Backup progress: stage=sqlite-source-integrity phase=summary runs=5 bytes=4820992 outputBytes=0 elapsedMs=12 complete=true
+Backup progress: stage=sqlite-vacuum phase=summary runs=5 bytes=4784128 outputBytes=0 elapsedMs=41 complete=true
+Backup progress: stage=sqlite-hash phase=summary runs=5 bytes=4784128 outputBytes=0 elapsedMs=8 complete=true
+Backup progress: stage=sqlite-published-integrity phase=summary runs=5 bytes=4784128 outputBytes=0 elapsedMs=9 complete=true
+Backup progress: stage=archive-write phase=summary runs=1 bytes=5095013 outputBytes=2103910 elapsedMs=142 complete=true
+
+real	0m6.016s
+user	0m7.188s
+sys	0m1.006s
+[exit 0]

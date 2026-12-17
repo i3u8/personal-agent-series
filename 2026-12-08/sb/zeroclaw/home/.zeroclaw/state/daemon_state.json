@@ -1,0 +1,78 @@
+{
+  "components": {
+    "channels": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.698152933+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.698148784+00:00"
+    },
+    "control-plane": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:46:30.007757383+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:46:30.007755094+00:00"
+    },
+    "daemon": {
+      "last_error": "shutdown requested",
+      "last_ok": "2026-12-08T01:46:29.981595081+00:00",
+      "restart_count": 0,
+      "status": "error",
+      "updated_at": "2026-12-08T01:50:19.696468610+00:00"
+    },
+    "enroll": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.696949474+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.696931455+00:00"
+    },
+    "gateway": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.699339622+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.699333022+00:00"
+    },
+    "mqtt": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:46:30.013924535+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:46:30.013922238+00:00"
+    },
+    "relay": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.697409036+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.697406169+00:00"
+    },
+    "scheduler": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.697320258+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.697319547+00:00"
+    },
+    "socket": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.698629864+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.698622406+00:00"
+    },
+    "wss": {
+      "last_error": null,
+      "last_ok": "2026-12-08T01:50:19.697452336+00:00",
+      "restart_count": 0,
+      "status": "ok",
+      "updated_at": "2026-12-08T01:50:19.697451155+00:00"
+    }
+  },
+  "pid": 798209,
+  "updated_at": "2026-12-08T01:50:19.983757059+00:00",
+  "uptime_seconds": 230,
+  "written_at": "2026-12-08T01:50:19.983795848+00:00"
+}

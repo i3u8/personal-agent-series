@@ -1,0 +1,39 @@
+$ openclaw config set agents.defaults.compaction.mode safeguard
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Updated agents.defaults.compaction.mode. Change will apply without restarting the gateway.
+[exit 0]
+$ openclaw config set agents.defaults.compaction.qualityGuard.maxRetries 2 --strict-json
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Updated agents.defaults.compaction.qualityGuard.maxRetries. Change will apply without restarting the gateway.
+[exit 0]
+$ openclaw config set agents.defaults.contextLimits.postCompactionMaxChars 1800 --strict-json
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Updated agents.defaults.contextLimits.postCompactionMaxChars. Change will apply without restarting the gateway.
+[exit 0]
+$ openclaw exec-policy preset deny-all
+openclaw: Retrying with "/usr/local/bin/node" (PATH; recommended security patch).
+Applied exec-policy preset: deny-all
+
+Exec Policy
+┌─────────────────┬────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ Field           │ Value                                                                                              │
+├─────────────────┼────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Config          │ ~/.openclaw/openclaw.json                                                                          │
+│ Approvals       │ ~/.openclaw/state/openclaw.sqlite#exec_approvals_config                                            │
+│ Approvals State │ stored                                                                                             │
+└─────────────────┴────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Effective Policy
+┌────────────┬─────────────────────────────────┬──────────────────────────────────────────────────────┬────────────────┐
+│ Scope      │ Requested                       │ Host                                                 │ Effective      │
+├────────────┼─────────────────────────────────┼──────────────────────────────────────────────────────┼────────────────┤
+│ tools.exec │ host=gateway (tools.exec.host)  │ security=deny (~/.openclaw/state/openclaw.           │ security=deny  │
+│            │ security=deny (tools.exec.mode) │ sqlite#exec_approvals_config defaults.security)      │ ask=off        │
+│            │ ask=off (tools.exec.mode)       │ ask=off (~/.openclaw/state/openclaw.sqlite#exec_     │                │
+│            │                                 │ approvals_config defaults.ask)                       │                │
+│            │                                 │ askFallback=deny (~/.openclaw/state/openclaw.        │                │
+│            │                                 │ sqlite#exec_approvals_config defaults.askFallback)   │                │
+└────────────┴─────────────────────────────────┴──────────────────────────────────────────────────────┴────────────────┘
+
+Effective exec policy is the host approvals policy intersected with requested tools.exec policy. Per-session /exec overrides are not included; run /exec in the relevant session to inspect its current defaults.
+[exit 0]

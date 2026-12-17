@@ -1,0 +1,52 @@
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +232
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+   ╭──────────────────────────────────────────────────────────────────────╮
+   │                                                                      │
+   │                 Update available! 10.34.9 → 12.25.1.                 │
+   │                 Changelog: https://pnpm.io/v/12.25.1                 │
+   │   To update, run: curl -fsSL https://get.pnpm.io/install.sh | sh -   │
+   │                                                                      │
+   ╰──────────────────────────────────────────────────────────────────────╯
+
+Progress: resolved 232, reused 99, downloaded 133, added 232, done
+.../esbuild@0.28.2/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.28.2/node_modules/esbuild postinstall: Done
+
+dependencies:
++ @clack/core 1.2.0
++ @clack/prompts 1.2.0
++ better-sqlite3 13.0.3
++ chat 4.41.1
++ cron-parser 5.5.0
++ kleur 4.1.5
++ yaml 2.9.0
+
+devDependencies:
++ @eslint/js 9.39.5
++ @types/better-sqlite3 7.6.13
++ @types/node 22.19.17
++ eslint 9.39.4
++ eslint-plugin-no-catch-all 1.1.0
++ globals 17.13.0
++ husky 9.1.7
++ prettier 3.9.10
++ tsx 4.23.15
++ typescript 5.9.3
++ typescript-eslint 8.58.2
++ vite 8.3.4
++ vitest 5.0.5
+
+. prepare$ husky
+. prepare: Done
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: better-sqlite3@13.0.3.                              │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Done in 1.1s using pnpm v10.34.9
+exit 0

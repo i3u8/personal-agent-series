@@ -1,0 +1,36 @@
+== openclaw
+nbHits 2951
+  1349 720 2026-04-30 Claude Code refuses requests or charges extra if your commits mention "OpenClaw" id=47963204
+  1099 827 2026-04-03 Tell HN: Anthropic no longer allowing Claude Code subscriptions to use OpenClaw id=47633396
+  802 705 2026-02-22 Google restricting Google AI Pro/Ultra subscribers for using OpenClaw id=47115805
+  667 382 2026-01-30 OpenClaw – Moltbot Renamed Again id=46820783
+== hermes agent
+nbHits 1304
+  52 42 2026-06-05 Hermes Agent – Open-source AI agent with persistent memory id=48419000
+  28 0 2026-08-16 Show HN: Grafana agent observability for Hermes Agent id=49318128
+  9 0 2026-04-29 Tooling Up Hermes Agent id=47945426
+  8 1 2026-05-19 Nous Research edits GitHub issue to remove plagiarism claims about Hermes Agent id=48187581
+== nanobot
+nbHits 2604
+  257 128 2026-02-05 Nanobot: Ultra-Lightweight Alternative to OpenClaw id=46897737
+  135 21 2018-03-04 DNA nanobot 'starves' tumors id=16512840
+  129 65 2022-05-13 Nanobots Can Swim Around a Wound and Kill Bacteria id=31368747
+  24 0 2025-09-18 Show HN: Nanobot – Turn MCP servers into full AI agents id=45294107
+== nanoclaw
+nbHits 424
+  533 224 2026-02-01 Show HN: NanoClaw – “Clawdbot” in 500 lines of TS with Apple container isolation id=46850205
+  169 141 2026-02-22 NanoClaw moved from Apple Containers to Docker id=47113731
+  163 80 2026-02-16 Running NanoClaw in a Docker Shell Sandbox id=47041456
+  151 60 2026-03-13 Run NanoClaw in Docker Sandboxes id=47364397
+== zeroclaw
+nbHits 151
+  8 3 2026-04-10 Show HN: Zeroclawed: Secure Agent Gateway id=47717892
+  6 2 2026-02-17 ZeroClaw - Zero overhead. Zero compromise. 100% Rust. id=47047192
+  5 1 2026-03-06 Show HN: James Library – Local multi-agent research lab (built on ZeroClaw) id=47276507
+  3 0 2026-02-18 ZeroClaw – Rust-native agent that runs on your Rpi id=47055705
+== CowAgent
+nbHits 163
+  11 2 2026-10-24 CowAgent – Open-Source Super AI Assistant id=50218141
+  5 0 2025-01-24 CogAgent: Open-Source Alternative to OpenAI Operator Agent from China id=42810048
+  4 1 2023-12-17 CogAgent-18B – visual-based GUI Agent capabilities id=38670281
+  1 0 2025-11-06 CoAgent = AI-container, RepoZipper = GitHub backups id=45829766

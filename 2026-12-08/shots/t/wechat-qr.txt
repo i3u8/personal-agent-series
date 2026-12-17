@@ -1,0 +1,15 @@
+$ python app.py            # CowAgent 2.3.0, config.json: "channel_type": "weixin"
+[INFO][2026-12-08 09:53:15][app.py:865] - [App] Starting channels: ['weixin', 'web']
+[INFO][2026-12-08 09:53:15][weixin_channel.py:310] - [Weixin] No token found, starting QR login...
+[INFO][2026-12-08 09:53:17][weixin_channel.py:592] - [Weixin] 微信二维码链接: https://liteapp.weixin.qq.com/q/7GiQu1?qrcode=<redacted>&bot_type=3
+  [QR code omitted]
+  请使用微信扫描二维码登录 (二维码约2分钟后过期)
+  等待扫码...
+
+$ nanobot channels login weixin          # nanobot 0.5.0
+🐈 WeChat Login
+  [QR code omitted]
+
+$ qwenpaw app                            # QwenPaw 2.3.0.post1, after qwenpaw[channels] + preset channels-full
+wechat login: scan
+https://liteapp.weixin.qq.com/q/7GiQu1?qrcode=<redacted>&bot_type=3

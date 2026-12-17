@@ -1,0 +1,36 @@
+🐈 Starting nanobot gateway version 0.4.2 on port 18790...
+2026-12-01T09:09:57.576+0800 | INFO    | - | - | Registered 19 tools: ['apply_patch', 'run_cli_app', 'cron', 'edit_file', 'exec_session', 'exec', 'list_dir', 'list_exec_sessions', 'message', 'my', 'read_file', 'read_session', 'rg', 'search_sessions', 'send_session_message', 'subagent', 'web_fetch', 'web_search', 'write_file']
+2026-12-01T09:09:57.792+0800 | INFO    | - | - | WebSocket channel enabled as websocket
+✓ Channels enabled: websocket
+✓ Heartbeat: every 1800s
+2026-12-01T09:09:57.795+0800 | INFO    | - | - | Cron: registered system job 'dream' (dream)
+✓ Dream: every 2h
+2026-12-01T09:09:57.797+0800 | INFO    | - | - | Cron: registered system job 'heartbeat' (heartbeat)
+✓ Cron: 3 scheduled jobs
+2026-12-01T09:09:57.808+0800 | INFO    | - | - | Cron service started with 3 jobs
+2026-12-01T09:09:57.818+0800 | INFO    | - | - | Agent loop started
+2026-12-01T09:09:57.818+0800 | INFO    | - | - | Starting websocket channel...
+2026-12-01T09:09:57.818+0800 | INFO    | - | - | Local trigger queue started
+2026-12-01T09:09:57.819+0800 | INFO    | - | - | Outbound dispatcher started
+✓ Health endpoint: http://127.0.0.1:18790/health
+2026-12-01T09:09:57.821+0800 | INFO    | websocket | - | WebSocket server listening on ws://127.0.0.1:8765/
+2026-12-01T09:10:49.442+0800 | INFO    | - | - | Cron: executing job 'digest-test' (9bff7d0f)
+2026-12-01T09:10:49.451+0800 | INFO    | - | turn=t3:1796087449451378463 session=t3 | Processing message from cli:cron: The scheduled time has arrived. Execute this scheduled cron job now and report t...
+2026-12-01T09:10:49.851+0800 | INFO    | cli | turn=t3:1796087449451378463 session=t3 | Turn completed channel=cli chat_id=direct outcome=completed duration_ms=398 provider=custom model=mock-model response=MOCK-REPLY: ok (system=3551 chars, tools=21, msgs=6)
+2026-12-01T09:10:49.854+0800 | INFO    | - | - | Channel delivery: run=9bff7d0f:1796087449445:3f8beaf3 delivery=1647217b18dc49b0bdc646bc34011b45 channel=cli status=pending error=-
+2026-12-01T09:10:49.854+0800 | WARNING | - | - | Unknown channel: cli
+2026-12-01T09:10:49.855+0800 | INFO    | - | - | Channel delivery: run=9bff7d0f:1796087449445:3f8beaf3 delivery=1647217b18dc49b0bdc646bc34011b45 channel=cli status=failed error=channel_disabled
+2026-12-01T09:10:49.856+0800 | INFO    | - | - | Cron: job 'digest-test' completed
+2026-12-01T09:11:49.858+0800 | INFO    | - | - | Cron: executing job 'digest-test' (9bff7d0f)
+2026-12-01T09:11:49.863+0800 | INFO    | - | turn=t3:1796087509863546524 session=t3 | Processing message from cli:cron: The scheduled time has arrived. Execute this scheduled cron job now and report t...
+2026-12-01T09:11:49.895+0800 | INFO    | cli | turn=t3:1796087509863546524 session=t3 | Turn completed channel=cli chat_id=direct outcome=completed duration_ms=29 provider=custom model=mock-model response=MOCK-REPLY: ok (system=3551 chars, tools=21, msgs=8)
+2026-12-01T09:11:49.899+0800 | INFO    | - | - | Channel delivery: run=9bff7d0f:1796087509859:2eda1f3d delivery=fda4c72a6f5c42588308f9fe5c525025 channel=cli status=pending error=-
+2026-12-01T09:11:49.899+0800 | WARNING | - | - | Unknown channel: cli
+2026-12-01T09:11:49.901+0800 | INFO    | - | - | Channel delivery: run=9bff7d0f:1796087509859:2eda1f3d delivery=fda4c72a6f5c42588308f9fe5c525025 channel=cli status=failed error=channel_disabled
+2026-12-01T09:11:49.902+0800 | INFO    | - | - | Cron: job 'digest-test' completed
+2026-12-01T09:12:26.488+0800 | INFO    | - | - | Gateway shutdown requested by SIGTERM
+
+Shutting down... Press Ctrl+C again to force.
+2026-12-01T09:12:26.490+0800 | INFO    | - | - | Agent loop stopping
+2026-12-01T09:12:26.490+0800 | INFO    | - | - | Stopping all channels...
+2026-12-01T09:12:26.493+0800 | INFO    | - | - | Stopped websocket channel

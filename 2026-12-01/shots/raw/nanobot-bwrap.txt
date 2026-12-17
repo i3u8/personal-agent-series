@@ -1,0 +1,9 @@
+$ # tools.exec.sandbox = "bwrap"
+$ nanobot agent -s t8 -m "TOOL:exec {command: ls /workspace/redreamality.github.io | head -3; touch /tmp/pa-sbx-test}"
+🐈 nanobot
+  ↳ $ ls …/redreamality.github.io | head -3; …
+MOCK: tool returned -> Error: Command blocked by safety guard (path outside 
+working dir)  Note: this is a hard policy boundary, not a transient failure. Do 
+NOT retry with shell tricks
+$ ls /tmp/pa-sbx-test
+ls: cannot access '/tmp/pa-sbx-test': No such file or directory

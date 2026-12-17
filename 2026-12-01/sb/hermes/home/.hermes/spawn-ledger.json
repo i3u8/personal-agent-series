@@ -1,0 +1,20 @@
+[
+  {
+    "pid": 2380864,
+    "create_time": 1796087853.94,
+    "purpose": "cli",
+    "install": "21ac95d9c601",
+    "spawner_pid": null,
+    "spawner_create": null,
+    "registered_at": 1796087869.7792344,
+    "argv": "/workspace/personal-agent-series/2026-12-01/tools/hermes-venv/bin/hermes chat --cli",
+    "host": "",
+    "port": null,
+    "profile": "",
+    "hermes_home": "/workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes",
+    "isolated": false,
+    "boot_start": 119963.94,
+    "spawner_boot": null,
+    "boot_id": "19bd7c37-cb31-4abf-bec9-56feddcb2aa3"
+  }
+]

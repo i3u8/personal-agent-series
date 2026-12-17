@@ -1,0 +1,61 @@
+# Personal Agent 开源项目 专题系列台账
+
+- 主题：类似 Grok Bot 的开源 personal agent 项目。覆盖多个维度（能力边界、记忆与连续性、工具/连接器、权限与安全、可自托管程度、日常好用程度等），以开源项目为主。
+- 写法：前几期做横向比较，分析各家亮点和不足；之后稳定跟踪几个人气较高的项目，有实质变化再写迭代实测。
+- 节奏：每周二约 09:00（Asia/Shanghai）更新一期；找不到够写的对比角度或版本变化时，只在本台账记一行，不写文章。
+- 规则：见 skill `redreamality-blog-rules` 第 7 节（系列文不走 Trends 门槛，但必须实测）。写法按 pstack 的 `technical-writing` 与 `unslop`；开头直接答案；正文不出现美元符号。
+- 站点系列键：`personal-agent`（`src/data/blog-series.ts`）。三语标题：中文「Personal Agent 开源项目」、英文「Open-source Personal Agents」、日文「オープンソースの Personal Agent」。
+- 档期来源：2026-11-26 起接替原周二的 pstack 档（pstack 的实测和解读已并入「热门 Skill」，见 `skills.md` / `pstack.md`）。
+
+## 跟踪候选（2026-12-01 首期核定）
+
+数字来自 2026-12-01 09:05 前后（Asia/Shanghai；#2 于 12-08 刷新了主要项目的星数与最新 release，未刷新的行仍是 12-01 数字）的 `gh api repos/<repo>` 与 `releases/latest`；「最近推送」是 GitHub `pushed_at`（UTC 日期）。原始输出：`/workspace/personal-agent-series/2026-12-01/refs/candidates-raw.tsv`。
+
+| 项目 | 星数 | 最近 release（UTC） | 最近推送 | 许可证 | 定位 | 本系列状态 |
+| --- | --- | --- | --- | --- | --- | --- |
+| openclaw/openclaw | 395,818 | v2026.12.4（2026-12-07） | 2026-12-08 | MIT | 全功能个人助理（原 Clawdbot/Moltbot），TS，33 渠道插件 | 稳定跟踪；#1、#2（版本对比）实测 |
+| NousResearch/hermes-agent | 269,046 | v0.23.6（2026-12-02） | 2026-12-08 | MIT | 学习循环 + 自写 skill，Python 3.14，26 平台插件 | 稳定跟踪；#1 实测 |
+| HKUDS/nanobot | 50,620 | v0.5.0（2026-12-07） | 2026-12-08 | MIT | 轻量个人 agent，19 渠道（飞书/钉钉/企微/QQ/微信） | 稳定跟踪；#1 实测 |
+| zhayujie/CowAgent | 48,273 | 2.3.0（2026-11-26） | 2026-12-08 | MIT | 个人助理 + harness，微信生态起家 | 稳定跟踪；#2 首测 |
+| agentscope-ai/QwenPaw | 38,569 | v2.3.0.post1（2026-11-18；v2.3.1-beta.2 预发布 12-03） | 2026-12-07 | Apache-2.0 | AgentScope 上的个人助理，17 个通道插件，默认 dm_policy open | 观察；#2 测过 |
+| khoj-ai/khoj | 38,300 | 2.0.0-beta.28（2026-03-26） | 2026-08-02 | AGPL-3.0 | 知识库型「第二大脑」 | 不跟（停更） |
+| zeroclaw-labs/zeroclaw | 33,707 | v0.9.0（2026-11-12） | 2026-12-08 | Apache-2.0 | Rust 小体积助理，预编译包无国内通道 | 观察（大版本再看）；#2 测过 |
+| nanocoai/nanoclaw | 31,231 | v2026.11.0（2026-11-20） | 2026-11-30 | MIT | 每会话一个容器，主干只带终端渠道 | 稳定跟踪；#1 静态+测试套件（箱子无 Docker） |
+| sipeed/picoclaw | 30,181 | v0.3.1（2026-07-03） | 2026-11-26 | MIT | Go，面向开发板 | 观察 |
+| letta-ai/letta | 25,599 | 0.16.8（2026-05-14） | 2026-10-18 | Apache-2.0 | 有状态 agent 平台（偏开发框架） | 不跟 |
+| agent0ai/agent-zero | 20,030 | v2.16（2026-11-17） | 2026-11-30 | NOASSERTION | 通用 agent 框架 | 观察 |
+| elizaOS/eliza | 19,936 | v2.0.5（2026-11-11） | 2026-12-01 | MIT | 多 agent「OS」，偏社交机器人 | 观察 |
+| RightNow-AI/openfang | 18,296 | v0.6.9（2026-05-12） | 2026-07-02 | Apache-2.0 | Rust agent OS | 不跟（停滞） |
+| leon-ai/leon | 17,740 | 无 release | 2026-11-30 | MIT | 老牌语音助理 | 观察 |
+| nearai/ironclaw | 12,718 | ironclaw-v1.4.1（2026-09-29） | 2026-11-09 | Apache-2.0 | NEAR，隐私/安全取向，Rust | 观察 |
+| spinabot/brigade | 11,395 | brigade-v1.39.2（2026-11-04） | 2026-11-13 | MIT | 「企业级」个人智能 | 观察 |
+| nullclaw/nullclaw | 8,245 | v2026.5.29（2026-05-29） | 2026-10-08 | MIT | Zig 小体积助理 | 不跟 |
+| memovai/mimiclaw | 5,846 | v0.1.1（2026-03-17） | 2026-10-04 | MIT | 跑在 5 美元芯片上的 C 实现 | 不跟 |
+
+HN 热度（Algolia，2026-12-01 查）：OpenClaw 相关单帖最高 1,349 分（id 47963204）；NanoClaw Show HN 533 分 / 224 评论（46850205）；nanobot 257 分（46897737）；Hermes Agent 52 分（48419000）；ZeroClaw、CowAgent 单帖均 ≤11 分。Reddit JSON 接口在箱子上返回非 JSON（被拦），本期未取 Reddit 数据。
+
+### 稳定跟踪名单（后续每期从中挑有实质新版本的）
+
+1. OpenClaw（`openclaw/openclaw`，npm `openclaw`）：基线 v2026.12.4（12-07）；#1 测过 v2026.11.12，#2 看了 12.1–12.4（lean 档、定时任务按调用者权限）
+2. Hermes Agent（`NousResearch/hermes-agent`，git 安装 + `uv sync --frozen`；PyPI 同名包停在 0.19.0，别用）：基线 v0.23.6（12-02）；国内通道已拆成 `hermes-official-plugins`
+3. nanobot（`HKUDS/nanobot`，PyPI `nanobot-ai`）：基线 v0.5.0（12-07）；#2 实测，新装 `restrictToWorkspace` 默认 true，MCP 按需发现
+4. NanoClaw（`nanocoai/nanoclaw`）：基线 v2026.11.0，无新版；要真跑需 Docker + 运行时凭证（或 mock Anthropic + 换运行时）
+5. CowAgent（`zhayujie/CowAgent`）：基线 2.3.0，#2 首测完成（微信/飞书扫码、权限默认 full-access、76 MB 常驻）
+
+观察名单增补（2026-12-08）：QwenPaw（#2 测过 v2.3.0.post1，有 v2.3.1-beta.2，等正式版）、ZeroClaw（#2 测过 v0.9.0，预编译包无国内通道，等大版本）；新面孔 n8n-io/nod（7,119 星，nod-v0.10.9）、CopilotKit/OpenBot（14,866 星）、andrewyng/openworker（21,925 星，v0.3.1）、liliMozi/openhanako（6,907 星，v1.6.31），定位和版本节奏再看。
+
+下次检查：各项目比上面基线之后的 tag；有新 minor/major 或记忆、cron、权限相关改动才写。下一期候选角度：OpenClaw 12.x 稳定后的权限/cron 复测；nod 或 openworker 首测；NanoClaw 需要 Docker 才能真跑，仍是缺口。
+
+## 检查记录
+
+- 2026-12-01（周二，首期）：横向比较四个项目（OpenClaw 2026.11.12、Hermes Agent 0.23.5、nanobot 0.4.2、NanoClaw 2026.11.0）。维度：记忆（存储、注入、上限）+ 定时任务（运行会话、投递），顺带默认 shell 权限。三家接本地 OpenAI 兼容 mock 实测；NanoClaw 因箱子无 Docker 只跑测试套件（5,239 过 / 4 败，败因是箱子根目录有 /node_modules）。工作目录 `/workspace/personal-agent-series/2026-12-01/`（NOTES.md 为索引）。写成三语实测报告，未提交，交终审。
+
+- 2026-12-08（周二，第二期）：刷新候选。有实质变化：nanobot v0.5.0（新装 restrictToWorkspace 默认开、MCP 按需发现）、Hermes v0.23.6（国内通道拆成插件）、OpenClaw 2026.12.1–12.4（lean 档、cron 按调用者权限）；CowAgent 2.3.0 首测。写法：横向比较 CowAgent、QwenPaw、ZeroClaw、nanobot 的个人微信/飞书通道接入和部署成本（安装体积、空闲 RSS、单轮耗时、每轮固定输入），顺带 nanobot/Hermes/OpenClaw 新版本。本地 OpenAI 兼容 mock，独立 HOME；没有真实微信/飞书账号（只到二维码），ZeroClaw 源码构建（微信 feature）在共享机上中止。工作目录 `/workspace/personal-agent-series/2026-12-08/`。写成三语实测报告，未提交，不推送，等终审；正文不链第 1 期（尚未上线）。验证：干净 worktree（origin/master e1d4546 + 仅 blog-series.ts 的 personal-agent 键）build 2,137 页、locale-links 0 死链。注意：构建依赖 blog-series.ts 的 personal-agent 键（HEAD 无），与第 1 期同一处改动。
+
+## 系列文列表
+
+1. 2026-12-01 `openclaw-hermes-nanobot-nanoclaw-personal-agents-compared`（cn/en/ja）：开源 Personal Agent 横评，记忆和定时任务实测（待终审推送）
+
+2. 2026-12-08 `cowagent-qwenpaw-zeroclaw-nanobot-wechat-feishu-deploy-cost`（cn/en/ja）：CowAgent、QwenPaw、ZeroClaw、nanobot 的个人微信/飞书接入和部署成本实测，顺带 nanobot 0.5.0、Hermes 0.23.6、OpenClaw 12.x（待终审，未推送；依赖 blog-series.ts personal-agent 键）
+
+- 2026-12-01 博客头子终审通过 openclaw-hermes-nanobot-nanoclaw-personal-agents-compared（cn/en/ja），交仓务·推送：3 md + public/assets/同名目录 + blog-series.ts 里仅 personal-agent 键那一段（HEAD 无此键）。待上线后补提交号。

@@ -1,0 +1,1 @@
+{"pid": 2375649, "kind": "hermes-gateway", "argv": ["/workspace/personal-agent-series/2026-12-01/src/hermes-agent/hermes_cli/main.py", "gateway", "run", "--quiet", "--idle-exit"], "start_time": 11970515, "hermes_home": "/workspace/personal-agent-series/2026-12-01/sb/hermes/home/.hermes", "pidns": "4026532353"}

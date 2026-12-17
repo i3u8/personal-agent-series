@@ -1,0 +1,37 @@
+Chat channels:
+- Feishu: not installed, not configured, disabled
+- WeCom: not installed, not configured, disabled
+- Google Chat: not installed, not configured, disabled
+- Nostr: not installed, not configured, disabled
+- Buzz: not installed, not configured, disabled
+- Microsoft Teams: not installed, not configured, disabled
+- Mattermost: not installed, not configured, disabled
+- Nextcloud Talk: not installed, not configured, disabled
+- Matrix: not installed, not configured, disabled
+- Raft: not installed, not configured, disabled
+- A2A: installed, not configured, disabled
+- LINE: not installed, not configured, disabled
+- Weixin: not installed, not configured, disabled
+- Zalo: not installed, not configured, disabled
+- Zalo ClawBot: not installed, not configured, disabled
+- ClickClack: not installed, not configured, disabled
+- X (Twitter): installed, not configured, disabled
+- Yuanbao: not installed, not configured, disabled
+- Zalo Personal: not installed, not configured, disabled
+- SMS: not installed, not configured, disabled
+- AgentMail: not installed, not configured, disabled
+- Synology Chat: not installed, not configured, disabled
+- Tlon: not installed, not configured, disabled
+- Discord: not installed, not configured, disabled
+- iMessage: not installed, not configured, disabled
+- IRC: not installed, not configured, disabled
+- QQ Bot: not installed, not configured, disabled
+- Reef: installed, not configured, disabled
+- Signal: not installed, not configured, disabled
+- Slack: not installed, not configured, disabled
+- Telegram: installed, not configured, disabled
+- Twitch: not installed, not configured, disabled
+- WhatsApp: not installed, not configured, disabled
+
+Model provider usage moved out of `channels list` — see `openclaw status` or `openclaw models list`.
+Docs: https://docs.openclaw.ai/gateway/configuration

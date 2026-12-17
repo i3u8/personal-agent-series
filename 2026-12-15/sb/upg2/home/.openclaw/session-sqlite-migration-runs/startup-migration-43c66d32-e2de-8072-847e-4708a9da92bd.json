@@ -1,0 +1,119 @@
+{
+  "manifestVersion": 3,
+  "openClawVersion": "2026.12.11",
+  "runId": "startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd",
+  "startedAt": "2026-12-15T01:31:48.893Z",
+  "targets": [
+    {
+      "agentId": "startup-migration",
+      "databaseIdentity": {
+        "dev": "65040",
+        "ino": "8154837"
+      },
+      "completedMoves": [
+        {
+          "archivePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.scoped.bak",
+          "artifact": {
+            "identity": {
+              "dev": "65040",
+              "ino": "8154904",
+              "mtimeNs": "1797298308707820798",
+              "size": 32768,
+              "sha256": "2b8091b9db88dbf3e3a5e4b1656ae430df9837851f54c849fa1140976299bded"
+            },
+            "classification": "repair-original",
+            "reason": "pre-version-migration-backup",
+            "dependencies": [],
+            "disposal": {
+              "state": "retained"
+            }
+          },
+          "kind": "database-backup",
+          "sourcePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite"
+        }
+      ],
+      "issues": [],
+      "plannedMoves": [
+        {
+          "archivePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.scoped.bak",
+          "artifact": {
+            "identity": {
+              "dev": "65040",
+              "ino": "8154904",
+              "mtimeNs": "1797298308707820798",
+              "size": 32768,
+              "sha256": "2b8091b9db88dbf3e3a5e4b1656ae430df9837851f54c849fa1140976299bded"
+            },
+            "classification": "repair-original",
+            "reason": "pre-version-migration-backup",
+            "dependencies": [],
+            "disposal": {
+              "state": "retained"
+            }
+          },
+          "kind": "database-backup",
+          "sourcePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite"
+        }
+      ],
+      "sqlitePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite",
+      "storePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/agents/main/agent/openclaw-agent.sqlite",
+      "validationBeforeArchive": "passed"
+    },
+    {
+      "agentId": "startup-migration",
+      "databaseIdentity": {
+        "dev": "65040",
+        "ino": "8154826"
+      },
+      "completedMoves": [
+        {
+          "archivePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.bak",
+          "artifact": {
+            "identity": {
+              "dev": "65040",
+              "ino": "8154913",
+              "mtimeNs": "1797298308875823734",
+              "size": 1617920,
+              "sha256": "db0dcfebf4815d1abdf2dc749cd5d5699f8b5ef596e5d22872432b415396a2d9"
+            },
+            "classification": "repair-original",
+            "reason": "pre-version-migration-backup",
+            "dependencies": [],
+            "disposal": {
+              "state": "retained"
+            }
+          },
+          "kind": "database-backup",
+          "sourcePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite"
+        }
+      ],
+      "issues": [],
+      "plannedMoves": [
+        {
+          "archivePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite.pre-startup-migration-43c66d32-e2de-8072-847e-4708a9da92bd.bak",
+          "artifact": {
+            "identity": {
+              "dev": "65040",
+              "ino": "8154913",
+              "mtimeNs": "1797298308875823734",
+              "size": 1617920,
+              "sha256": "db0dcfebf4815d1abdf2dc749cd5d5699f8b5ef596e5d22872432b415396a2d9"
+            },
+            "classification": "repair-original",
+            "reason": "pre-version-migration-backup",
+            "dependencies": [],
+            "disposal": {
+              "state": "retained"
+            }
+          },
+          "kind": "database-backup",
+          "sourcePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite"
+        }
+      ],
+      "sqlitePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite",
+      "storePath": "/workspace/personal-agent-series/2026-12-15/sb/upg2/home/.openclaw/state/openclaw.sqlite",
+      "validationBeforeArchive": "passed"
+    }
+  ],
+  "completedAt": "2026-12-15T01:31:49.749Z"
+}

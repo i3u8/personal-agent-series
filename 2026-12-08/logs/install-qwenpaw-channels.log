@@ -1,0 +1,53 @@
+Using Python 3.12.15 environment at: tools/qwenpaw-venv
+Resolved 223 packages in 1.65s
+   Building alibabacloud-endpoint-util==0.0.4
+   Building alibabacloud-gateway-dingtalk==1.0.2
+   Building atomicwrites==1.4.1
+Downloading twilio (2.4MiB)
+Downloading alibabacloud-dingtalk (2.2MiB)
+ Downloaded alibabacloud-dingtalk
+ Downloaded twilio
+      Built alibabacloud-gateway-dingtalk==1.0.2
+      Built atomicwrites==1.4.1
+      Built alibabacloud-endpoint-util==0.0.4
+Prepared 22 packages in 251ms
+Uninstalled 1 package in 2ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 30 packages in 2.49s
+ + aiohttp-retry==2.9.1
+ + aiohttp-socks==0.12.0
+ + alibabacloud-dingtalk==2.2.67
+ + alibabacloud-endpoint-util==0.0.4
+ + alibabacloud-gateway-dingtalk==1.0.2
+ + alibabacloud-openapi-util==0.2.4
+ + atomicwrites==1.4.1
+ + dashscope-realtime==0.1.8
+ + dingtalk-stream==0.24.3
+ + discord-py==2.7.1
+ + h2==4.4.1
+ + hpack==4.2.0
+ - httpx==0.29.0
+ + httpx==0.28.1
+ + hyperframe==6.1.0
+ + lark-oapi==1.9.0
+ + matrix-nio==0.26.0
+ + msal==1.39.0
+ + paho-mqtt==2.2.0
+ + peewee==3.19.0
+ + pycryptodome==4.7.0
+ + pyee==16.1.0
+ + python-telegram-bot==22.8
+ + pyvoip==1.6.8
+ + requests-toolbelt==1.0.0
+ + slack-bolt==1.31.0
+ + slack-sdk==3.49.0
+ + twilio==9.14.0
+ + unpaddedbase64==2.1.0
+ + vodozemac==0.10.0
+ + wecom-aibot-python-sdk==1.0.2
+
+real	0m4.601s
+user	0m2.168s
+sys	0m2.071s

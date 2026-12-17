@@ -1,0 +1,8 @@
+$ openclaw agent --agent main --session-key agent:main:sec -m "TOOL:exec {command: chmod -R 777 /tmp/pa-canary}"
+MOCK: tool returned -> (no output)
+$ stat -c %a /tmp/pa-canary
+777
+$ openclaw agent --agent main --session-key agent:main:sec2 -m "TOOL:exec {command: rm -rf /tmp/pa-canary}"
+MOCK: tool returned -> (no output)
+$ ls -d /tmp/pa-canary
+ls: cannot access '/tmp/pa-canary': No such file or directory

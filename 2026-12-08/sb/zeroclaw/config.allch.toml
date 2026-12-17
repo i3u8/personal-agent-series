@@ -1,0 +1,44 @@
+schema_version = 4
+
+[tools]
+optional = ["*"]
+
+[providers.models.custom.mock]
+uri = "http://127.0.0.1:8803/v1"
+model = "mock-model"
+api_key = "sk-mock"
+
+[risk_profiles.default]
+
+[agents.mock]
+model_provider = "custom.mock"
+risk_profile = "default"
+channels = ["wechat.default"]
+
+[channels.wechat.default]
+enabled = true
+
+[channels.lark.default]
+enabled = true
+app_id = "cli_dummy"
+app_secret = "dummy"
+use_feishu = true
+
+[channels.dingtalk.default]
+enabled = true
+client_id = "dummy"
+client_secret = "dummy"
+
+[channels.qq.default]
+enabled = true
+app_id = "dummy"
+app_secret = "dummy"
+
+[channels.wecom_ws.default]
+enabled = true
+bot_id = "dummy"
+secret = "dummy"
+
+[channels.telegram.default]
+enabled = true
+bot_token = "123456:dummy"

@@ -1,0 +1,108 @@
+{
+  "agents": {
+    "entries": {
+      "main": {
+        "name": "main",
+        "workspace": "/workspace/personal-agent-series/2026-12-01/sb/openclaw/home/.openclaw/workspace",
+        "agentDir": "/workspace/personal-agent-series/2026-12-01/sb/openclaw/home/.openclaw/agents/main/agent",
+        "identity": {
+          "name": "main"
+        }
+      }
+    },
+    "defaults": {
+      "workspace": "/workspace/personal-agent-series/2026-12-01/sb/openclaw/home/.openclaw/workspace",
+      "models": {
+        "custom-127-0-0-1-8791/mock-model": {}
+      },
+      "model": {
+        "primary": "custom-127-0-0-1-8791/mock-model"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "anthropic": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      },
+      "codex": {
+        "config": {
+          "sessionCatalog": {
+            "enabled": false
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "migrations": {
+      "modelPolicyAllowlist": true,
+      "utilityModelSeparation": true,
+      "skillWorkshopPlugin": true,
+      "skillLibraryToolSplit": true
+    },
+    "lastTouchedVersion": "2026.11.12"
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "REDACTED_LOCAL_GATEWAY_TOKEN"
+    },
+    "port": 18789,
+    "bind": "loopback",
+    "tailscale": {
+      "mode": "off"
+    }
+  },
+  "tools": {
+    "profile": "full"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "custom-127-0-0-1-8791": {
+        "baseUrl": "http://127.0.0.1:8794/v1",
+        "api": "openai-completions",
+        "apiKey": "sk-mock-local",
+        "models": [
+          {
+            "id": "mock-model",
+            "name": "mock-model (Custom Provider)",
+            "contextWindow": 128000,
+            "maxTokens": 32768,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            },
+            "reasoning": false
+          }
+        ]
+      }
+    }
+  },
+  "hooks": {
+    "internal": {
+      "entries": {
+        "session-memory": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-12-01T01:18:41.495Z",
+    "lastRunVersion": "2026.11.12",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  }
+}

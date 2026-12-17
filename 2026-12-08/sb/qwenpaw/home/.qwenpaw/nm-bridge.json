@@ -1,0 +1,4 @@
+{
+  "ws_url": "ws://127.0.0.1:8812/api/ws/chrome",
+  "token": "REDACTED_LOCAL_BRIDGE_TOKEN"
+}

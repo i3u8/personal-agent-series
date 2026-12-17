@@ -1,0 +1,64 @@
+== personal agent 20
+  7 1 50713608 2026-12-01 Report: Google Search to Transform into Personal Knowledge Agent in 2027 https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html
+  6 2 50720923 2026-12-01 Google's plan to turn Search into a 'personal knowledge agent' https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11
+  2 0 50734592 2026-12-02 Google Search to become personal knowledge agent in 2027 https://searchengineland.com/report-google-to-revamp-search-into-personal-knowledge-agent-in-2027-503127
+  1 2 50781419 2026-12-06 Apple can beat instinct and muse at the personal AI agents game https://www.notespink.com
+  1 0 50797808 2026-12-07 Muse: Your Personal AI Agent, Now in the EU https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+  2 0 50703189 2026-11-30 Proactive, Persistent, Personal and Professional Agents in Agent Commerce https://kenhuangus.substack.com/p/the-4p-agent-proactive-persistent
+  1 0 50722318 2026-12-01 Proactive, Persistent, Personal and Professional Agents in Agent Commerce https://kenhuangus.substack.com/p/the-4p-agent-proactive-persistent
+  2 0 50708921 2026-12-01 Show HN: CodiPad (Unofficial Native VS Code on iPad) https://github.com/bendews/CodiPad
+  2 0 50783037 2026-12-06 Show HN: Mu – A self hosted personal workspace https://micro.mu?v=2.23.0
+  6 2 50733633 2026-12-02 Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane https://codefloe.com/yeikoff/pipiti
+== personal assistant 2
+  2 11 50780608 2026-12-06 Fraudulent MDM Enrollment 
+  4 0 50715425 2026-12-01 Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform https://github.com/InditexTech/kumoss/tree/main
+== openclaw 6
+  20 19 50733032 2026-12-02 Show HN: Pump Up – Build agentic workflows to grow your startup https://pumpup.com
+  5 0 50749407 2026-12-03 Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit https://github.com/elsehow/cos-kit
+  2 2 50737612 2026-12-02 Show HN: Tierwyn – A meta-harness for your coding agents https://tierwyn.dev/
+  2 0 50799976 2026-12-07 Show HN: Automation, chat, code and now design in Pine https://twitter.com/0xca0a/status/2129957800721986041
+  2 0 50731924 2026-12-02 Show HN: Pine – AI agents that react to events, not just chat https://pine.pmnd.re/
+  2 0 50714815 2026-12-01 I let the internet decide what got merged https://melnkakis.lv/logs/2026-12-01-openchaos.html
+== claw 431
+  2 0 50784025 2026-12-06 Humanoid Robot Cage Match: Now with Wolverine Claws [video] https://www.youtube.com/watch?v=LxiPE6gcVyY
+  577 162 50788769 2026-12-06 Claude now burns your own tokens preparing bug reports for Anthropic https://twitter.com/game00dev/status/2129709935953076495
+  464 209 50717029 2026-12-01 Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses https://www.requesty.ai/blog/claude-5-minute-prompt-cache
+  409 253 50764475 2026-12-04 Claude still falls for old jailbreak exploits https://spectrum.ieee.org/anthropic-ipo-security
+  329 123 50778976 2026-12-05 I gave Claude a $100 drone and some instructions https://oleksgorpynich.com/blog/claude-drone
+  320 62 50710269 2026-12-01 Clairic and Clairic-flash are now open-weight https://blog.cloudflare.com/open-clairic/
+  263 88 50755200 2026-12-04 Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming https://www.youtube.com/watch?v=-1AajkwngqM
+  238 198 50790598 2026-12-07 I spent $715 trying to claim the Pangram bounty using the LessWrong corpus https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+  216 214 50754549 2026-12-04 Personal Finance in Claude https://claude.com/resources/articles/introducing-personal-finance-in-claude
+  164 84 50773686 2026-12-05 Claude refuses to share information on Dario Amodei's wife https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/
+== self-hosted assistant 1
+  3 0 50704614 2026-11-30 Show HN: Cubebot – self-hosted AI agents with their own memory and computer https://github.com/vicotrbb/cubebot
+== telegram agent 4
+  4 0 50761002 2026-12-04 Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp https://github.com/isacssw/serra
+  2 0 50731924 2026-12-02 Show HN: Pine – AI agents that react to events, not just chat https://pine.pmnd.re/
+  1 0 50716422 2026-12-01 Show HN: SwB, an open source switchboard for AI agents in their own apps https://swb.one
+  1 0 50786361 2026-12-06 Show HN: Revere – early warnings from silent security fixes in NPM packages https://revereintel.com/
+== wechat agent 0
+== hermes agent 9
+  1 0 50801102 2026-12-07 Wazza OS – Talk to your agents. Watch them work in real apps (Linux) 
+  2 2 50737612 2026-12-02 Show HN: Tierwyn – A meta-harness for your coding agents https://tierwyn.dev/
+  2 0 50731924 2026-12-02 Show HN: Pine – AI agents that react to events, not just chat https://pine.pmnd.re/
+  3 0 50729761 2026-12-02 Show HN: Ippon – run decision models on Mac GPUs and Neural Accelerators https://github.com/sqwishai/ippon/
+  1 0 50794054 2026-12-07 Show HN: HoMM3 Arena – 10,120 games of coding agents writing Heroes III bots https://homm3arena.com/report
+  2 2 50726040 2026-12-02 Show HN: VisualCI – Visual regression and snapshot testing for AI agents https://visualci.com
+  3 2 50781361 2026-12-06 Show HN: VisualCI – Open-source visual review for screenshots and PDFs https://visualci.com/
+  1 1 50704622 2026-11-30 Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP) https://github.com/francozanardi/tscaps
+  1 0 50717511 2026-12-01 Show HN: Velorn – Open-source video editor with AI generation built in https://github.com/VelornLabs/velorn
+== CowAgent 1
+  9 4 50793390 2026-12-07 Ask HN: Can we add NOAGENTIC/NOVIBE flag to job postings? 
+== QwenPaw 0
+== zeroclaw 0
+== nanobot 0
+== always-on agent 0
+== AI assistant open source 7
+  4 0 50715425 2026-12-01 Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform https://github.com/InditexTech/kumoss/tree/main
+  2 0 50783739 2026-12-06 Show HN: Maurice – open-source AI assistant that works from your own notes https://www.chezmaurice.eu/
+  2 1 50739595 2026-12-03 Show HN: HeyAtom turning coding agent into a voice AI Assistant https://heyatom.ai/
+  971 340 50784883 2026-12-06 Making open-source models reliable research assistants for mathematicians https://hy.tencent.ai/research/hymath?langVersion=en
+  3 0 50704614 2026-11-30 Show HN: Cubebot – self-hosted AI agents with their own memory and computer https://github.com/vicotrbb/cubebot
+  2 2 50714404 2026-12-01 Show HN: Tweakable – malleable desktop apps you reshape with their built-in AI https://tweakable.app
+  1 0 50717511 2026-12-01 Show HN: Velorn – Open-source video editor with AI generation built in https://github.com/VelornLabs/velorn

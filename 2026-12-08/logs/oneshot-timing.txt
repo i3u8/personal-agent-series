@@ -1,0 +1,6 @@
+nanobot  1.6s :: MOCK-REPLY: ok (system=3618 chars, tools=20, msgs=2)                            
+zeroclaw 0.0s :: 
+qwenpaw  8.6s :: MOCK-REPLY: ok (system=17313 chars, tools=1, msgs=2)
+nanobot  1.6s :: MOCK-REPLY: ok (system=3618 chars, tools=20, msgs=4)                            
+zeroclaw 0.0s :: 
+qwenpaw  4.5s :: MOCK-REPLY: ok (system=17313 chars, tools=1, msgs=2)

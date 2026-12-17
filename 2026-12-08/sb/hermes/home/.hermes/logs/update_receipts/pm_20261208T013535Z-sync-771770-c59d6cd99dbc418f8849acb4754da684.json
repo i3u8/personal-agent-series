@@ -1,0 +1,18 @@
+{
+  "exit_code": 0,
+  "feature_list": [],
+  "finished_at": "2026-12-08T01:35:35.698950+00:00",
+  "kind": "sync",
+  "outcome": "ok",
+  "platform": null,
+  "refusal": null,
+  "schema": 1,
+  "started_at": "2026-12-08T01:35:29.396637+00:00",
+  "steps": [],
+  "update_id": null,
+  "venv_rebuild": {
+    "ok": true,
+    "reason": ""
+  },
+  "warnings": []
+}
